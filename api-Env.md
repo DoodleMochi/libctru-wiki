@@ -1,4 +1,0 @@
-{#drawingenvironmentfunctions}
-
-# Drawing environment functions
-
