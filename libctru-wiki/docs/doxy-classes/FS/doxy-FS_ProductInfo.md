@@ -20,7 +20,7 @@ Product information.
 |--------|------|-------------|
 | `char` | [`productCode`](#productcode)  | Product code. |
 | `char` | [`companyCode`](#companycode)  | Company code. |
-| [`u16`](api.md#u16) | [`remasterVersion`](#remasterversion)  | Remaster version. |
+| [`u16`](../api.md#u16) | [`remasterVersion`](#remasterversion)  | Remaster version. |
 
 ---
 
@@ -60,7 +60,7 @@ Company code.
 u16 remasterVersion
 ```
 
-Type: [`u16`](api.md#u16)
+Type: [`u16`](../api.md#u16)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/fs.h:194
 

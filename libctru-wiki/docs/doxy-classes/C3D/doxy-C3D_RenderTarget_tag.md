@@ -19,9 +19,9 @@ Defined in C:/devkitPro/libctru/include/c3d/renderqueue.h:6
 | `bool` | [`ownsColor`](#ownscolor)  |  |
 | `bool` | [`ownsDepth`](#ownsdepth)  |  |
 | `bool` | [`linked`](#linked)  |  |
-| [`gfxScreen_t`](api.md#gfxscreen_t) | [`screen`](#screen)  |  |
-| [`gfx3dSide_t`](api.md#gfx3dside_t) | [`side`](#side)  |  |
-| [`u32`](api.md#u32) | [`transferFlags`](#transferflags)  |  |
+| [`gfxScreen_t`](../api.md#gfxscreen_t) | [`screen`](#screen)  |  |
+| [`gfx3dSide_t`](../api.md#gfx3dside_t) | [`side`](#side)  |  |
+| [`u32`](../api.md#u32) | [`transferFlags`](#transferflags)  |  |
 
 ---
 
@@ -119,7 +119,7 @@ Defined in C:/devkitPro/libctru/include/c3d/renderqueue.h:14
 gfxScreen_t screen
 ```
 
-Type: [`gfxScreen_t`](api.md#gfxscreen_t)
+Type: [`gfxScreen_t`](../api.md#gfxscreen_t)
 
 Defined in C:/devkitPro/libctru/include/c3d/renderqueue.h:15
 
@@ -133,7 +133,7 @@ Defined in C:/devkitPro/libctru/include/c3d/renderqueue.h:15
 gfx3dSide_t side
 ```
 
-Type: [`gfx3dSide_t`](api.md#gfx3dside_t)
+Type: [`gfx3dSide_t`](../api.md#gfx3dside_t)
 
 Defined in C:/devkitPro/libctru/include/c3d/renderqueue.h:16
 
@@ -147,7 +147,7 @@ Defined in C:/devkitPro/libctru/include/c3d/renderqueue.h:16
 u32 transferFlags
 ```
 
-Type: [`u32`](api.md#u32)
+Type: [`u32`](../api.md#u32)
 
 Defined in C:/devkitPro/libctru/include/c3d/renderqueue.h:17
 

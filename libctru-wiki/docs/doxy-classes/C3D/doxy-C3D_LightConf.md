@@ -13,14 +13,14 @@ Defined in C:/devkitPro/libctru/include/c3d/light.h:101
 | Return | Name | Description |
 |--------|------|-------------|
 | [`C3D_LightMatConf`](doxy-C3D_LightMatConf.md#c3d_lightmatconf) | [`material`](#material)  |  |
-| [`u16`](api.md#u16) | [`position`](#position)  |  |
-| [`u16`](api.md#u16) | [`padding0`](#padding0)  |  |
-| [`u16`](api.md#u16) | [`spotDir`](#spotdir)  |  |
-| [`u16`](api.md#u16) | [`padding1`](#padding1)  |  |
-| [`u32`](api.md#u32) | [`padding2`](#padding2-1)  |  |
-| [`u32`](api.md#u32) | [`config`](#config)  |  |
-| [`u32`](api.md#u32) | [`distAttnBias`](#distattnbias)  |  |
-| [`u32`](api.md#u32) | [`distAttnScale`](#distattnscale)  |  |
+| [`u16`](../api.md#u16) | [`position`](#position)  |  |
+| [`u16`](../api.md#u16) | [`padding0`](#padding0)  |  |
+| [`u16`](../api.md#u16) | [`spotDir`](#spotdir)  |  |
+| [`u16`](../api.md#u16) | [`padding1`](#padding1)  |  |
+| [`u32`](../api.md#u32) | [`padding2`](#padding2-1)  |  |
+| [`u32`](../api.md#u32) | [`config`](#config)  |  |
+| [`u32`](../api.md#u32) | [`distAttnBias`](#distattnbias)  |  |
+| [`u32`](../api.md#u32) | [`distAttnScale`](#distattnscale)  |  |
 
 ---
 
@@ -58,7 +58,7 @@ Defined in C:/devkitPro/libctru/include/c3d/light.h:104
 u16 padding0
 ```
 
-Type: [`u16`](api.md#u16)
+Type: [`u16`](../api.md#u16)
 
 Defined in C:/devkitPro/libctru/include/c3d/light.h:104
 
@@ -84,7 +84,7 @@ Defined in C:/devkitPro/libctru/include/c3d/light.h:105
 u16 padding1
 ```
 
-Type: [`u16`](api.md#u16)
+Type: [`u16`](../api.md#u16)
 
 Defined in C:/devkitPro/libctru/include/c3d/light.h:105
 
@@ -98,7 +98,7 @@ Defined in C:/devkitPro/libctru/include/c3d/light.h:105
 u32 padding2
 ```
 
-Type: [`u32`](api.md#u32)
+Type: [`u32`](../api.md#u32)
 
 Defined in C:/devkitPro/libctru/include/c3d/light.h:106
 
@@ -112,7 +112,7 @@ Defined in C:/devkitPro/libctru/include/c3d/light.h:106
 u32 config
 ```
 
-Type: [`u32`](api.md#u32)
+Type: [`u32`](../api.md#u32)
 
 Defined in C:/devkitPro/libctru/include/c3d/light.h:107
 
@@ -126,7 +126,7 @@ Defined in C:/devkitPro/libctru/include/c3d/light.h:107
 u32 distAttnBias
 ```
 
-Type: [`u32`](api.md#u32)
+Type: [`u32`](../api.md#u32)
 
 Defined in C:/devkitPro/libctru/include/c3d/light.h:108
 
@@ -140,7 +140,7 @@ Defined in C:/devkitPro/libctru/include/c3d/light.h:108
 u32 distAttnScale
 ```
 
-Type: [`u32`](api.md#u32)
+Type: [`u32`](../api.md#u32)
 
 Defined in C:/devkitPro/libctru/include/c3d/light.h:108
 

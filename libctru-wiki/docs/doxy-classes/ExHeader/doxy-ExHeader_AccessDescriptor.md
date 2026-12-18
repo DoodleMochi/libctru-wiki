@@ -18,8 +18,8 @@ Extended header access descriptor.
 
 | Return | Name | Description |
 |--------|------|-------------|
-| [`u8`](api.md#u8) | [`signature`](#signature-3)  | The signature of the access descriptor (RSA-2048-SHA256). |
-| [`u8`](api.md#u8) | [`ncchModulus`](#ncchmodulus)  | The modulus used for the above signature, with 65537 as public exponent. |
+| [`u8`](../api.md#u8) | [`signature`](#signature-3)  | The signature of the access descriptor (RSA-2048-SHA256). |
+| [`u8`](../api.md#u8) | [`ncchModulus`](#ncchmodulus)  | The modulus used for the above signature, with 65537 as public exponent. |
 | [`ExHeader_AccessControlInfo`](doxy-ExHeader_AccessControlInfo.md#exheader_accesscontrolinfo) | [`acli`](#acli)  | This is compared for equality with the first ACI by Process9, see [ExHeader_AccessControlInfo](doxy-ExHeader_AccessControlInfo.md#exheader_accesscontrolinfo). |
 
 ---

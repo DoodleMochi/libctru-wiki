@@ -18,9 +18,9 @@ Section of MCU storage area used by PTM.
 
 | Return | Name | Description |
 |--------|------|-------------|
-| [`u8`](api.md#u8) | [`lgy_playtime_data`](#lgy_playtime_data)  | Play time data for DS(i) mode (TWL_FIRM) and GBA Virtual Console (AGB_FIRM) titles. |
-| [`u8`](api.md#u8) | [`tmp_playtime_event`](#tmp_playtime_event)  | Backup playtime event periodically stored by PTM. |
-| [`u8`](api.md#u8) | [`unused1`](#unused1)  |  |
+| [`u8`](../api.md#u8) | [`lgy_playtime_data`](#lgy_playtime_data)  | Play time data for DS(i) mode (TWL_FIRM) and GBA Virtual Console (AGB_FIRM) titles. |
+| [`u8`](../api.md#u8) | [`tmp_playtime_event`](#tmp_playtime_event)  | Backup playtime event periodically stored by PTM. |
+| [`u8`](../api.md#u8) | [`unused1`](#unused1)  |  |
 
 ---
 

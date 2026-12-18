@@ -19,7 +19,7 @@ The code set info, dependencies and system info of a title (SCI).
 | Return | Name | Description |
 |--------|------|-------------|
 | [`ExHeader_CodeSetInfo`](doxy-ExHeader_CodeSetInfo.md#exheader_codesetinfo) | [`codeset_info`](#codeset_info)  | Code set info, see [ExHeader_CodeSetInfo](doxy-ExHeader_CodeSetInfo.md#exheader_codesetinfo). |
-| [`u64`](api.md#u64) | [`dependencies`](#dependencies)  | Title IDs of the titles that this program depends on. |
+| [`u64`](../api.md#u64) | [`dependencies`](#dependencies)  | Title IDs of the titles that this program depends on. |
 | [`ExHeader_SystemInfo`](doxy-ExHeader_SystemInfo.md#exheader_systeminfo) | [`system_info`](#system_info)  | System info, see [ExHeader_SystemInfo](doxy-ExHeader_SystemInfo.md#exheader_systeminfo). |
 
 ---

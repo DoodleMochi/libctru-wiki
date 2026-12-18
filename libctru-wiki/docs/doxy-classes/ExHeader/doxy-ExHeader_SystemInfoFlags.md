@@ -18,10 +18,10 @@ The system info flags and remaster version of a title.
 
 | Return | Name | Description |
 |--------|------|-------------|
-| [`u8`](api.md#u8) | [`reserved`](#reserved-12)  | Reserved. |
+| [`u8`](../api.md#u8) | [`reserved`](#reserved-12)  | Reserved. |
 | `bool` | [`compress_exefs_code`](#compress_exefs_code)  | Whether the ExeFS's .code section is compressed. |
 | `bool` | [`is_sd_application`](#is_sd_application)  | Whether the title is meant to be used on an SD card. |
-| [`u16`](api.md#u16) | [`remaster_version`](#remaster_version)  | Remaster version. |
+| [`u16`](../api.md#u16) | [`remaster_version`](#remaster_version)  | Remaster version. |
 
 ---
 
@@ -75,7 +75,7 @@ Whether the title is meant to be used on an SD card.
 u16 remaster_version
 ```
 
-Type: [`u16`](api.md#u16)
+Type: [`u16`](../api.md#u16)
 
 Defined in C:/devkitPro/libctru/include/3ds/exheader.h:78
 

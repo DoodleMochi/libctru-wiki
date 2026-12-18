@@ -18,9 +18,9 @@ The savedata size and jump ID of a title.
 
 | Return | Name | Description |
 |--------|------|-------------|
-| [`u64`](api.md#u64) | [`savedata_size`](#savedata_size)  | Savedata size. |
-| [`u64`](api.md#u64) | [`jump_id`](#jump_id)  | Jump ID. |
-| [`u8`](api.md#u8) | [`reserved`](#reserved-7)  | Reserved. |
+| [`u64`](../api.md#u64) | [`savedata_size`](#savedata_size)  | Savedata size. |
+| [`u64`](../api.md#u64) | [`jump_id`](#jump_id)  | Jump ID. |
+| [`u8`](../api.md#u8) | [`reserved`](#reserved-7)  | Reserved. |
 
 ---
 
@@ -32,7 +32,7 @@ The savedata size and jump ID of a title.
 u64 savedata_size
 ```
 
-Type: [`u64`](api.md#u64)
+Type: [`u64`](../api.md#u64)
 
 Defined in C:/devkitPro/libctru/include/3ds/exheader.h:105
 
@@ -48,7 +48,7 @@ Savedata size.
 u64 jump_id
 ```
 
-Type: [`u64`](api.md#u64)
+Type: [`u64`](../api.md#u64)
 
 Defined in C:/devkitPro/libctru/include/3ds/exheader.h:106
 

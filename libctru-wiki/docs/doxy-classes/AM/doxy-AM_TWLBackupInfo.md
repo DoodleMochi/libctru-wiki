@@ -18,12 +18,12 @@ Information about an exported DSiWare title.
 
 | Return | Name | Description |
 |--------|------|-------------|
-| [`u64`](api.md#u64) | [`titleId`](#titleid-4)  | Title ID of the exported title. |
-| [`u16`](api.md#u16) | [`groupId`](#groupid)  | Group ID (from the TMD). |
-| [`u16`](api.md#u16) | [`titleVersion`](#titleversion-1)  | Title version of the exported title. |
-| [`u32`](api.md#u32) | [`publicSaveSize`](#publicsavesize)  | public.sav size. |
-| [`u32`](api.md#u32) | [`privateSaveSize`](#privatesavesize)  | private.sav size. |
-| [`u64`](api.md#u64) | [`required_size`](#required_size)  | Total size (in bytes) required to install the exported title. |
+| [`u64`](../api.md#u64) | [`titleId`](#titleid-4)  | Title ID of the exported title. |
+| [`u16`](../api.md#u16) | [`groupId`](#groupid)  | Group ID (from the TMD). |
+| [`u16`](../api.md#u16) | [`titleVersion`](#titleversion-1)  | Title version of the exported title. |
+| [`u32`](../api.md#u32) | [`publicSaveSize`](#publicsavesize)  | public.sav size. |
+| [`u32`](../api.md#u32) | [`privateSaveSize`](#privatesavesize)  | private.sav size. |
+| [`u64`](../api.md#u64) | [`required_size`](#required_size)  | Total size (in bytes) required to install the exported title. |
 
 ---
 
@@ -35,7 +35,7 @@ Information about an exported DSiWare title.
 u64 titleId
 ```
 
-Type: [`u64`](api.md#u64)
+Type: [`u64`](../api.md#u64)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/am.h:101
 
@@ -51,7 +51,7 @@ Title ID of the exported title.
 u16 groupId
 ```
 
-Type: [`u16`](api.md#u16)
+Type: [`u16`](../api.md#u16)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/am.h:102
 
@@ -67,7 +67,7 @@ Group ID (from the TMD).
 u16 titleVersion
 ```
 
-Type: [`u16`](api.md#u16)
+Type: [`u16`](../api.md#u16)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/am.h:103
 
@@ -83,7 +83,7 @@ Title version of the exported title.
 u32 publicSaveSize
 ```
 
-Type: [`u32`](api.md#u32)
+Type: [`u32`](../api.md#u32)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/am.h:104
 
@@ -99,7 +99,7 @@ public.sav size.
 u32 privateSaveSize
 ```
 
-Type: [`u32`](api.md#u32)
+Type: [`u32`](../api.md#u32)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/am.h:105
 
@@ -115,7 +115,7 @@ private.sav size.
 u64 required_size
 ```
 
-Type: [`u64`](api.md#u64)
+Type: [`u64`](../api.md#u64)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/am.h:106
 

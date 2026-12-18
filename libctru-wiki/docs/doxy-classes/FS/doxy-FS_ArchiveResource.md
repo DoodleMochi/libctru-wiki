@@ -18,10 +18,10 @@ Archive resource information.
 
 | Return | Name | Description |
 |--------|------|-------------|
-| [`u32`](api.md#u32) | [`sectorSize`](#sectorsize)  | Size of each sector, in bytes. |
-| [`u32`](api.md#u32) | [`clusterSize`](#clustersize)  | Size of each cluster, in bytes. |
-| [`u32`](api.md#u32) | [`totalClusters`](#totalclusters)  | Total number of clusters. |
-| [`u32`](api.md#u32) | [`freeClusters`](#freeclusters)  | Number of free clusters. |
+| [`u32`](../api.md#u32) | [`sectorSize`](#sectorsize)  | Size of each sector, in bytes. |
+| [`u32`](../api.md#u32) | [`clusterSize`](#clustersize)  | Size of each cluster, in bytes. |
+| [`u32`](../api.md#u32) | [`totalClusters`](#totalclusters)  | Total number of clusters. |
+| [`u32`](../api.md#u32) | [`freeClusters`](#freeclusters)  | Number of free clusters. |
 
 ---
 
@@ -33,7 +33,7 @@ Archive resource information.
 u32 sectorSize
 ```
 
-Type: [`u32`](api.md#u32)
+Type: [`u32`](../api.md#u32)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/fs.h:175
 
@@ -49,7 +49,7 @@ Size of each sector, in bytes.
 u32 clusterSize
 ```
 
-Type: [`u32`](api.md#u32)
+Type: [`u32`](../api.md#u32)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/fs.h:176
 
@@ -65,7 +65,7 @@ Size of each cluster, in bytes.
 u32 totalClusters
 ```
 
-Type: [`u32`](api.md#u32)
+Type: [`u32`](../api.md#u32)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/fs.h:177
 
@@ -81,7 +81,7 @@ Total number of clusters.
 u32 freeClusters
 ```
 
-Type: [`u32`](api.md#u32)
+Type: [`u32`](../api.md#u32)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/fs.h:178
 

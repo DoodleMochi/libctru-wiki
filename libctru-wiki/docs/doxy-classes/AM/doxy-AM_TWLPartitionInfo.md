@@ -18,10 +18,10 @@ Information about the TWL NAND partition.
 
 | Return | Name | Description |
 |--------|------|-------------|
-| [`u64`](api.md#u64) | [`capacity`](#capacity-1)  | Total capacity. |
-| [`u64`](api.md#u64) | [`freeSpace`](#freespace)  | Total free space. |
-| [`u64`](api.md#u64) | [`titlesCapacity`](#titlescapacity)  | Capacity for titles. |
-| [`u64`](api.md#u64) | [`titlesFreeSpace`](#titlesfreespace)  | Free space for titles. |
+| [`u64`](../api.md#u64) | [`capacity`](#capacity-1)  | Total capacity. |
+| [`u64`](../api.md#u64) | [`freeSpace`](#freespace)  | Total free space. |
+| [`u64`](../api.md#u64) | [`titlesCapacity`](#titlescapacity)  | Capacity for titles. |
+| [`u64`](../api.md#u64) | [`titlesFreeSpace`](#titlesfreespace)  | Free space for titles. |
 
 ---
 
@@ -33,7 +33,7 @@ Information about the TWL NAND partition.
 u64 capacity
 ```
 
-Type: [`u64`](api.md#u64)
+Type: [`u64`](../api.md#u64)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/am.h:111
 
@@ -49,7 +49,7 @@ Total capacity.
 u64 freeSpace
 ```
 
-Type: [`u64`](api.md#u64)
+Type: [`u64`](../api.md#u64)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/am.h:112
 
@@ -65,7 +65,7 @@ Total free space.
 u64 titlesCapacity
 ```
 
-Type: [`u64`](api.md#u64)
+Type: [`u64`](../api.md#u64)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/am.h:113
 
@@ -81,7 +81,7 @@ Capacity for titles.
 u64 titlesFreeSpace
 ```
 
-Type: [`u64`](api.md#u64)
+Type: [`u64`](../api.md#u64)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/am.h:114
 

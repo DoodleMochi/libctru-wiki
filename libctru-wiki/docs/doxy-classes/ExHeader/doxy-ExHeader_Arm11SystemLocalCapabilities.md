@@ -18,13 +18,13 @@ The ARM11 system-local capabilities of a title.
 
 | Return | Name | Description |
 |--------|------|-------------|
-| [`u64`](api.md#u64) | [`title_id`](#title_id)  | Title ID. |
+| [`u64`](../api.md#u64) | [`title_id`](#title_id)  | Title ID. |
 | [`ExHeader_Arm11CoreInfo`](doxy-ExHeader_Arm11CoreInfo.md#exheader_arm11coreinfo) | [`core_info`](#core_info)  | Core info, see [ExHeader_Arm11CoreInfo](doxy-ExHeader_Arm11CoreInfo.md#exheader_arm11coreinfo). |
-| [`u16`](api.md#u16) | [`reslimits`](#reslimits)  | Resource limit descriptors, only "CpuTime" (first byte) sems to be used. |
+| [`u16`](../api.md#u16) | [`reslimits`](#reslimits)  | Resource limit descriptors, only "CpuTime" (first byte) sems to be used. |
 | [`ExHeader_Arm11StorageInfo`](doxy-ExHeader_Arm11StorageInfo.md#exheader_arm11storageinfo) | [`storage_info`](#storage_info)  | Storage info, see [ExHeader_Arm11StorageInfo](doxy-ExHeader_Arm11StorageInfo.md#exheader_arm11storageinfo). |
 | `char` | [`service_access`](#service_access)  | List of the services the title has access to. Limited to 32 prior to system version 9.3. |
-| [`u8`](api.md#u8) | [`reserved`](#reserved-17)  | Reserved. |
-| [`ResourceLimitCategory`](api.md#resourcelimitcategory) | [`reslimit_category`](#reslimit_category)  | Resource limit category, see [ExHeader_Arm11SystemLocalCapabilities](#exheader_arm11systemlocalcapabilities). |
+| [`u8`](../api.md#u8) | [`reserved`](#reserved-17)  | Reserved. |
+| [`ResourceLimitCategory`](../api.md#resourcelimitcategory) | [`reslimit_category`](#reslimit_category)  | Resource limit category, see [ExHeader_Arm11SystemLocalCapabilities](#exheader_arm11systemlocalcapabilities). |
 
 ---
 
@@ -36,7 +36,7 @@ The ARM11 system-local capabilities of a title.
 u64 title_id
 ```
 
-Type: [`u64`](api.md#u64)
+Type: [`u64`](../api.md#u64)
 
 Defined in C:/devkitPro/libctru/include/3ds/exheader.h:148
 
@@ -126,7 +126,7 @@ Reserved.
 ResourceLimitCategory reslimit_category
 ```
 
-Type: [`ResourceLimitCategory`](api.md#resourcelimitcategory)
+Type: [`ResourceLimitCategory`](../api.md#resourcelimitcategory)
 
 Defined in C:/devkitPro/libctru/include/3ds/exheader.h:154
 

@@ -18,10 +18,10 @@ Contains basic information about a title.
 
 | Return | Name | Description |
 |--------|------|-------------|
-| [`u64`](api.md#u64) | [`titleID`](#titleid-1)  | The title's ID. |
-| [`u64`](api.md#u64) | [`size`](#size-5)  | The title's installed size. |
-| [`u16`](api.md#u16) | [`version`](#version-4)  | The title's version. |
-| [`u32`](api.md#u32) | [`titleType`](#titletype)  | The title's type from the TMD. |
+| [`u64`](../api.md#u64) | [`titleID`](#titleid-1)  | The title's ID. |
+| [`u64`](../api.md#u64) | [`size`](#size-5)  | The title's installed size. |
+| [`u16`](../api.md#u16) | [`version`](#version-4)  | The title's version. |
+| [`u32`](../api.md#u32) | [`titleType`](#titletype)  | The title's type from the TMD. |
 
 ---
 
@@ -33,7 +33,7 @@ Contains basic information about a title.
 u64 titleID
 ```
 
-Type: [`u64`](api.md#u64)
+Type: [`u64`](../api.md#u64)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/am.h:12
 
@@ -49,7 +49,7 @@ The title's ID.
 u64 size
 ```
 
-Type: [`u64`](api.md#u64)
+Type: [`u64`](../api.md#u64)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/am.h:13
 
@@ -65,7 +65,7 @@ The title's installed size.
 u16 version
 ```
 
-Type: [`u16`](api.md#u16)
+Type: [`u16`](../api.md#u16)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/am.h:14
 
@@ -81,7 +81,7 @@ The title's version.
 u32 titleType
 ```
 
-Type: [`u32`](api.md#u32)
+Type: [`u32`](../api.md#u32)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/am.h:15
 

@@ -12,7 +12,7 @@ Defined in C:/devkitPro/libctru/include/c2d/base.h:46
 
 | Return | Name | Description |
 |--------|------|-------------|
-| [`u32`](api.md#u32) | [`color`](#color)  | RGB tint color and Alpha transparency. |
+| [`u32`](../api.md#u32) | [`color`](#color)  | RGB tint color and Alpha transparency. |
 | `float` | [`blend`](#blend)  | Blending strength of the tint color (0.0~1.0). |
 
 ---
@@ -25,7 +25,7 @@ Defined in C:/devkitPro/libctru/include/c2d/base.h:46
 u32 color
 ```
 
-Type: [`u32`](api.md#u32)
+Type: [`u32`](../api.md#u32)
 
 Defined in C:/devkitPro/libctru/include/c2d/base.h:48
 

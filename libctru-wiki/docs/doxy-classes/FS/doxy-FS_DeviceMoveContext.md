@@ -18,8 +18,8 @@ Device move context.
 
 | Return | Name | Description |
 |--------|------|-------------|
-| [`u8`](api.md#u8) | [`ivs`](#ivs)  | IVs. |
-| [`u8`](api.md#u8) | [`encryptParameter`](#encryptparameter)  | Encrypt parameter. |
+| [`u8`](../api.md#u8) | [`ivs`](#ivs)  | IVs. |
+| [`u8`](../api.md#u8) | [`encryptParameter`](#encryptparameter)  | Encrypt parameter. |
 
 ---
 

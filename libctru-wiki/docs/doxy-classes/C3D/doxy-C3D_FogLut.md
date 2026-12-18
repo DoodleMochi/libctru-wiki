@@ -12,7 +12,7 @@ Defined in C:/devkitPro/libctru/include/c3d/fog.h:5
 
 | Return | Name | Description |
 |--------|------|-------------|
-| [`u32`](api.md#u32) | [`data`](#data-3)  |  |
+| [`u32`](../api.md#u32) | [`data`](#data-3)  |  |
 
 ---
 

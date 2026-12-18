@@ -12,15 +12,15 @@ Defined in C:/devkitPro/libctru/include/c3d/proctex.h:15
 
 | Return | Name | Description |
 |--------|------|-------------|
-| [`u32`](api.md#u32) | [`uClamp`](#uclamp)  |  |
-| [`u32`](api.md#u32) | [`vClamp`](#vclamp)  |  |
-| [`u32`](api.md#u32) | [`rgbFunc`](#rgbfunc)  |  |
-| [`u32`](api.md#u32) | [`alphaFunc`](#alphafunc)  |  |
+| [`u32`](../api.md#u32) | [`uClamp`](#uclamp)  |  |
+| [`u32`](../api.md#u32) | [`vClamp`](#vclamp)  |  |
+| [`u32`](../api.md#u32) | [`rgbFunc`](#rgbfunc)  |  |
+| [`u32`](../api.md#u32) | [`alphaFunc`](#alphafunc)  |  |
 | `bool` | [`alphaSeparate`](#alphaseparate)  |  |
 | `bool` | [`enableNoise`](#enablenoise)  |  |
-| [`u32`](api.md#u32) | [`uShift`](#ushift)  |  |
-| [`u32`](api.md#u32) | [`vShift`](#vshift)  |  |
-| [`u32`](api.md#u32) | [`lodBiasLow`](#lodbiaslow)  |  |
+| [`u32`](../api.md#u32) | [`uShift`](#ushift)  |  |
+| [`u32`](../api.md#u32) | [`vShift`](#vshift)  |  |
+| [`u32`](../api.md#u32) | [`lodBiasLow`](#lodbiaslow)  |  |
 
 ---
 
@@ -32,7 +32,7 @@ Defined in C:/devkitPro/libctru/include/c3d/proctex.h:15
 u32 uClamp
 ```
 
-Type: [`u32`](api.md#u32)
+Type: [`u32`](../api.md#u32)
 
 Defined in C:/devkitPro/libctru/include/c3d/proctex.h:17
 
@@ -46,7 +46,7 @@ Defined in C:/devkitPro/libctru/include/c3d/proctex.h:17
 u32 vClamp
 ```
 
-Type: [`u32`](api.md#u32)
+Type: [`u32`](../api.md#u32)
 
 Defined in C:/devkitPro/libctru/include/c3d/proctex.h:18
 
@@ -60,7 +60,7 @@ Defined in C:/devkitPro/libctru/include/c3d/proctex.h:18
 u32 rgbFunc
 ```
 
-Type: [`u32`](api.md#u32)
+Type: [`u32`](../api.md#u32)
 
 Defined in C:/devkitPro/libctru/include/c3d/proctex.h:19
 
@@ -74,7 +74,7 @@ Defined in C:/devkitPro/libctru/include/c3d/proctex.h:19
 u32 alphaFunc
 ```
 
-Type: [`u32`](api.md#u32)
+Type: [`u32`](../api.md#u32)
 
 Defined in C:/devkitPro/libctru/include/c3d/proctex.h:20
 
@@ -112,7 +112,7 @@ Defined in C:/devkitPro/libctru/include/c3d/proctex.h:22
 u32 uShift
 ```
 
-Type: [`u32`](api.md#u32)
+Type: [`u32`](../api.md#u32)
 
 Defined in C:/devkitPro/libctru/include/c3d/proctex.h:23
 
@@ -126,7 +126,7 @@ Defined in C:/devkitPro/libctru/include/c3d/proctex.h:23
 u32 vShift
 ```
 
-Type: [`u32`](api.md#u32)
+Type: [`u32`](../api.md#u32)
 
 Defined in C:/devkitPro/libctru/include/c3d/proctex.h:24
 
@@ -140,7 +140,7 @@ Defined in C:/devkitPro/libctru/include/c3d/proctex.h:24
 u32 lodBiasLow
 ```
 
-Type: [`u32`](api.md#u32)
+Type: [`u32`](../api.md#u32)
 
 Defined in C:/devkitPro/libctru/include/c3d/proctex.h:25
 

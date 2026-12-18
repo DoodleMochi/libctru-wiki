@@ -18,14 +18,14 @@ Connection status struct.
 
 | Return | Name | Description |
 |--------|------|-------------|
-| [`u32`](api.md#u32) | [`status`](#status-1)  |  |
-| [`u32`](api.md#u32) | [`unk_x4`](#unk_x4-1)  |  |
-| [`u16`](api.md#u16) | [`cur_NetworkNodeID`](#cur_networknodeid)  |  |
-| [`u16`](api.md#u16) | [`unk_xa`](#unk_xa)  |  |
-| [`u32`](api.md#u32) | [`unk_xc`](#unk_xc)  |  |
-| [`u8`](api.md#u8) | [`total_nodes`](#total_nodes-1)  |  |
-| [`u8`](api.md#u8) | [`max_nodes`](#max_nodes-1)  |  |
-| [`u16`](api.md#u16) | [`node_bitmask`](#node_bitmask)  |  |
+| [`u32`](../api.md#u32) | [`status`](#status-1)  |  |
+| [`u32`](../api.md#u32) | [`unk_x4`](#unk_x4-1)  |  |
+| [`u16`](../api.md#u16) | [`cur_NetworkNodeID`](#cur_networknodeid)  |  |
+| [`u16`](../api.md#u16) | [`unk_xa`](#unk_xa)  |  |
+| [`u32`](../api.md#u32) | [`unk_xc`](#unk_xc)  |  |
+| [`u8`](../api.md#u8) | [`total_nodes`](#total_nodes-1)  |  |
+| [`u8`](../api.md#u8) | [`max_nodes`](#max_nodes-1)  |  |
+| [`u16`](../api.md#u16) | [`node_bitmask`](#node_bitmask)  |  |
 
 ---
 
@@ -37,7 +37,7 @@ Connection status struct.
 u32 status
 ```
 
-Type: [`u32`](api.md#u32)
+Type: [`u32`](../api.md#u32)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/uds.h:49
 
@@ -51,7 +51,7 @@ Defined in C:/devkitPro/libctru/include/3ds/services/uds.h:49
 u32 unk_x4
 ```
 
-Type: [`u32`](api.md#u32)
+Type: [`u32`](../api.md#u32)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/uds.h:50
 
@@ -65,7 +65,7 @@ Defined in C:/devkitPro/libctru/include/3ds/services/uds.h:50
 u16 cur_NetworkNodeID
 ```
 
-Type: [`u16`](api.md#u16)
+Type: [`u16`](../api.md#u16)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/uds.h:51
 
@@ -79,7 +79,7 @@ Defined in C:/devkitPro/libctru/include/3ds/services/uds.h:51
 u16 unk_xa
 ```
 
-Type: [`u16`](api.md#u16)
+Type: [`u16`](../api.md#u16)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/uds.h:52
 
@@ -105,7 +105,7 @@ Defined in C:/devkitPro/libctru/include/3ds/services/uds.h:53
 u8 total_nodes
 ```
 
-Type: [`u8`](api.md#u8)
+Type: [`u8`](../api.md#u8)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/uds.h:55
 
@@ -119,7 +119,7 @@ Defined in C:/devkitPro/libctru/include/3ds/services/uds.h:55
 u8 max_nodes
 ```
 
-Type: [`u8`](api.md#u8)
+Type: [`u8`](../api.md#u8)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/uds.h:56
 
@@ -133,7 +133,7 @@ Defined in C:/devkitPro/libctru/include/3ds/services/uds.h:56
 u16 node_bitmask
 ```
 
-Type: [`u16`](api.md#u16)
+Type: [`u16`](../api.md#u16)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/uds.h:57
 

@@ -18,14 +18,14 @@ AmiiboSettings structure, see also here: [https://3dbrew.org/wiki/NFC:GetAmiiboS
 
 | Return | Name | Description |
 |--------|------|-------------|
-| [`u8`](api.md#u8) | [`mii`](#mii-3)  |  |
-| [`u16`](api.md#u16) | [`nickname`](#nickname)  | "Owner Mii." |
-| [`u8`](api.md#u8) | [`flags`](#flags-10)  | "UTF-16BE Amiibo nickname." |
-| [`u8`](api.md#u8) | [`countrycodeid`](#countrycodeid)  | "This is plaintext_amiibosettingsdata[0] & 0xF." See also the NFC_amiiboFlag enums. |
-| [`u16`](api.md#u16) | [`setupdate_year`](#setupdate_year)  | "This is plaintext_amiibosettingsdata[1]." "Country Code ID, from the system which setup this amiibo." |
-| [`u8`](api.md#u8) | [`setupdate_month`](#setupdate_month)  |  |
-| [`u8`](api.md#u8) | [`setupdate_day`](#setupdate_day)  |  |
-| [`u8`](api.md#u8) | [`unk_x7c`](#unk_x7c)  |  |
+| [`u8`](../api.md#u8) | [`mii`](#mii-3)  |  |
+| [`u16`](../api.md#u16) | [`nickname`](#nickname)  | "Owner Mii." |
+| [`u8`](../api.md#u8) | [`flags`](#flags-10)  | "UTF-16BE Amiibo nickname." |
+| [`u8`](../api.md#u8) | [`countrycodeid`](#countrycodeid)  | "This is plaintext_amiibosettingsdata[0] & 0xF." See also the NFC_amiiboFlag enums. |
+| [`u16`](../api.md#u16) | [`setupdate_year`](#setupdate_year)  | "This is plaintext_amiibosettingsdata[1]." "Country Code ID, from the system which setup this amiibo." |
+| [`u8`](../api.md#u8) | [`setupdate_month`](#setupdate_month)  |  |
+| [`u8`](../api.md#u8) | [`setupdate_day`](#setupdate_day)  |  |
+| [`u8`](../api.md#u8) | [`unk_x7c`](#unk_x7c)  |  |
 
 ---
 
@@ -63,7 +63,7 @@ Defined in C:/devkitPro/libctru/include/3ds/services/nfc.h:60
 u8 flags
 ```
 
-Type: [`u8`](api.md#u8)
+Type: [`u8`](../api.md#u8)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/nfc.h:61
 
@@ -79,7 +79,7 @@ Defined in C:/devkitPro/libctru/include/3ds/services/nfc.h:61
 u8 countrycodeid
 ```
 
-Type: [`u8`](api.md#u8)
+Type: [`u8`](../api.md#u8)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/nfc.h:62
 
@@ -95,7 +95,7 @@ Defined in C:/devkitPro/libctru/include/3ds/services/nfc.h:62
 u16 setupdate_year
 ```
 
-Type: [`u16`](api.md#u16)
+Type: [`u16`](../api.md#u16)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/nfc.h:63
 
@@ -111,7 +111,7 @@ Defined in C:/devkitPro/libctru/include/3ds/services/nfc.h:63
 u8 setupdate_month
 ```
 
-Type: [`u8`](api.md#u8)
+Type: [`u8`](../api.md#u8)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/nfc.h:64
 
@@ -125,7 +125,7 @@ Defined in C:/devkitPro/libctru/include/3ds/services/nfc.h:64
 u8 setupdate_day
 ```
 
-Type: [`u8`](api.md#u8)
+Type: [`u8`](../api.md#u8)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/nfc.h:65
 

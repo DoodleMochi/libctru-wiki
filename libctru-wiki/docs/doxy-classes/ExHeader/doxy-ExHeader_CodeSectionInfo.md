@@ -18,9 +18,9 @@ Information about a title's section.
 
 | Return | Name | Description |
 |--------|------|-------------|
-| [`u32`](api.md#u32) | [`address`](#address-1)  | The address of the section. |
-| [`u32`](api.md#u32) | [`num_pages`](#num_pages)  | The number of pages the section occupies. |
-| [`u32`](api.md#u32) | [`size`](#size-14)  | The size of the section. |
+| [`u32`](../api.md#u32) | [`address`](#address-1)  | The address of the section. |
+| [`u32`](../api.md#u32) | [`num_pages`](#num_pages)  | The number of pages the section occupies. |
+| [`u32`](../api.md#u32) | [`size`](#size-14)  | The size of the section. |
 
 ---
 
@@ -32,7 +32,7 @@ Information about a title's section.
 u32 address
 ```
 
-Type: [`u32`](api.md#u32)
+Type: [`u32`](../api.md#u32)
 
 Defined in C:/devkitPro/libctru/include/3ds/exheader.h:84
 
@@ -48,7 +48,7 @@ The address of the section.
 u32 num_pages
 ```
 
-Type: [`u32`](api.md#u32)
+Type: [`u32`](../api.md#u32)
 
 Defined in C:/devkitPro/libctru/include/3ds/exheader.h:85
 
@@ -64,7 +64,7 @@ The number of pages the section occupies.
 u32 size
 ```
 
-Type: [`u32`](api.md#u32)
+Type: [`u32`](../api.md#u32)
 
 Defined in C:/devkitPro/libctru/include/3ds/exheader.h:86
 

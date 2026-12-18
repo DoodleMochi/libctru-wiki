@@ -12,9 +12,9 @@ Defined in C:/devkitPro/libctru/include/c3d/texture.h:35
 
 | Return | Name | Description |
 |--------|------|-------------|
-| [`u16`](api.md#u16) | [`lodBias`](#lodbias)  |  |
-| [`u8`](api.md#u8) | [`maxLevel`](#maxlevel)  |  |
-| [`u8`](api.md#u8) | [`minLevel`](#minlevel)  |  |
+| [`u16`](../api.md#u16) | [`lodBias`](#lodbias)  |  |
+| [`u8`](../api.md#u8) | [`maxLevel`](#maxlevel)  |  |
+| [`u8`](../api.md#u8) | [`minLevel`](#minlevel)  |  |
 
 ---
 
@@ -26,7 +26,7 @@ Defined in C:/devkitPro/libctru/include/c3d/texture.h:35
 u16 lodBias
 ```
 
-Type: [`u16`](api.md#u16)
+Type: [`u16`](../api.md#u16)
 
 Defined in C:/devkitPro/libctru/include/c3d/texture.h:37
 
@@ -40,7 +40,7 @@ Defined in C:/devkitPro/libctru/include/c3d/texture.h:37
 u8 maxLevel
 ```
 
-Type: [`u8`](api.md#u8)
+Type: [`u8`](../api.md#u8)
 
 Defined in C:/devkitPro/libctru/include/c3d/texture.h:38
 
@@ -54,7 +54,7 @@ Defined in C:/devkitPro/libctru/include/c3d/texture.h:38
 u8 minLevel
 ```
 
-Type: [`u8`](api.md#u8)
+Type: [`u8`](../api.md#u8)
 
 Defined in C:/devkitPro/libctru/include/c3d/texture.h:39
 

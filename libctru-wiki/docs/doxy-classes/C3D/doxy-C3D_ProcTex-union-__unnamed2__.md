@@ -12,7 +12,7 @@ Defined in C:/devkitPro/libctru/include/c3d/proctex.h:37
 
 | Return | Name | Description |
 |--------|------|-------------|
-| [`u32`](api.md#u32) | [`proctex2`](#proctex2)  |  |
+| [`u32`](../api.md#u32) | [`proctex2`](#proctex2)  |  |
 | `struct C3D_ProcTex::@104363135265254043153120314232203137171142176215::@241116203160216351365212100133273127250136337233` | [`@130360313122343036064021167171034263151231147350`](#130360313122343036064021167171034263151231147350)  |  |
 
 ---
@@ -25,7 +25,7 @@ Defined in C:/devkitPro/libctru/include/c3d/proctex.h:37
 u32 proctex2
 ```
 
-Type: [`u32`](api.md#u32)
+Type: [`u32`](../api.md#u32)
 
 Defined in C:/devkitPro/libctru/include/c3d/proctex.h:39
 

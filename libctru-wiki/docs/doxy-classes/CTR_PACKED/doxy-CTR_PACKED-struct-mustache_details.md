@@ -14,9 +14,9 @@ Mustache details.
 
 | Return | Name | Description |
 |--------|------|-------------|
-| [`u16`](api.md#u16) | [`mouth_yposition`](#mouth_yposition)  |  |
-| [`u16`](api.md#u16) | [`mustache_style`](#mustache_style)  |  |
-| [`u16`](api.md#u16) | [`_pad`](#_pad-7)  |  |
+| [`u16`](../api.md#u16) | [`mouth_yposition`](#mouth_yposition)  |  |
+| [`u16`](../api.md#u16) | [`mustache_style`](#mustache_style)  |  |
+| [`u16`](../api.md#u16) | [`_pad`](#_pad-7)  |  |
 
 ---
 
@@ -28,7 +28,7 @@ Mustache details.
 u16 mouth_yposition
 ```
 
-Type: [`u16`](api.md#u16)
+Type: [`u16`](../api.md#u16)
 
 Defined in C:/devkitPro/libctru/include/3ds/mii.h:137
 
@@ -42,7 +42,7 @@ Defined in C:/devkitPro/libctru/include/3ds/mii.h:137
 u16 mustache_style
 ```
 
-Type: [`u16`](api.md#u16)
+Type: [`u16`](../api.md#u16)
 
 Defined in C:/devkitPro/libctru/include/3ds/mii.h:138
 
@@ -56,7 +56,7 @@ Defined in C:/devkitPro/libctru/include/3ds/mii.h:138
 u16 _pad
 ```
 
-Type: [`u16`](api.md#u16)
+Type: [`u16`](../api.md#u16)
 
 Defined in C:/devkitPro/libctru/include/3ds/mii.h:139
 

@@ -18,8 +18,8 @@ The ARM9 access control of a title.
 
 | Return | Name | Description |
 |--------|------|-------------|
-| [`u8`](api.md#u8) | [`descriptors`](#descriptors)  | Process9 FS descriptors, see 3dbrew. |
-| [`u8`](api.md#u8) | [`descriptor_version`](#descriptor_version)  | Descriptor version. |
+| [`u8`](../api.md#u8) | [`descriptors`](#descriptors)  | Process9 FS descriptors, see 3dbrew. |
+| [`u8`](../api.md#u8) | [`descriptor_version`](#descriptor_version)  | Descriptor version. |
 
 ---
 
@@ -45,7 +45,7 @@ Process9 FS descriptors, see 3dbrew.
 u8 descriptor_version
 ```
 
-Type: [`u8`](api.md#u8)
+Type: [`u8`](../api.md#u8)
 
 Defined in C:/devkitPro/libctru/include/3ds/exheader.h:168
 

@@ -18,9 +18,9 @@ Program information.
 
 | Return | Name | Description |
 |--------|------|-------------|
-| [`u64`](api.md#u64) | [`programId`](#programid)  | Program ID. |
-| [`FS_MediaType`](api.md#fs_mediatype) | [`mediaType`](#mediatype)  | Media type. |
-| [`u8`](api.md#u8) | [`padding`](#padding-6)  | Padding. |
+| [`u64`](../api.md#u64) | [`programId`](#programid)  | Program ID. |
+| [`FS_MediaType`](../api.md#fs_mediatype) | [`mediaType`](#mediatype)  | Media type. |
+| [`u8`](../api.md#u8) | [`padding`](#padding-6)  | Padding. |
 
 ---
 
@@ -32,7 +32,7 @@ Program information.
 u64 programId
 ```
 
-Type: [`u64`](api.md#u64)
+Type: [`u64`](../api.md#u64)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/fs.h:184
 
@@ -48,7 +48,7 @@ Program ID.
 FS_MediaType mediaType
 ```
 
-Type: [`FS_MediaType`](api.md#fs_mediatype)
+Type: [`FS_MediaType`](../api.md#fs_mediatype)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/fs.h:185
 

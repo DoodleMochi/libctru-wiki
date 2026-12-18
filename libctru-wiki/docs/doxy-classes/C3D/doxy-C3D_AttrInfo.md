@@ -12,8 +12,8 @@ Defined in C:/devkitPro/libctru/include/c3d/attribs.h:4
 
 | Return | Name | Description |
 |--------|------|-------------|
-| [`u32`](api.md#u32) | [`flags`](#flags-5)  |  |
-| [`u64`](api.md#u64) | [`permutation`](#permutation)  |  |
+| [`u32`](../api.md#u32) | [`flags`](#flags-5)  |  |
+| [`u64`](../api.md#u64) | [`permutation`](#permutation)  |  |
 | `int` | [`attrCount`](#attrcount)  |  |
 
 ---
@@ -38,7 +38,7 @@ Defined in C:/devkitPro/libctru/include/c3d/attribs.h:6
 u64 permutation
 ```
 
-Type: [`u64`](api.md#u64)
+Type: [`u64`](../api.md#u64)
 
 Defined in C:/devkitPro/libctru/include/c3d/attribs.h:7
 

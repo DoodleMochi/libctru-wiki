@@ -12,8 +12,8 @@ Defined in C:/devkitPro/libctru/include/c3d/texture.h:23
 
 | Return | Name | Description |
 |--------|------|-------------|
-| [`u16`](api.md#u16) | [`height`](#height)  |  |
-| [`u16`](api.md#u16) | [`width`](#width-1)  |  |
+| [`u16`](../api.md#u16) | [`height`](#height)  |  |
+| [`u16`](../api.md#u16) | [`width`](#width-1)  |  |
 
 ---
 
@@ -25,7 +25,7 @@ Defined in C:/devkitPro/libctru/include/c3d/texture.h:23
 u16 height
 ```
 
-Type: [`u16`](api.md#u16)
+Type: [`u16`](../api.md#u16)
 
 Defined in C:/devkitPro/libctru/include/c3d/texture.h:25
 
@@ -39,7 +39,7 @@ Defined in C:/devkitPro/libctru/include/c3d/texture.h:25
 u16 width
 ```
 
-Type: [`u16`](api.md#u16)
+Type: [`u16`](../api.md#u16)
 
 Defined in C:/devkitPro/libctru/include/c3d/texture.h:26
 

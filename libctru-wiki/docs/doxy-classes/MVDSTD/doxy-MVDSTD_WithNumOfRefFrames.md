@@ -12,8 +12,8 @@ Defined in C:/devkitPro/libctru/include/3ds/services/mvd.h:130
 
 | Return | Name | Description |
 |--------|------|-------------|
-| [`u8`](api.md#u8) | [`enable`](#enable-2)  |  |
-| [`u8`](api.md#u8) | [`ref_frames`](#ref_frames)  |  |
+| [`u8`](../api.md#u8) | [`enable`](#enable-2)  |  |
+| [`u8`](../api.md#u8) | [`ref_frames`](#ref_frames)  |  |
 
 ---
 
@@ -25,7 +25,7 @@ Defined in C:/devkitPro/libctru/include/3ds/services/mvd.h:130
 u8 enable
 ```
 
-Type: [`u8`](api.md#u8)
+Type: [`u8`](../api.md#u8)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/mvd.h:132
 
@@ -39,7 +39,7 @@ Defined in C:/devkitPro/libctru/include/3ds/services/mvd.h:132
 u8 ref_frames
 ```
 
-Type: [`u8`](api.md#u8)
+Type: [`u8`](../api.md#u8)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/mvd.h:133
 

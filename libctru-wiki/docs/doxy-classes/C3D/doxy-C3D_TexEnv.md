@@ -12,14 +12,14 @@ Defined in C:/devkitPro/libctru/include/c3d/texenv.h:4
 
 | Return | Name | Description |
 |--------|------|-------------|
-| [`u16`](api.md#u16) | [`srcRgb`](#srcrgb)  |  |
-| [`u16`](api.md#u16) | [`srcAlpha`](#srcalpha)  |  |
+| [`u16`](../api.md#u16) | [`srcRgb`](#srcrgb)  |  |
+| [`u16`](../api.md#u16) | [`srcAlpha`](#srcalpha)  |  |
 | `union C3D_TexEnv::@174252007347140176366352023372331244145110273074` | [`@177375214274347036366312231051060345175062144202`](#177375214274347036366312231051060345175062144202)  |  |
-| [`u16`](api.md#u16) | [`funcRgb`](#funcrgb)  |  |
-| [`u16`](api.md#u16) | [`funcAlpha`](#funcalpha)  |  |
-| [`u32`](api.md#u32) | [`color`](#color-2)  |  |
-| [`u16`](api.md#u16) | [`scaleRgb`](#scalergb)  |  |
-| [`u16`](api.md#u16) | [`scaleAlpha`](#scalealpha)  |  |
+| [`u16`](../api.md#u16) | [`funcRgb`](#funcrgb)  |  |
+| [`u16`](../api.md#u16) | [`funcAlpha`](#funcalpha)  |  |
+| [`u32`](../api.md#u32) | [`color`](#color-2)  |  |
+| [`u16`](../api.md#u16) | [`scaleRgb`](#scalergb)  |  |
+| [`u16`](../api.md#u16) | [`scaleAlpha`](#scalealpha)  |  |
 
 ---
 
@@ -31,7 +31,7 @@ Defined in C:/devkitPro/libctru/include/c3d/texenv.h:4
 u16 srcRgb
 ```
 
-Type: [`u16`](api.md#u16)
+Type: [`u16`](../api.md#u16)
 
 Defined in C:/devkitPro/libctru/include/c3d/texenv.h:6
 
@@ -45,7 +45,7 @@ Defined in C:/devkitPro/libctru/include/c3d/texenv.h:6
 u16 srcAlpha
 ```
 
-Type: [`u16`](api.md#u16)
+Type: [`u16`](../api.md#u16)
 
 Defined in C:/devkitPro/libctru/include/c3d/texenv.h:6
 
@@ -71,7 +71,7 @@ Defined in C:/devkitPro/libctru/include/c3d/texenv.h:11
 u16 funcRgb
 ```
 
-Type: [`u16`](api.md#u16)
+Type: [`u16`](../api.md#u16)
 
 Defined in C:/devkitPro/libctru/include/c3d/texenv.h:12
 
@@ -85,7 +85,7 @@ Defined in C:/devkitPro/libctru/include/c3d/texenv.h:12
 u16 funcAlpha
 ```
 
-Type: [`u16`](api.md#u16)
+Type: [`u16`](../api.md#u16)
 
 Defined in C:/devkitPro/libctru/include/c3d/texenv.h:12
 
@@ -99,7 +99,7 @@ Defined in C:/devkitPro/libctru/include/c3d/texenv.h:12
 u32 color
 ```
 
-Type: [`u32`](api.md#u32)
+Type: [`u32`](../api.md#u32)
 
 Defined in C:/devkitPro/libctru/include/c3d/texenv.h:13
 
@@ -113,7 +113,7 @@ Defined in C:/devkitPro/libctru/include/c3d/texenv.h:13
 u16 scaleRgb
 ```
 
-Type: [`u16`](api.md#u16)
+Type: [`u16`](../api.md#u16)
 
 Defined in C:/devkitPro/libctru/include/c3d/texenv.h:14
 
@@ -127,7 +127,7 @@ Defined in C:/devkitPro/libctru/include/c3d/texenv.h:14
 u16 scaleAlpha
 ```
 
-Type: [`u16`](api.md#u16)
+Type: [`u16`](../api.md#u16)
 
 Defined in C:/devkitPro/libctru/include/c3d/texenv.h:14
 

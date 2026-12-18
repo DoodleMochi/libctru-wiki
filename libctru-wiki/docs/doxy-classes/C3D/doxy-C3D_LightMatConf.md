@@ -12,10 +12,10 @@ Defined in C:/devkitPro/libctru/include/c3d/light.h:96
 
 | Return | Name | Description |
 |--------|------|-------------|
-| [`u32`](api.md#u32) | [`specular0`](#specular0-2)  |  |
-| [`u32`](api.md#u32) | [`specular1`](#specular1-2)  |  |
-| [`u32`](api.md#u32) | [`diffuse`](#diffuse-2)  |  |
-| [`u32`](api.md#u32) | [`ambient`](#ambient-4)  |  |
+| [`u32`](../api.md#u32) | [`specular0`](#specular0-2)  |  |
+| [`u32`](../api.md#u32) | [`specular1`](#specular1-2)  |  |
+| [`u32`](../api.md#u32) | [`diffuse`](#diffuse-2)  |  |
+| [`u32`](../api.md#u32) | [`ambient`](#ambient-4)  |  |
 
 ---
 
@@ -27,7 +27,7 @@ Defined in C:/devkitPro/libctru/include/c3d/light.h:96
 u32 specular0
 ```
 
-Type: [`u32`](api.md#u32)
+Type: [`u32`](../api.md#u32)
 
 Defined in C:/devkitPro/libctru/include/c3d/light.h:98
 
@@ -41,7 +41,7 @@ Defined in C:/devkitPro/libctru/include/c3d/light.h:98
 u32 specular1
 ```
 
-Type: [`u32`](api.md#u32)
+Type: [`u32`](../api.md#u32)
 
 Defined in C:/devkitPro/libctru/include/c3d/light.h:98
 
@@ -55,7 +55,7 @@ Defined in C:/devkitPro/libctru/include/c3d/light.h:98
 u32 diffuse
 ```
 
-Type: [`u32`](api.md#u32)
+Type: [`u32`](../api.md#u32)
 
 Defined in C:/devkitPro/libctru/include/c3d/light.h:98
 
@@ -69,7 +69,7 @@ Defined in C:/devkitPro/libctru/include/c3d/light.h:98
 u32 ambient
 ```
 
-Type: [`u32`](api.md#u32)
+Type: [`u32`](../api.md#u32)
 
 Defined in C:/devkitPro/libctru/include/c3d/light.h:98
 

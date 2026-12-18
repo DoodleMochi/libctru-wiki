@@ -14,15 +14,15 @@ Eyebrow details.
 
 | Return | Name | Description |
 |--------|------|-------------|
-| [`u16`](api.md#u16) | [`style`](#style-1)  |  |
-| [`u16`](api.md#u16) | [`color`](#color-5)  |  |
-| [`u16`](api.md#u16) | [`scale`](#scale-1)  |  |
-| [`u16`](api.md#u16) | [`yscale`](#yscale-1)  |  |
-| [`u16`](api.md#u16) | [`_pad`](#_pad-5)  |  |
-| [`u16`](api.md#u16) | [`rotation`](#rotation-1)  |  |
-| [`u16`](api.md#u16) | [`xspacing`](#xspacing-1)  |  |
-| [`u16`](api.md#u16) | [`yposition`](#yposition-1)  |  |
-| [`u16`](api.md#u16) | [`_pad2`](#_pad2-2)  |  |
+| [`u16`](../api.md#u16) | [`style`](#style-1)  |  |
+| [`u16`](../api.md#u16) | [`color`](#color-5)  |  |
+| [`u16`](../api.md#u16) | [`scale`](#scale-1)  |  |
+| [`u16`](../api.md#u16) | [`yscale`](#yscale-1)  |  |
+| [`u16`](../api.md#u16) | [`_pad`](#_pad-5)  |  |
+| [`u16`](../api.md#u16) | [`rotation`](#rotation-1)  |  |
+| [`u16`](../api.md#u16) | [`xspacing`](#xspacing-1)  |  |
+| [`u16`](../api.md#u16) | [`yposition`](#yposition-1)  |  |
+| [`u16`](../api.md#u16) | [`_pad2`](#_pad2-2)  |  |
 
 ---
 
@@ -34,7 +34,7 @@ Eyebrow details.
 u16 style
 ```
 
-Type: [`u16`](api.md#u16)
+Type: [`u16`](../api.md#u16)
 
 Defined in C:/devkitPro/libctru/include/3ds/mii.h:105
 
@@ -48,7 +48,7 @@ Defined in C:/devkitPro/libctru/include/3ds/mii.h:105
 u16 color
 ```
 
-Type: [`u16`](api.md#u16)
+Type: [`u16`](../api.md#u16)
 
 Defined in C:/devkitPro/libctru/include/3ds/mii.h:106
 
@@ -62,7 +62,7 @@ Defined in C:/devkitPro/libctru/include/3ds/mii.h:106
 u16 scale
 ```
 
-Type: [`u16`](api.md#u16)
+Type: [`u16`](../api.md#u16)
 
 Defined in C:/devkitPro/libctru/include/3ds/mii.h:107
 
@@ -76,7 +76,7 @@ Defined in C:/devkitPro/libctru/include/3ds/mii.h:107
 u16 yscale
 ```
 
-Type: [`u16`](api.md#u16)
+Type: [`u16`](../api.md#u16)
 
 Defined in C:/devkitPro/libctru/include/3ds/mii.h:108
 
@@ -90,7 +90,7 @@ Defined in C:/devkitPro/libctru/include/3ds/mii.h:108
 u16 _pad
 ```
 
-Type: [`u16`](api.md#u16)
+Type: [`u16`](../api.md#u16)
 
 Defined in C:/devkitPro/libctru/include/3ds/mii.h:109
 
@@ -104,7 +104,7 @@ Defined in C:/devkitPro/libctru/include/3ds/mii.h:109
 u16 rotation
 ```
 
-Type: [`u16`](api.md#u16)
+Type: [`u16`](../api.md#u16)
 
 Defined in C:/devkitPro/libctru/include/3ds/mii.h:110
 
@@ -118,7 +118,7 @@ Defined in C:/devkitPro/libctru/include/3ds/mii.h:110
 u16 xspacing
 ```
 
-Type: [`u16`](api.md#u16)
+Type: [`u16`](../api.md#u16)
 
 Defined in C:/devkitPro/libctru/include/3ds/mii.h:111
 
@@ -132,7 +132,7 @@ Defined in C:/devkitPro/libctru/include/3ds/mii.h:111
 u16 yposition
 ```
 
-Type: [`u16`](api.md#u16)
+Type: [`u16`](../api.md#u16)
 
 Defined in C:/devkitPro/libctru/include/3ds/mii.h:112
 
@@ -146,7 +146,7 @@ Defined in C:/devkitPro/libctru/include/3ds/mii.h:112
 u16 _pad2
 ```
 
-Type: [`u16`](api.md#u16)
+Type: [`u16`](../api.md#u16)
 
 Defined in C:/devkitPro/libctru/include/3ds/mii.h:113
 

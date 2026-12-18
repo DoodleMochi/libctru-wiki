@@ -14,10 +14,10 @@ Glasses details.
 
 | Return | Name | Description |
 |--------|------|-------------|
-| [`u16`](api.md#u16) | [`style`](#style-5)  |  |
-| [`u16`](api.md#u16) | [`color`](#color-8)  |  |
-| [`u16`](api.md#u16) | [`scale`](#scale-5)  |  |
-| [`u16`](api.md#u16) | [`ypos`](#ypos-1)  |  |
+| [`u16`](../api.md#u16) | [`style`](#style-5)  |  |
+| [`u16`](../api.md#u16) | [`color`](#color-8)  |  |
+| [`u16`](../api.md#u16) | [`scale`](#scale-5)  |  |
+| [`u16`](../api.md#u16) | [`ypos`](#ypos-1)  |  |
 
 ---
 
@@ -29,7 +29,7 @@ Glasses details.
 u16 style
 ```
 
-Type: [`u16`](api.md#u16)
+Type: [`u16`](../api.md#u16)
 
 Defined in C:/devkitPro/libctru/include/3ds/mii.h:155
 
@@ -43,7 +43,7 @@ Defined in C:/devkitPro/libctru/include/3ds/mii.h:155
 u16 color
 ```
 
-Type: [`u16`](api.md#u16)
+Type: [`u16`](../api.md#u16)
 
 Defined in C:/devkitPro/libctru/include/3ds/mii.h:156
 
@@ -57,7 +57,7 @@ Defined in C:/devkitPro/libctru/include/3ds/mii.h:156
 u16 scale
 ```
 
-Type: [`u16`](api.md#u16)
+Type: [`u16`](../api.md#u16)
 
 Defined in C:/devkitPro/libctru/include/3ds/mii.h:157
 
@@ -71,7 +71,7 @@ Defined in C:/devkitPro/libctru/include/3ds/mii.h:157
 u16 ypos
 ```
 
-Type: [`u16`](api.md#u16)
+Type: [`u16`](../api.md#u16)
 
 Defined in C:/devkitPro/libctru/include/3ds/mii.h:158
 

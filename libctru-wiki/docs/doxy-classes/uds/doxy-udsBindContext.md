@@ -12,8 +12,8 @@ Defined in C:/devkitPro/libctru/include/3ds/services/uds.h:91
 
 | Return | Name | Description |
 |--------|------|-------------|
-| [`u32`](api.md#u32) | [`BindNodeID`](#bindnodeid)  |  |
-| [`Handle`](api.md#handle) | [`event`](#event)  |  |
+| [`u32`](../api.md#u32) | [`BindNodeID`](#bindnodeid)  |  |
+| [`Handle`](../api.md#handle) | [`event`](#event)  |  |
 | `bool` | [`spectator`](#spectator)  |  |
 
 ---
@@ -26,7 +26,7 @@ Defined in C:/devkitPro/libctru/include/3ds/services/uds.h:91
 u32 BindNodeID
 ```
 
-Type: [`u32`](api.md#u32)
+Type: [`u32`](../api.md#u32)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/uds.h:92
 
@@ -40,7 +40,7 @@ Defined in C:/devkitPro/libctru/include/3ds/services/uds.h:92
 Handle event
 ```
 
-Type: [`Handle`](api.md#handle)
+Type: [`Handle`](../api.md#handle)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/uds.h:93
 

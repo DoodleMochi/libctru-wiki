@@ -14,9 +14,9 @@ Hair details.
 
 | Return | Name | Description |
 |--------|------|-------------|
-| [`u16`](api.md#u16) | [`color`](#color-3)  |  |
-| [`u16`](api.md#u16) | [`flip`](#flip)  |  |
-| [`u16`](api.md#u16) | [`_pad`](#_pad-3)  |  |
+| [`u16`](../api.md#u16) | [`color`](#color-3)  |  |
+| [`u16`](../api.md#u16) | [`flip`](#flip)  |  |
+| [`u16`](../api.md#u16) | [`_pad`](#_pad-3)  |  |
 
 ---
 
@@ -28,7 +28,7 @@ Hair details.
 u16 color
 ```
 
-Type: [`u16`](api.md#u16)
+Type: [`u16`](../api.md#u16)
 
 Defined in C:/devkitPro/libctru/include/3ds/mii.h:84
 
@@ -42,7 +42,7 @@ Defined in C:/devkitPro/libctru/include/3ds/mii.h:84
 u16 flip
 ```
 
-Type: [`u16`](api.md#u16)
+Type: [`u16`](../api.md#u16)
 
 Defined in C:/devkitPro/libctru/include/3ds/mii.h:85
 
@@ -56,7 +56,7 @@ Defined in C:/devkitPro/libctru/include/3ds/mii.h:85
 u16 _pad
 ```
 
-Type: [`u16`](api.md#u16)
+Type: [`u16`](../api.md#u16)
 
 Defined in C:/devkitPro/libctru/include/3ds/mii.h:86
 

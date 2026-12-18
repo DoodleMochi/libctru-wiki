@@ -12,8 +12,8 @@ Defined in C:/devkitPro/libctru/include/c3d/light.h:124
 
 | Return | Name | Description |
 |--------|------|-------------|
-| [`u16`](api.md#u16) | [`flags`](#flags-4)  |  |
-| [`u16`](api.md#u16) | [`id`](#id)  |  |
+| [`u16`](../api.md#u16) | [`flags`](#flags-4)  |  |
+| [`u16`](../api.md#u16) | [`id`](#id)  |  |
 | `C3D_LightEnv *` | [`parent`](#parent-2)  |  |
 | [`C3D_LightLut`](doxy-C3D_LightLut.md#c3d_lightlut) * | [`lut_SP`](#lut_sp)  |  |
 | [`C3D_LightLut`](doxy-C3D_LightLut.md#c3d_lightlut) * | [`lut_DA`](#lut_da)  |  |
@@ -33,7 +33,7 @@ Defined in C:/devkitPro/libctru/include/c3d/light.h:124
 u16 flags
 ```
 
-Type: [`u16`](api.md#u16)
+Type: [`u16`](../api.md#u16)
 
 Defined in C:/devkitPro/libctru/include/c3d/light.h:126
 
@@ -47,7 +47,7 @@ Defined in C:/devkitPro/libctru/include/c3d/light.h:126
 u16 id
 ```
 
-Type: [`u16`](api.md#u16)
+Type: [`u16`](../api.md#u16)
 
 Defined in C:/devkitPro/libctru/include/c3d/light.h:126
 

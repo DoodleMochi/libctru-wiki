@@ -18,11 +18,11 @@ This can be used to override the default input values for MVDSTD commands during
 
 | Return | Name | Description |
 |--------|------|-------------|
-| [`s8`](api.md#s8) | [`cmd5_inval0`](#cmd5_inval0)  |  |
-| [`s8`](api.md#s8) | [`cmd5_inval1`](#cmd5_inval1)  |  |
-| [`s8`](api.md#s8) | [`cmd5_inval2`](#cmd5_inval2)  |  |
-| [`u32`](api.md#u32) | [`cmd5_inval3`](#cmd5_inval3)  |  |
-| [`u8`](api.md#u8) | [`cmd1b_inval`](#cmd1b_inval)  |  |
+| [`s8`](../api.md#s8) | [`cmd5_inval0`](#cmd5_inval0)  |  |
+| [`s8`](../api.md#s8) | [`cmd5_inval1`](#cmd5_inval1)  |  |
+| [`s8`](../api.md#s8) | [`cmd5_inval2`](#cmd5_inval2)  |  |
+| [`u32`](../api.md#u32) | [`cmd5_inval3`](#cmd5_inval3)  |  |
+| [`u8`](../api.md#u8) | [`cmd1b_inval`](#cmd1b_inval)  |  |
 
 ---
 
@@ -34,7 +34,7 @@ This can be used to override the default input values for MVDSTD commands during
 s8 cmd5_inval0
 ```
 
-Type: [`s8`](api.md#s8)
+Type: [`s8`](../api.md#s8)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/mvd.h:116
 
@@ -48,7 +48,7 @@ Defined in C:/devkitPro/libctru/include/3ds/services/mvd.h:116
 s8 cmd5_inval1
 ```
 
-Type: [`s8`](api.md#s8)
+Type: [`s8`](../api.md#s8)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/mvd.h:116
 
@@ -62,7 +62,7 @@ Defined in C:/devkitPro/libctru/include/3ds/services/mvd.h:116
 s8 cmd5_inval2
 ```
 
-Type: [`s8`](api.md#s8)
+Type: [`s8`](../api.md#s8)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/mvd.h:116
 
@@ -76,7 +76,7 @@ Defined in C:/devkitPro/libctru/include/3ds/services/mvd.h:116
 u32 cmd5_inval3
 ```
 
-Type: [`u32`](api.md#u32)
+Type: [`u32`](../api.md#u32)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/mvd.h:117
 
@@ -90,7 +90,7 @@ Defined in C:/devkitPro/libctru/include/3ds/services/mvd.h:117
 u8 cmd1b_inval
 ```
 
-Type: [`u8`](api.md#u8)
+Type: [`u8`](../api.md#u8)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/mvd.h:119
 

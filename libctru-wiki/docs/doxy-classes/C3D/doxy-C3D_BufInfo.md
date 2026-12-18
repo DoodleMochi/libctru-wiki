@@ -12,7 +12,7 @@ Defined in C:/devkitPro/libctru/include/c3d/buffers.h:10
 
 | Return | Name | Description |
 |--------|------|-------------|
-| [`u32`](api.md#u32) | [`base_paddr`](#base_paddr)  |  |
+| [`u32`](../api.md#u32) | [`base_paddr`](#base_paddr)  |  |
 | `int` | [`bufCount`](#bufcount)  |  |
 | [`C3D_BufCfg`](doxy-C3D_BufCfg.md#c3d_bufcfg) | [`buffers`](#buffers)  |  |
 
@@ -26,7 +26,7 @@ Defined in C:/devkitPro/libctru/include/c3d/buffers.h:10
 u32 base_paddr
 ```
 
-Type: [`u32`](api.md#u32)
+Type: [`u32`](../api.md#u32)
 
 Defined in C:/devkitPro/libctru/include/c3d/buffers.h:12
 

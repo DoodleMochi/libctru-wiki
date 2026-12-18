@@ -20,12 +20,12 @@
 | [`errorConf`](doxy-errorConf.md#errorconf) |  |
 | [`EulaInfo`](doxy-EulaInfo.md#eulainfo) | EULA Info structure. |
 | [`EulaList`](doxy-EulaList.md#eulalist) | EULA list structure. |
-| [`ExHeader`](doxy-ExHeader.md#exheader) | The NCCH Extended Header of a title. |
+| [`ExHeader`](ExHeader/doxy-ExHeader.md#exheader) | The NCCH Extended Header of a title. |
 | [`MapEvent`](doxy-MapEvent.md#mapevent) | Event relating to the mapping of memory. |
 | [`PageInfo`](doxy-PageInfo.md#pageinfo) | Memory page information. |
 | [`romfs_dir`](doxy-romfs_dir.md#romfs_dir) | RomFS directory. |
 | [`BirthDate`](doxy-BirthDate.md#birthdate) | Birth date structure. |
-| [`C3D_Tex`](doxy-C3D_Tex.md#c3d_tex) |  |
+| [`C3D_Tex`](C3D/doxy-C3D_Tex.md#c3d_tex) |  |
 | [`CFNT_s`](doxy-CFNT_s.md#cfnt_s) | Font structure. |
 | [`DmaConfig`](doxy-DmaConfig.md#dmaconfig) | Configuration stucture for svcStartInterProcessDma. |
 | [`DVLB_s`](doxy-DVLB_s.md#dvlb_s) | DVLB data. |
@@ -34,13 +34,13 @@
 | [`EulaEntry`](doxy-EulaEntry.md#eulaentry) | EULA entry header structure. |
 | [`FINF_s`](doxy-FINF_s.md#finf_s) | Font information structure. |
 | [`FriendKey`](doxy-FriendKey.md#friendkey) | Friend key data. |
-| [`FS_Path`](doxy-FS_Path.md#fs_path) | Filesystem path data, detailing the specific target of an operation. |
+| [`FS_Path`](FS/doxy-FS_Path.md#fs_path) | Filesystem path data, detailing the specific target of an operation. |
 | [`romfs_file`](doxy-romfs_file.md#romfs_file) | RomFS file. |
 | [`TGLP_s`](doxy-TGLP_s.md#tglp_s) | Font texture sheet information. |
 | [`accelVector`](doxy-accelVector.md#accelvector) | Accelerometer vector. |
 | [`angularRate`](doxy-angularRate.md#angularrate) | Gyroscope angular rate. |
 | [`bossContext`](doxy-bossContext.md#bosscontext) | BOSS context. |
-| [`C2D_Tint`](doxy-C2D_Tint.md#c2d_tint) |  |
+| [`C2D_Tint`](C2D/doxy-C2D_Tint.md#c2d_tint) |  |
 | [`DeviceInfo`](doxy-DeviceInfo.md#deviceinfo) | Device Info structure. |
 | [`FriendInfo`](doxy-FriendInfo.md#friendinfo) | Friend info structure. |
 | [`LightEvent`](doxy-LightEvent.md#lightevent) | A light event. |
@@ -51,14 +51,14 @@
 | [`SwkbdExtra`](doxy-SwkbdExtra.md#swkbdextra) | Internal libctru book-keeping structure for software keyboards. |
 | [`SwkbdState`](doxy-SwkbdState.md#swkbdstate) | Software keyboard parameter structure, it shouldn't be modified directly. |
 | [`AccountInfo`](doxy-AccountInfo.md#accountinfo) | Account info structure. |
-| [`C2D_Image`](doxy-C2D_Image.md#c2d_image) |  |
+| [`C2D_Image`](C2D/doxy-C2D_Image.md#c2d_image) |  |
 | [`ConsoleFont`](doxy-ConsoleFont.md#consolefont) | A font struct for the console. |
 | [`httpcContext`](doxy-httpcContext.md#httpccontext) | HTTP context. |
 | [`romfs_header`](doxy-romfs_header.md#romfs_header) | RomFS header. |
 | [`StartupInfo`](doxy-StartupInfo.md#startupinfo) | Information for the main thread of a process. |
 | [`TickCounter`](doxy-TickCounter.md#tickcounter) | Tick counter. |
-| [`udsNodeInfo`](doxy-udsNodeInfo.md#udsnodeinfo) | Node info struct. |
-| [`C2D_Sprite`](doxy-C2D_Sprite.md#c2d_sprite) |  |
+| [`udsNodeInfo`](uds/doxy-udsNodeInfo.md#udsnodeinfo) | Node info struct. |
+| [`C2D_Sprite`](C2D/doxy-C2D_Sprite.md#c2d_sprite) |  |
 | [`CpuRegisters`](doxy-CpuRegisters.md#cpuregisters) | Structure representing CPU registers. |
 | [`FpuRegisters`](doxy-FpuRegisters.md#fpuregisters) | Structure representing FPU registers. |
 | [`gxCmdEntry_s`](doxy-gxCmdEntry_s.md#gxcmdentry_s) | GX command entry. |
@@ -67,20 +67,20 @@
 | [`TimezoneList`](doxy-TimezoneList.md#timezonelist) | Timezone List structure. |
 | [`touchPosition`](doxy-touchPosition.md#touchposition) | Touch position. |
 | [`archive_dir_t`](doxy-archive_dir_t.md#archive_dir_t) | Open directory struct |
-| [`C3D_BufCfg`](doxy-C3D_BufCfg.md#c3d_bufcfg) |  |
-| [`C3D_FogLut`](doxy-C3D_FogLut.md#c3d_foglut) |  |
-| [`C3D_GasLut`](doxy-C3D_GasLut.md#c3d_gaslut) |  |
-| [`C3D_TexEnv`](doxy-C3D_TexEnv.md#c3d_texenv) |  |
+| [`C3D_BufCfg`](C3D/doxy-C3D_BufCfg.md#c3d_bufcfg) |  |
+| [`C3D_FogLut`](C3D/doxy-C3D_FogLut.md#c3d_foglut) |  |
+| [`C3D_GasLut`](C3D/doxy-C3D_GasLut.md#c3d_gaslut) |  |
+| [`C3D_TexEnv`](C3D/doxy-C3D_TexEnv.md#c3d_texenv) |  |
 | [`circlePosition`](doxy-circlePosition.md#circleposition) | Circle Pad position. |
 | [`FriendProfile`](doxy-FriendProfile.md#friendprofile-1) | Friend profile data. |
 | [`ndspAdpcmData`](doxy-ndspAdpcmData.md#ndspadpcmdata) | ADPCM data. |
 | [`PtmPlayEvent`](doxy-PtmPlayEvent.md#ptmplayevent) | Play event entry. |
 | [`ThreadContext`](doxy-ThreadContext.md#threadcontext) |  |
-| [`C3D_BufInfo`](doxy-C3D_BufInfo.md#c3d_bufinfo) |  |
-| [`C3D_Light_t`](doxy-C3D_Light_t.md#c3d_light_t) |  |
-| [`C3D_Material`](doxy-C3D_Material.md#c3d_material) |  |
-| [`C3D_ProcTex`](doxy-C3D_ProcTex.md#c3d_proctex) |  |
-| [`C3D_TexCube`](doxy-C3D_TexCube.md#c3d_texcube) |  |
+| [`C3D_BufInfo`](C3D/doxy-C3D_BufInfo.md#c3d_bufinfo) |  |
+| [`C3D_Light_t`](C3D/doxy-C3D_Light_t.md#c3d_light_t) |  |
+| [`C3D_Material`](C3D/doxy-C3D_Material.md#c3d_material) |  |
+| [`C3D_ProcTex`](C3D/doxy-C3D_ProcTex.md#c3d_proctex) |  |
+| [`C3D_TexCube`](C3D/doxy-C3D_TexCube.md#c3d_texcube) |  |
 | [`CodeSetHeader`](doxy-CodeSetHeader.md#codesetheader) | Information on address space for process. All sizes are in pages (0x1000 bytes). |
 | [`ExceptionEvent`](doxy-ExceptionEvent.md#exceptionevent) | Event relating to exceptions. |
 | [`FriendPresence`](doxy-FriendPresence.md#friendpresence) | Friend presence data. |
@@ -91,27 +91,27 @@
 | [`SwkbdDictWord`](doxy-SwkbdDictWord.md#swkbddictword) | Keyboard dictionary word for predictive input. |
 | [`tag_CMAP_s`](doxy-tag_CMAP_s.md#tag_cmap_s) | Font character map structure. |
 | [`tag_CWDH_s`](doxy-tag_CWDH_s.md#tag_cwdh_s) | Font character width information block structure. |
-| [`udsBindContext`](doxy-udsBindContext.md#udsbindcontext) |  |
+| [`udsBindContext`](uds/doxy-udsBindContext.md#udsbindcontext) |  |
 | [`AccountTimezone`](doxy-AccountTimezone.md#accounttimezone) | Account Timezone structure. |
-| [`AM_TitleInfo`](doxy-AM_TitleInfo.md#am_titleinfo) | Contains basic information about a title. |
+| [`AM_TitleInfo`](AM/doxy-AM_TitleInfo.md#am_titleinfo) | Contains basic information about a title. |
 | [`ApproachContext`](doxy-ApproachContext.md#approachcontext) | Encrypted inner Approach Context structure. |
-| [`C3D_AttrInfo`](doxy-C3D_AttrInfo.md#c3d_attrinfo) |  |
-| [`C3D_FrameBuf`](doxy-C3D_FrameBuf.md#c3d_framebuf) |  |
-| [`C3D_LightLut`](doxy-C3D_LightLut.md#c3d_lightlut) |  |
-| [`C3D_MtxStack`](doxy-C3D_MtxStack.md#c3d_mtxstack) |  |
+| [`C3D_AttrInfo`](C3D/doxy-C3D_AttrInfo.md#c3d_attrinfo) |  |
+| [`C3D_FrameBuf`](C3D/doxy-C3D_FrameBuf.md#c3d_framebuf) |  |
+| [`C3D_LightLut`](C3D/doxy-C3D_LightLut.md#c3d_lightlut) |  |
+| [`C3D_MtxStack`](C3D/doxy-C3D_MtxStack.md#c3d_mtxstack) |  |
 | [`CFLStoreData`](doxy-CFLStoreData.md#cflstoredata) | Mii [CFLStoreData](doxy-CFLStoreData.md#cflstoredata) (CTR Face Library Store Data) structure. |
 | [`CreditCardInfo`](doxy-CreditCardInfo.md#creditcardinfo) | Credit Card Info structure. |
 | [`DebugEventInfo`](doxy-DebugEventInfo.md#debugeventinfo) | Information about a debug event. |
-| [`ExHeader_Info`](doxy-ExHeader_Info.md#exheader_info) | Main extended header data, as returned by PXIPM, Loader and FSREG service commands. |
+| [`ExHeader_Info`](ExHeader/doxy-ExHeader_Info.md#exheader_info) | Main extended header data, as returned by PXIPM, Loader and FSREG service commands. |
 | [`fontGlyphPos_s`](doxy-fontGlyphPos_s.md#fontglyphpos_s) | Font glyph position structure. |
-| [`MCU_RtcTime`](doxy-MCU_RtcTime.md#mcu_rtctime) |  |
-| [`NFC_TagInfo`](doxy-NFC_TagInfo.md#nfc_taginfo) |  |
+| [`MCU_RtcTime`](MCU/doxy-MCU_RtcTime.md#mcu_rtctime) |  |
+| [`NFC_TagInfo`](NFC/doxy-NFC_TagInfo.md#nfc_taginfo) |  |
 | [`PtmSleepConfig`](doxy-PtmSleepConfig.md#ptmsleepconfig) |  |
 | [`shaderProgram_s`](doxy-shaderProgram_s.md#shaderprogram_s) | Describes an instance of a full shader program. |
 | [`sockaddr_storage`](doxy-sockaddr_storage.md#sockaddr_storage) |  |
-| [`AM_TicketInfo`](doxy-AM_TicketInfo.md#am_ticketinfo) | Contains information about a ticket. |
-| [`C2D_ImageTint`](doxy-C2D_ImageTint.md#c2d_imagetint) |  |
-| [`C3D_LightConf`](doxy-C3D_LightConf.md#c3d_lightconf) |  |
+| [`AM_TicketInfo`](AM/doxy-AM_TicketInfo.md#am_ticketinfo) | Contains information about a ticket. |
+| [`C2D_ImageTint`](C2D/doxy-C2D_ImageTint.md#c2d_imagetint) |  |
+| [`C3D_LightConf`](C3D/doxy-C3D_LightConf.md#c3d_lightconf) |  |
 | [`charWidthInfo_s`](doxy-charWidthInfo_s.md#charwidthinfo_s) | Character width information structure. |
 | [`CSND_CapInfo`](doxy-CSND_CapInfo.md#csnd_capinfo) | Capture info. |
 | [`CSND_ChnInfo`](doxy-CSND_ChnInfo.md#csnd_chninfo) | Channel info. |
@@ -126,20 +126,20 @@
 | [`shaderInstance_s`](doxy-shaderInstance_s.md#shaderinstance_s) | Describes an instance of either a vertex or geometry shader. |
 | [`SwkbdStatusData`](doxy-SwkbdStatusData.md#swkbdstatusdata) | Keyboard status data. |
 | [`tag_ndspWaveBuf`](doxy-tag_ndspWaveBuf.md#tag_ndspwavebuf) | Wave buffer struct. |
-| [`udsNetworkStruct`](doxy-udsNetworkStruct.md#udsnetworkstruct) | Network struct stored as big-endian. |
-| [`AM_ContentInfo`](doxy-AM_ContentInfo.md#am_contentinfo) | Contains information about a title's content. |
-| [`C2D_DrawParams`](doxy-C2D_DrawParams.md#c2d_drawparams) |  |
+| [`udsNetworkStruct`](uds/doxy-udsNetworkStruct.md#udsnetworkstruct) | Network struct stored as big-endian. |
+| [`AM_ContentInfo`](AM/doxy-AM_ContentInfo.md#am_contentinfo) | Contains information about a title's content. |
+| [`C2D_DrawParams`](C2D/doxy-C2D_DrawParams.md#c2d_drawparams) |  |
 | [`ExitProcessEvent`](doxy-ExitProcessEvent.md#exitprocessevent) | Event relating to the exiting of a process. |
-| [`FS_ProductInfo`](doxy-FS_ProductInfo.md#fs_productinfo) | Product information. |
-| [`FS_ProgramInfo`](doxy-FS_ProgramInfo.md#fs_programinfo) | Program information. |
+| [`FS_ProductInfo`](FS/doxy-FS_ProductInfo.md#fs_productinfo) | Product information. |
+| [`FS_ProgramInfo`](FS/doxy-FS_ProgramInfo.md#fs_programinfo) | Program information. |
 | [`NotificationEvent`](doxy-NotificationEvent.md#notificationevent) | Friend Notification Event structure. |
 | [`osKernelConfig_s`](doxy-osKernelConfig_s.md#oskernelconfig_s) | Kernel configuration page (read-only). |
 | [`osSharedConfig_s`](doxy-osSharedConfig_s.md#ossharedconfig_s) | Shared system configuration page structure (read-only or read-write depending on exheader). |
 | [`SOCU_IPInfo`](doxy-SOCU_IPInfo.md#socu_ipinfo) | Structure returned by [SOCU_GetNetworkOpt](#socu_getnetworkopt) when using [NETOPT_IP_INFO](#networkopt). |
 | [`aptCaptureBufInfo`](doxy-aptCaptureBufInfo.md#aptcapturebufinfo) | APT capture buffer information. |
 | [`AttachThreadEvent`](doxy-AttachThreadEvent.md#attachthreadevent) | Event relating to the attachment of a thread. |
-| [`C3D_LightEnv_t`](doxy-C3D_LightEnv_t.md#c3d_lightenv_t) |  |
-| [`CTR_PACKED`](doxy-CTR_PACKED.md#ctr_packed) | Shared Base Mii struct. |
+| [`C3D_LightEnv_t`](C3D/doxy-C3D_LightEnv_t.md#c3d_lightenv_t) |  |
+| [`CTR_PACKED`](CTR_PACKED/doxy-CTR_PACKED.md#ctr_packed) | Shared Base Mii struct. |
 | [`FriendPlayingGame`](doxy-FriendPlayingGame.md#friendplayinggame) | Friend playing game structure. |
 | [`MiiSelectorReturn`](doxy-MiiSelectorReturn.md#miiselectorreturn) | Structure written by AppletEd. |
 | [`NotificationHeader`](doxy-NotificationHeader.md#notificationheader) | Notification header data. |
@@ -152,164 +152,164 @@
 | [`AccountAccessToken`](doxy-AccountAccessToken.md#accountaccesstoken) | Account access token structure. |
 | [`AccountServerTypes`](doxy-AccountServerTypes.md#accountservertypes) | Account server types structure (raw format). |
 | [`AttachProcessEvent`](doxy-AttachProcessEvent.md#attachprocessevent) | Event relating to the attachment of a process. |
-| [`C3D_LightLutDA`](doxy-C3D_LightLutDA.md#c3d_lightlutda) |  |
+| [`C3D_LightLutDA`](C3D/doxy-C3D_LightLutDA.md#c3d_lightlutda) |  |
 | [`CoppaCodeMailData`](doxy-CoppaCodeMailData.md#coppacodemaildata) | Coppa Code Mail Data Structure. |
-| [`MCU_LcdSettings`](doxy-MCU_LcdSettings.md#mcu_lcdsettings) |  |
-| [`MCU_StorageArea`](doxy-MCU_StorageArea.md#mcu_storagearea) |  |
-| [`MVDSTD_Config`](doxy-MVDSTD_Config.md#mvdstd_config) | Processing configuration. |
+| [`MCU_LcdSettings`](MCU/doxy-MCU_LcdSettings.md#mcu_lcdsettings) |  |
+| [`MCU_StorageArea`](MCU/doxy-MCU_StorageArea.md#mcu_storagearea) |  |
+| [`MVDSTD_Config`](MVDSTD/doxy-MVDSTD_Config.md#mvdstd_config) | Processing configuration. |
 | [`NIM_TitleConfig`](doxy-NIM_TitleConfig.md#nim_titleconfig) | Input configuration for NIM download/installation tasks. |
 | [`nwmScanInputStruct`](doxy-nwmScanInputStruct.md#nwmscaninputstruct) | General NWM input structure used for AP scanning. |
 | [`QtmCalibrationData`](doxy-QtmCalibrationData.md#qtmcalibrationdata) | QTM calibration data (fully enabled/SS3D disabled) in `cfg`. Usually all-zero on N2DSXL. |
 | [`ServiceLocatorData`](doxy-ServiceLocatorData.md#servicelocatordata) | Service Locator Data strcture. |
 | [`SyscallInOutEvent`](doxy-SyscallInOutEvent.md#syscallinoutevent) | Event relating to syscalls. |
-| [`udsConnectionStatus`](doxy-udsConnectionStatus.md#udsconnectionstatus) | Connection status struct. |
-| [`udsNetworkScanInfo`](doxy-udsNetworkScanInfo.md#udsnetworkscaninfo) | Output structure generated from host scanning output. |
-| [`C3D_LightEnvConf`](doxy-C3D_LightEnvConf.md#c3d_lightenvconf) |  |
-| [`C3D_LightMatConf`](doxy-C3D_LightMatConf.md#c3d_lightmatconf) |  |
+| [`udsConnectionStatus`](uds/doxy-udsConnectionStatus.md#udsconnectionstatus) | Connection status struct. |
+| [`udsNetworkScanInfo`](uds/doxy-udsNetworkScanInfo.md#udsnetworkscaninfo) | Output structure generated from host scanning output. |
+| [`C3D_LightEnvConf`](C3D/doxy-C3D_LightEnvConf.md#c3d_lightenvconf) |  |
+| [`C3D_LightMatConf`](C3D/doxy-C3D_LightMatConf.md#c3d_lightmatconf) |  |
 | [`DVLE_outEntry_s`](doxy-DVLE_outEntry_s.md#dvle_outentry_s) | DVLE output entry data. |
 | [`FaultExceptionEvent`](doxy-FaultExceptionEvent.md#faultexceptionevent) | Event relating to fault exceptions (CPU exceptions other than stop points and undefined syscalls). |
-| [`FS_DirectoryEntry`](doxy-FS_DirectoryEntry.md#fs_directoryentry) | Directory entry. |
-| [`NFC_AmiiboConfig`](doxy-NFC_AmiiboConfig.md#nfc_amiiboconfig) | AmiiboConfig structure, see also here: [https://3dbrew.org/wiki/NFC:GetAmiiboConfig](https://3dbrew.org/wiki/NFC:GetAmiiboConfig). |
+| [`FS_DirectoryEntry`](FS/doxy-FS_DirectoryEntry.md#fs_directoryentry) | Directory entry. |
+| [`NFC_AmiiboConfig`](NFC/doxy-NFC_AmiiboConfig.md#nfc_amiiboconfig) | AmiiboConfig structure, see also here: [https://3dbrew.org/wiki/NFC:GetAmiiboConfig](https://3dbrew.org/wiki/NFC:GetAmiiboConfig). |
 | [`QtmRawTrackingData`](doxy-QtmRawTrackingData.md#qtmrawtrackingdata) | QTM raw head tracking data. |
 | [`ScheduleInOutEvent`](doxy-ScheduleInOutEvent.md#scheduleinoutevent) | Event relating to the scheduler. |
-| [`FS_ArchiveResource`](doxy-FS_ArchiveResource.md#fs_archiveresource) | Archive resource information. |
-| [`GSPGPU_PerfLog`](doxy-GSPGPU_PerfLog.md#gspgpu_perflog) | GSPGPU performance log. |
-| [`MCU_RtcAlarmTime`](doxy-MCU_RtcAlarmTime.md#mcu_rtcalarmtime) |  |
+| [`FS_ArchiveResource`](FS/doxy-FS_ArchiveResource.md#fs_archiveresource) | Archive resource information. |
+| [`GSPGPU_PerfLog`](GSPGPU/doxy-GSPGPU_PerfLog.md#gspgpu_perflog) | GSPGPU performance log. |
+| [`MCU_RtcAlarmTime`](MCU/doxy-MCU_RtcAlarmTime.md#mcu_rtcalarmtime) |  |
 | [`NIM_TitleProgress`](doxy-NIM_TitleProgress.md#nim_titleprogress) | Output struct for NIM downloads/installations in progress. |
 | [`Tex3DS_SubTexture`](doxy-Tex3DS_SubTexture.md#tex3ds_subtexture) | Subtexture. |
-| [`AM_TicketLimitInfo`](doxy-AM_TicketLimitInfo.md#am_ticketlimitinfo) | Contains information about the limits section of a ticket. |
-| [`AM_TWLBackupInfo`](doxy-AM_TWLBackupInfo.md#am_twlbackupinfo) | Information about an exported DSiWare title. |
-| [`C3D_DEPTHTYPE`](doxy-C3D_DEPTHTYPE.md#c3d_depthtype) |  |
+| [`AM_TicketLimitInfo`](AM/doxy-AM_TicketLimitInfo.md#am_ticketlimitinfo) | Contains information about the limits section of a ticket. |
+| [`AM_TWLBackupInfo`](AM/doxy-AM_TWLBackupInfo.md#am_twlbackupinfo) | Information about an exported DSiWare title. |
+| [`C3D_DEPTHTYPE`](C3D/doxy-C3D_DEPTHTYPE.md#c3d_depthtype) |  |
 | [`DVLE_constEntry_s`](doxy-DVLE_constEntry_s.md#dvle_constentry_s) | DVLE constant entry data. |
-| [`ExHeader_SystemInfo`](doxy-ExHeader_SystemInfo.md#exheader_systeminfo) | The savedata size and jump ID of a title. |
-| [`FS_SdMmcSpeedInfo`](doxy-FS_SdMmcSpeedInfo.md#fs_sdmmcspeedinfo) | SDMC/NAND speed information. |
-| [`NFC_AmiiboSettings`](doxy-NFC_AmiiboSettings.md#nfc_amiibosettings) | AmiiboSettings structure, see also here: [https://3dbrew.org/wiki/NFC:GetAmiiboSettings](https://3dbrew.org/wiki/NFC:GetAmiiboSettings). |
+| [`ExHeader_SystemInfo`](ExHeader/doxy-ExHeader_SystemInfo.md#exheader_systeminfo) | The savedata size and jump ID of a title. |
+| [`FS_SdMmcSpeedInfo`](FS/doxy-FS_SdMmcSpeedInfo.md#fs_sdmmcspeedinfo) | SDMC/NAND speed information. |
+| [`NFC_AmiiboSettings`](NFC/doxy-NFC_AmiiboSettings.md#nfc_amiibosettings) | AmiiboSettings structure, see also here: [https://3dbrew.org/wiki/NFC:GetAmiiboSettings](https://3dbrew.org/wiki/NFC:GetAmiiboSettings). |
 | [`AccountServerTypesStr`](doxy-AccountServerTypesStr.md#accountservertypesstr) | Account server types structure (string format). |
-| [`AM_PendingTitleInfo`](doxy-AM_PendingTitleInfo.md#am_pendingtitleinfo) |  |
+| [`AM_PendingTitleInfo`](AM/doxy-AM_PendingTitleInfo.md#am_pendingtitleinfo) |  |
 | [`ERRF_ExceptionData`](doxy-ERRF_ExceptionData.md#errf_exceptiondata) |  |
 | [`ERRF_ExceptionInfo`](doxy-ERRF_ExceptionInfo.md#errf_exceptioninfo) |  |
 | [`ERRF_FatalErrInfo`](doxy-ERRF_FatalErrInfo.md#errf_fatalerrinfo) |  |
 | [`GameAuthenticationData`](doxy-GameAuthenticationData.md#gameauthenticationdata) | Game Authentication Data structure. |
-| [`MCU_InfoLedPattern`](doxy-MCU_InfoLedPattern.md#mcu_infoledpattern) |  |
-| [`MVDSTD_WithLevel`](doxy-MVDSTD_WithLevel.md#mvdstd_withlevel) |  |
-| [`C3D_ProcTexColorLut`](doxy-C3D_ProcTexColorLut.md#c3d_proctexcolorlut) |  |
-| [`C3D_RenderTarget_tag`](doxy-C3D_RenderTarget_tag.md#c3d_rendertarget_tag) |  |
+| [`MCU_InfoLedPattern`](MCU/doxy-MCU_InfoLedPattern.md#mcu_infoledpattern) |  |
+| [`MVDSTD_WithLevel`](MVDSTD/doxy-MVDSTD_WithLevel.md#mvdstd_withlevel) |  |
+| [`C3D_ProcTexColorLut`](C3D/doxy-C3D_ProcTexColorLut.md#c3d_proctexcolorlut) |  |
+| [`C3D_RenderTarget_tag`](C3D/doxy-C3D_RenderTarget_tag.md#c3d_rendertarget_tag) |  |
 | [`DVLE_uniformEntry_s`](doxy-DVLE_uniformEntry_s.md#dvle_uniformentry_s) | DVLE uniform entry data. |
-| [`ExHeader_CodeSetInfo`](doxy-ExHeader_CodeSetInfo.md#exheader_codesetinfo) | The name of a title and infomation about its section. |
-| [`FS_DeviceMoveContext`](doxy-FS_DeviceMoveContext.md#fs_devicemovecontext) | Device move context. |
-| [`MVDSTD_InitStruct`](doxy-MVDSTD_InitStruct.md#mvdstd_initstruct) | This can be used to override the default input values for MVDSTD commands during initialization with video-processing. The default for these fields are all-zero, except for cmd1b_inval which is 1. See also here: [https://www.3dbrew.org/wiki/MVD_Services](https://www.3dbrew.org/wiki/MVD_Services). |
-| [`AM_TWLPartitionInfo`](doxy-AM_TWLPartitionInfo.md#am_twlpartitioninfo) | Information about the TWL NAND partition. |
+| [`ExHeader_CodeSetInfo`](ExHeader/doxy-ExHeader_CodeSetInfo.md#exheader_codesetinfo) | The name of a title and infomation about its section. |
+| [`FS_DeviceMoveContext`](FS/doxy-FS_DeviceMoveContext.md#fs_devicemovecontext) | Device move context. |
+| [`MVDSTD_InitStruct`](MVDSTD/doxy-MVDSTD_InitStruct.md#mvdstd_initstruct) | This can be used to override the default input values for MVDSTD commands during initialization with video-processing. The default for these fields are all-zero, except for cmd1b_inval which is 1. See also here: [https://www.3dbrew.org/wiki/MVD_Services](https://www.3dbrew.org/wiki/MVD_Services). |
+| [`AM_TWLPartitionInfo`](AM/doxy-AM_TWLPartitionInfo.md#am_twlpartitioninfo) | Information about the TWL NAND partition. |
 | [`DecryptedApproachContext`](doxy-DecryptedApproachContext.md#decryptedapproachcontext) | Decrypted Approach Context structure. |
 | [`EncryptedApproachContext`](doxy-EncryptedApproachContext.md#encryptedapproachcontext) | Encrypted Approach Context structure. |
-| [`GSPGPU_CaptureInfo`](doxy-GSPGPU_CaptureInfo.md#gspgpu_captureinfo) | Capture info. |
-| [`MCU_AccelerometerData`](doxy-MCU_AccelerometerData.md#mcu_accelerometerdata) |  |
-| [`MCU_InfoLedAnimation`](doxy-MCU_InfoLedAnimation.md#mcu_infoledanimation) |  |
+| [`GSPGPU_CaptureInfo`](GSPGPU/doxy-GSPGPU_CaptureInfo.md#gspgpu_captureinfo) | Capture info. |
+| [`MCU_AccelerometerData`](MCU/doxy-MCU_AccelerometerData.md#mcu_accelerometerdata) |  |
+| [`MCU_InfoLedAnimation`](MCU/doxy-MCU_InfoLedAnimation.md#mcu_infoledanimation) |  |
 | [`nwmBeaconDataReplyEntry`](doxy-nwmBeaconDataReplyEntry.md#nwmbeacondatareplyentry) | General NWM output structure from AP scanning, for each entry. |
 | [`PXIDEV_SPIBuffer`](doxy-PXIDEV_SPIBuffer.md#pxidev_spibuffer) | Card SPI transfer buffer. |
 | [`StopPointExceptionEvent`](doxy-StopPointExceptionEvent.md#stoppointexceptionevent) | Event relating to stop points. |
 | [`UserBreakExceptionEvent`](doxy-UserBreakExceptionEvent.md#userbreakexceptionevent) | Event relating to svcBreak. |
 | [`Y2RU_ConversionParams`](doxy-Y2RU_ConversionParams.md#y2ru_conversionparams) | Structure used to configure all parameters at once. |
-| [`C3D_LightLutInputConf`](doxy-C3D_LightLutInputConf.md#c3d_lightlutinputconf) |  |
-| [`ExHeader_Arm11CoreInfo`](doxy-ExHeader_Arm11CoreInfo.md#exheader_arm11coreinfo) | The CPU-related and memory-layout-related info of a title. |
-| [`FS_SystemSaveDataInfo`](doxy-FS_SystemSaveDataInfo.md#fs_systemsavedatainfo) | System save data information. |
-| [`MCU_PedometerStepData`](doxy-MCU_PedometerStepData.md#mcu_pedometerstepdata) |  |
+| [`C3D_LightLutInputConf`](C3D/doxy-C3D_LightLutInputConf.md#c3d_lightlutinputconf) |  |
+| [`ExHeader_Arm11CoreInfo`](ExHeader/doxy-ExHeader_Arm11CoreInfo.md#exheader_arm11coreinfo) | The CPU-related and memory-layout-related info of a title. |
+| [`FS_SystemSaveDataInfo`](FS/doxy-FS_SystemSaveDataInfo.md#fs_systemsavedatainfo) | System save data information. |
+| [`MCU_PedometerStepData`](MCU/doxy-MCU_PedometerStepData.md#mcu_pedometerstepdata) |  |
 | [`nwmBeaconDataReplyHeader`](doxy-nwmBeaconDataReplyHeader.md#nwmbeacondatareplyheader) | General NWM output structure from AP scanning. |
 | [`SOCU_ARPTableEntry`](doxy-SOCU_ARPTableEntry.md#socu_arptableentry) | One entry of the ARP table retrieved by using [SOCU_GetNetworkOpt](#socu_getnetworkopt) and [NETOPT_ARP_TABLE](#networkopt). |
 | [`SOCU_DNSTableEntry`](doxy-SOCU_DNSTableEntry.md#socu_dnstableentry) | One entry of the DNS servers table retrieved by using [SOCU_GetNetworkOpt](#socu_getnetworkopt) and [NETOPT_DNS_TABLE](#networkopt). |
 | [`SOCU_TCPTableEntry`](doxy-SOCU_TCPTableEntry.md#socu_tcptableentry) | One entry of the TCP sockets table retrieved by using [SOCU_GetNetworkOpt](#socu_getnetworkopt) and [NETOPT_TCP_TABLE](#networkopt). |
 | [`SOCU_UDPTableEntry`](doxy-SOCU_UDPTableEntry.md#socu_udptableentry) | One entry of the UDP sockets table retrieved by using [SOCU_GetNetworkOpt](#socu_getnetworkopt) and [NETOPT_UDP_TABLE](#networkopt). |
 | [`Y2RU_ColorCoefficients`](doxy-Y2RU_ColorCoefficients.md#y2ru_colorcoefficients) | Coefficients of the YUV->RGB conversion formula. |
-| [`AM_ImportContentContext`](doxy-AM_ImportContentContext.md#am_importcontentcontext) |  |
+| [`AM_ImportContentContext`](AM/doxy-AM_ImportContentContext.md#am_importcontentcontext) |  |
 | [`ExistentServerAccountData`](doxy-ExistentServerAccountData.md#existentserveraccountdata) | Existent Server Account Data structure. |
-| [`GSPGPU_PerfLogEntry`](doxy-GSPGPU_PerfLogEntry.md#gspgpu_perflogentry) | GSPGPU performance log entry. |
+| [`GSPGPU_PerfLogEntry`](GSPGPU/doxy-GSPGPU_PerfLogEntry.md#gspgpu_perflogentry) | GSPGPU performance log entry. |
 | [`IndependentServiceTokenV1`](doxy-IndependentServiceTokenV1.md#independentservicetokenv1) | V1 Independent service token structure. |
 | [`IndependentServiceTokenV2`](doxy-IndependentServiceTokenV2.md#independentservicetokenv2) | V2 Independent service token structure. |
-| [`NFC_AppDataInitStruct`](doxy-NFC_AppDataInitStruct.md#nfc_appdatainitstruct) | Used by [nfcInitializeWriteAppData()](#nfcinitializewriteappdata) internally, see also here: [https://3dbrew.org/wiki/NFC:GetAppDataInitStruct](https://3dbrew.org/wiki/NFC:GetAppDataInitStruct). |
-| [`ExHeader_AccessDescriptor`](doxy-ExHeader_AccessDescriptor.md#exheader_accessdescriptor) | Extended header access descriptor. |
-| [`ExHeader_CodeSectionInfo`](doxy-ExHeader_CodeSectionInfo.md#exheader_codesectioninfo) | Information about a title's section. |
-| [`ExHeader_SystemInfoFlags`](doxy-ExHeader_SystemInfoFlags.md#exheader_systeminfoflags) | The system info flags and remaster version of a title. |
-| [`NFC_AppDataWriteStruct`](doxy-NFC_AppDataWriteStruct.md#nfc_appdatawritestruct) | Used by [nfcWriteAppData()](#nfcwriteappdata) internally, see also: [https://3dbrew.org/wiki/NFC:WriteAppData](https://3dbrew.org/wiki/NFC:WriteAppData). |
+| [`NFC_AppDataInitStruct`](NFC/doxy-NFC_AppDataInitStruct.md#nfc_appdatainitstruct) | Used by [nfcInitializeWriteAppData()](#nfcinitializewriteappdata) internally, see also here: [https://3dbrew.org/wiki/NFC:GetAppDataInitStruct](https://3dbrew.org/wiki/NFC:GetAppDataInitStruct). |
+| [`ExHeader_AccessDescriptor`](ExHeader/doxy-ExHeader_AccessDescriptor.md#exheader_accessdescriptor) | Extended header access descriptor. |
+| [`ExHeader_CodeSectionInfo`](ExHeader/doxy-ExHeader_CodeSectionInfo.md#exheader_codesectioninfo) | Information about a title's section. |
+| [`ExHeader_SystemInfoFlags`](ExHeader/doxy-ExHeader_SystemInfoFlags.md#exheader_systeminfoflags) | The system info flags and remaster version of a title. |
+| [`NFC_AppDataWriteStruct`](NFC/doxy-NFC_AppDataWriteStruct.md#nfc_appdatawritestruct) | Used by [nfcWriteAppData()](#nfcwriteappdata) internally, see also: [https://3dbrew.org/wiki/NFC:WriteAppData](https://3dbrew.org/wiki/NFC:WriteAppData). |
 | [`SOCU_RoutingTableEntry`](doxy-SOCU_RoutingTableEntry.md#socu_routingtableentry) | One entry of the routing table retrieved by using [SOCU_GetNetworkOpt](#socu_getnetworkopt) and [NETOPT_ROUTING_TABLE](#networkopt). |
 | [`DebuggerBreakExceptionEvent`](doxy-DebuggerBreakExceptionEvent.md#debuggerbreakexceptionevent) | Event relating to svcBreakDebugProcess. |
-| [`ExHeader_Arm11StorageInfo`](doxy-ExHeader_Arm11StorageInfo.md#exheader_arm11storageinfo) | The ARM11 filesystem info of a title. |
-| [`GSPGPU_FramebufferInfo`](doxy-GSPGPU_FramebufferInfo.md#gspgpu_framebufferinfo) | Framebuffer information. |
-| [`MCU_PlayTimeStorageArea`](doxy-MCU_PlayTimeStorageArea.md#mcu_playtimestoragearea) | Section of MCU storage area used by PTM. |
-| [`ExHeader_AccessControlInfo`](doxy-ExHeader_AccessControlInfo.md#exheader_accesscontrolinfo) | The access control information of a title. |
-| [`ExHeader_Arm9AccessControl`](doxy-ExHeader_Arm9AccessControl.md#exheader_arm9accesscontrol) | The ARM9 access control of a title. |
-| [`ExHeader_SystemControlInfo`](doxy-ExHeader_SystemControlInfo.md#exheader_systemcontrolinfo) | The code set info, dependencies and system info of a title (SCI). |
-| [`GSPGPU_CaptureInfoEntry`](doxy-GSPGPU_CaptureInfoEntry.md#gspgpu_captureinfoentry) | Capture info entry. |
+| [`ExHeader_Arm11StorageInfo`](ExHeader/doxy-ExHeader_Arm11StorageInfo.md#exheader_arm11storageinfo) | The ARM11 filesystem info of a title. |
+| [`GSPGPU_FramebufferInfo`](GSPGPU/doxy-GSPGPU_FramebufferInfo.md#gspgpu_framebufferinfo) | Framebuffer information. |
+| [`MCU_PlayTimeStorageArea`](MCU/doxy-MCU_PlayTimeStorageArea.md#mcu_playtimestoragearea) | Section of MCU storage area used by PTM. |
+| [`ExHeader_AccessControlInfo`](ExHeader/doxy-ExHeader_AccessControlInfo.md#exheader_accesscontrolinfo) | The access control information of a title. |
+| [`ExHeader_Arm9AccessControl`](ExHeader/doxy-ExHeader_Arm9AccessControl.md#exheader_arm9accesscontrol) | The ARM9 access control of a title. |
+| [`ExHeader_SystemControlInfo`](ExHeader/doxy-ExHeader_SystemControlInfo.md#exheader_systemcontrolinfo) | The code set info, dependencies and system info of a title (SCI). |
+| [`GSPGPU_CaptureInfoEntry`](GSPGPU/doxy-GSPGPU_CaptureInfoEntry.md#gspgpu_captureinfoentry) | Capture info entry. |
 | [`Y2RU_DitheringWeightParams`](doxy-Y2RU_DitheringWeightParams.md#y2ru_ditheringweightparams) | Dithering weights. |
-| [`FS_IntegrityVerificationSeed`](doxy-FS_IntegrityVerificationSeed.md#fs_integrityverificationseed) | Integrity verification seed. |
-| [`AM_InternalTitleLocationInfo`](doxy-AM_InternalTitleLocationInfo.md#am_internaltitlelocationinfo) | Contains internal information about a title's storage location. |
-| [`MVDSTD_OutputBuffersEntry`](doxy-MVDSTD_OutputBuffersEntry.md#mvdstd_outputbuffersentry) |  |
+| [`FS_IntegrityVerificationSeed`](FS/doxy-FS_IntegrityVerificationSeed.md#fs_integrityverificationseed) | Integrity verification seed. |
+| [`AM_InternalTitleLocationInfo`](AM/doxy-AM_InternalTitleLocationInfo.md#am_internaltitlelocationinfo) | Contains internal information about a title's storage location. |
+| [`MVDSTD_OutputBuffersEntry`](MVDSTD/doxy-MVDSTD_OutputBuffersEntry.md#mvdstd_outputbuffersentry) |  |
 | [`CAMU_PackageParameterContext`](doxy-CAMU_PackageParameterContext.md#camu_packageparametercontext) | Batch camera configuration for use with a context. |
-| [`MVDSTD_ProcessNALUnitOut`](doxy-MVDSTD_ProcessNALUnitOut.md#mvdstd_processnalunitout) |  |
-| [`MVDSTD_WithNumOfRefFrames`](doxy-MVDSTD_WithNumOfRefFrames.md#mvdstd_withnumofrefframes) |  |
-| [`ExHeader_Arm11KernelCapabilities`](doxy-ExHeader_Arm11KernelCapabilities.md#exheader_arm11kernelcapabilities) | The ARM11 kernel capabilities of a title. |
-| [`[struct].pos`](doxy-C2D_DrawParams-struct-pos.md#structpos) |  |
-| [`MVDSTD_OutputBuffersEntryList`](doxy-MVDSTD_OutputBuffersEntryList.md#mvdstd_outputbuffersentrylist) |  |
+| [`MVDSTD_ProcessNALUnitOut`](MVDSTD/doxy-MVDSTD_ProcessNALUnitOut.md#mvdstd_processnalunitout) |  |
+| [`MVDSTD_WithNumOfRefFrames`](MVDSTD/doxy-MVDSTD_WithNumOfRefFrames.md#mvdstd_withnumofrefframes) |  |
+| [`ExHeader_Arm11KernelCapabilities`](ExHeader/doxy-ExHeader_Arm11KernelCapabilities.md#exheader_arm11kernelcapabilities) | The ARM11 kernel capabilities of a title. |
+| [`[struct].pos`](C2D/doxy-C2D_DrawParams-struct-pos.md#structpos) |  |
+| [`MVDSTD_OutputBuffersEntryList`](MVDSTD/doxy-MVDSTD_OutputBuffersEntryList.md#mvdstd_outputbuffersentrylist) |  |
 | [`[struct].top`](doxy-aptCaptureBufInfo-struct-top.md#structtop) |  |
 | [`CAMU_ImageQualityCalibrationData`](doxy-CAMU_ImageQualityCalibrationData.md#camu_imagequalitycalibrationdata) | Image quality calibration data. |
 | [`CAMU_StereoCameraCalibrationData`](doxy-CAMU_StereoCameraCalibrationData.md#camu_stereocameracalibrationdata) | Stereo camera calibration data. |
 | [`CAMU_PackageParameterCameraSelect`](doxy-CAMU_PackageParameterCameraSelect.md#camu_packageparametercameraselect) | Batch camera configuration for use without a context. |
-| [`[struct].center`](doxy-C2D_DrawParams-struct-center.md#structcenter) |  |
+| [`[struct].center`](C2D/doxy-C2D_DrawParams-struct-center.md#structcenter) |  |
 | [`[struct].texcoord`](doxy-fontGlyphPos_s-struct-texcoord.md#structtexcoord) | Texture coordinates to use to render the glyph. |
 | [`[struct].vtxcoord`](doxy-fontGlyphPos_s-struct-vtxcoord.md#structvtxcoord) | Vertex coordinates to use to render the glyph. |
-| [`[union].__unnamed0__`](doxy-C3D_Tex-union-__unnamed0__.md#union__unnamed0__) |  |
-| [`[union].__unnamed1__`](doxy-C3D_Tex-union-__unnamed1__.md#union__unnamed1__) |  |
-| [`[union].__unnamed2__`](doxy-C3D_Tex-union-__unnamed2__.md#union__unnamed2__) |  |
+| [`[union].__unnamed0__`](C3D/doxy-C3D_Tex-union-__unnamed0__.md#union__unnamed0__) |  |
+| [`[union].__unnamed1__`](C3D/doxy-C3D_Tex-union-__unnamed1__.md#union__unnamed1__) |  |
+| [`[union].__unnamed2__`](C3D/doxy-C3D_Tex-union-__unnamed2__.md#union__unnamed2__) |  |
 | [`CAMU_PackageParameterContextDetail`](doxy-CAMU_PackageParameterContextDetail.md#camu_packageparametercontextdetail) | Batch camera configuration for use with a context and with detailed size information. |
 | [`[struct].bottom`](doxy-aptCaptureBufInfo-struct-bottom.md#structbottom) |  |
 | [`[union].__unnamed0__`](doxy-SwkbdState-union-__unnamed0__.md#union__unnamed0__-1) |  |
-| [`ExHeader_Arm11SystemLocalCapabilities`](doxy-ExHeader_Arm11SystemLocalCapabilities.md#exheader_arm11systemlocalcapabilities) | The ARM11 system-local capabilities of a title. |
-| [`[union].__unnamed0__`](doxy-udsNodeInfo-union-__unnamed0__.md#union__unnamed0__-2) |  |
+| [`ExHeader_Arm11SystemLocalCapabilities`](ExHeader/doxy-ExHeader_Arm11SystemLocalCapabilities.md#exheader_arm11systemlocalcapabilities) | The ARM11 system-local capabilities of a title. |
+| [`[union].__unnamed0__`](uds/doxy-udsNodeInfo-union-__unnamed0__.md#union__unnamed0__-2) |  |
 | [`[union].data`](doxy-ERRF_FatalErrInfo-union-data.md#uniondata) |  |
-| [`MVDSTD_CalculateWorkBufSizeConfig`](doxy-MVDSTD_CalculateWorkBufSizeConfig.md#mvdstd_calculateworkbufsizeconfig) | H.264 buffer calculation configuration. See here for detailed explanations : [https://www.3dbrew.org/wiki/MVDSTD:CalculateWorkBufSize](https://www.3dbrew.org/wiki/MVDSTD:CalculateWorkBufSize). |
-| [`[struct].mii_pos`](doxy-CTR_PACKED-struct-mii_pos.md#structmii_pos) | Mii position in Mii selector or Mii maker. |
+| [`MVDSTD_CalculateWorkBufSizeConfig`](MVDSTD/doxy-MVDSTD_CalculateWorkBufSizeConfig.md#mvdstd_calculateworkbufsizeconfig) | H.264 buffer calculation configuration. See here for detailed explanations : [https://www.3dbrew.org/wiki/MVDSTD:CalculateWorkBufSize](https://www.3dbrew.org/wiki/MVDSTD:CalculateWorkBufSize). |
+| [`[struct].mii_pos`](CTR_PACKED/doxy-CTR_PACKED-struct-mii_pos.md#structmii_pos) | Mii position in Mii selector or Mii maker. |
 | [`[union].__unnamed0__`](doxy-FpuRegisters-union-__unnamed0__.md#union__unnamed0__-3) |  |
-| [`[union].__unnamed0__`](doxy-C3D_TexEnv-union-__unnamed0__.md#union__unnamed0__-4) |  |
-| [`[union].__unnamed0__`](doxy-C3D_ProcTex-union-__unnamed0__.md#union__unnamed0__-5) |  |
+| [`[union].__unnamed0__`](C3D/doxy-C3D_TexEnv-union-__unnamed0__.md#union__unnamed0__-4) |  |
+| [`[union].__unnamed0__`](C3D/doxy-C3D_ProcTex-union-__unnamed0__.md#union__unnamed0__-5) |  |
 | [`[union].__unnamed0__`](doxy-ExceptionEvent-union-__unnamed0__.md#union__unnamed0__-6) |  |
 | [`[union].__unnamed0__`](doxy-tag_CMAP_s-union-__unnamed0__.md#union__unnamed0__-7) |  |
-| [`[union].__unnamed1__`](doxy-C3D_ProcTex-union-__unnamed1__.md#union__unnamed1__-1) |  |
-| [`[union].__unnamed2__`](doxy-C3D_ProcTex-union-__unnamed2__.md#union__unnamed2__-1) |  |
-| [`[union].__unnamed3__`](doxy-C3D_ProcTex-union-__unnamed3__.md#union__unnamed3__) |  |
-| [`[union].__unnamed4__`](doxy-C3D_ProcTex-union-__unnamed4__.md#union__unnamed4__) |  |
-| [`[union].__unnamed5__`](doxy-C3D_ProcTex-union-__unnamed5__.md#union__unnamed5__) |  |
+| [`[union].__unnamed1__`](C3D/doxy-C3D_ProcTex-union-__unnamed1__.md#union__unnamed1__-1) |  |
+| [`[union].__unnamed2__`](C3D/doxy-C3D_ProcTex-union-__unnamed2__.md#union__unnamed2__-1) |  |
+| [`[union].__unnamed3__`](C3D/doxy-C3D_ProcTex-union-__unnamed3__.md#union__unnamed3__) |  |
+| [`[union].__unnamed4__`](C3D/doxy-C3D_ProcTex-union-__unnamed4__.md#union__unnamed4__) |  |
+| [`[union].__unnamed5__`](C3D/doxy-C3D_ProcTex-union-__unnamed5__.md#union__unnamed5__) |  |
 | [`[struct].__unnamed0__`](doxy-gxCmdEntry_s-struct-__unnamed0__.md#struct__unnamed0__-1) |  |
-| [`[struct].face_style`](doxy-CTR_PACKED-struct-face_style.md#structface_style) | Face style. |
+| [`[struct].face_style`](CTR_PACKED/doxy-CTR_PACKED-struct-face_style.md#structface_style) | Face style. |
 | [`[union].__unnamed0__`](doxy-DebugEventInfo-union-__unnamed0__.md#union__unnamed0__-8) |  |
-| [`[struct].eye_details`](doxy-CTR_PACKED-struct-eye_details.md#structeye_details) | Eye details. |
-| [`[struct].mii_details`](doxy-CTR_PACKED-struct-mii_details.md#structmii_details) | Mii details. |
-| [`[struct].mii_options`](doxy-CTR_PACKED-struct-mii_options.md#structmii_options) | Mii options. |
+| [`[struct].eye_details`](CTR_PACKED/doxy-CTR_PACKED-struct-eye_details.md#structeye_details) | Eye details. |
+| [`[struct].mii_details`](CTR_PACKED/doxy-CTR_PACKED-struct-mii_details.md#structmii_details) | Mii details. |
+| [`[struct].mii_options`](CTR_PACKED/doxy-CTR_PACKED-struct-mii_options.md#structmii_options) | Mii options. |
 | [`[struct].nonce`](doxy-EncryptedApproachContext-struct-nonce.md#structnonce) |  |
 | [`[union].__unnamed0__`](doxy-tag_ndspWaveBuf-union-__unnamed0__.md#union__unnamed0__-9) |  |
-| [`[struct].face_details`](doxy-CTR_PACKED-struct-face_details.md#structface_details) | Face details. |
-| [`[struct].hair_details`](doxy-CTR_PACKED-struct-hair_details.md#structhair_details) | Hair details. |
-| [`[struct].mole_details`](doxy-CTR_PACKED-struct-mole_details.md#structmole_details) | Mole details. |
-| [`[struct].nose_details`](doxy-CTR_PACKED-struct-nose_details.md#structnose_details) | Nose details. |
-| [`[struct].beard_details`](doxy-CTR_PACKED-struct-beard_details.md#structbeard_details) | Beard details. |
-| [`[struct].mouth_details`](doxy-CTR_PACKED-struct-mouth_details.md#structmouth_details) | Mouth details. |
+| [`[struct].face_details`](CTR_PACKED/doxy-CTR_PACKED-struct-face_details.md#structface_details) | Face details. |
+| [`[struct].hair_details`](CTR_PACKED/doxy-CTR_PACKED-struct-hair_details.md#structhair_details) | Hair details. |
+| [`[struct].mole_details`](CTR_PACKED/doxy-CTR_PACKED-struct-mole_details.md#structmole_details) | Mole details. |
+| [`[struct].nose_details`](CTR_PACKED/doxy-CTR_PACKED-struct-nose_details.md#structnose_details) | Nose details. |
+| [`[struct].beard_details`](CTR_PACKED/doxy-CTR_PACKED-struct-beard_details.md#structbeard_details) | Beard details. |
+| [`[struct].mouth_details`](CTR_PACKED/doxy-CTR_PACKED-struct-mouth_details.md#structmouth_details) | Mouth details. |
 | [`[struct].__unnamed0__`](doxy-CSND_CapInfo-struct-__unnamed0__.md#struct__unnamed0__-2) |  |
 | [`[struct].__unnamed0__`](doxy-CSND_ChnInfo-struct-__unnamed0__.md#struct__unnamed0__-3) |  |
-| [`[struct].eyebrow_details`](doxy-CTR_PACKED-struct-eyebrow_details.md#structeyebrow_details) | Eyebrow details. |
-| [`[struct].glasses_details`](doxy-CTR_PACKED-struct-glasses_details.md#structglasses_details) | Glasses details. |
-| [`[struct].console_identity`](doxy-CTR_PACKED-struct-console_identity.md#structconsole_identity) | Console Identity. |
-| [`[struct].mustache_details`](doxy-CTR_PACKED-struct-mustache_details.md#structmustache_details) | Mustache details. |
-| [`MCU_PedometerTime`](doxy-MCU_PedometerStepData-MCU_PedometerTime.md#mcu_pedometertime) |  |
-| [`[struct].__unnamed1__.__unnamed0__`](doxy-C3D_Tex-struct-__unnamed1__-__unnamed0__.md#struct__unnamed1____unnamed0__) |  |
-| [`[struct].__unnamed2__.__unnamed0__`](doxy-C3D_Tex-struct-__unnamed2__-__unnamed0__.md#struct__unnamed2____unnamed0__) |  |
-| [`[struct].__unnamed0__.__unnamed0__`](doxy-udsNodeInfo-struct-__unnamed0__-__unnamed0__.md#struct__unnamed0____unnamed0__) |  |
-| [`[struct].__unnamed0__.__unnamed0__`](doxy-C3D_TexEnv-struct-__unnamed0__-__unnamed0__.md#struct__unnamed0____unnamed0__-1) |  |
-| [`[struct].__unnamed0__.__unnamed0__`](doxy-C3D_ProcTex-struct-__unnamed0__-__unnamed0__.md#struct__unnamed0____unnamed0__-2) |  |
+| [`[struct].eyebrow_details`](CTR_PACKED/doxy-CTR_PACKED-struct-eyebrow_details.md#structeyebrow_details) | Eyebrow details. |
+| [`[struct].glasses_details`](CTR_PACKED/doxy-CTR_PACKED-struct-glasses_details.md#structglasses_details) | Glasses details. |
+| [`[struct].console_identity`](CTR_PACKED/doxy-CTR_PACKED-struct-console_identity.md#structconsole_identity) | Console Identity. |
+| [`[struct].mustache_details`](CTR_PACKED/doxy-CTR_PACKED-struct-mustache_details.md#structmustache_details) | Mustache details. |
+| [`MCU_PedometerTime`](MCU/doxy-MCU_PedometerStepData-MCU_PedometerTime.md#mcu_pedometertime) |  |
+| [`[struct].__unnamed1__.__unnamed0__`](C3D/doxy-C3D_Tex-struct-__unnamed1__-__unnamed0__.md#struct__unnamed1____unnamed0__) |  |
+| [`[struct].__unnamed2__.__unnamed0__`](C3D/doxy-C3D_Tex-struct-__unnamed2__-__unnamed0__.md#struct__unnamed2____unnamed0__) |  |
+| [`[struct].__unnamed0__.__unnamed0__`](uds/doxy-udsNodeInfo-struct-__unnamed0__-__unnamed0__.md#struct__unnamed0____unnamed0__) |  |
+| [`[struct].__unnamed0__.__unnamed0__`](C3D/doxy-C3D_TexEnv-struct-__unnamed0__-__unnamed0__.md#struct__unnamed0____unnamed0__-1) |  |
+| [`[struct].__unnamed0__.__unnamed0__`](C3D/doxy-C3D_ProcTex-struct-__unnamed0__-__unnamed0__.md#struct__unnamed0____unnamed0__-2) |  |
 | [`[struct].__unnamed0__.__unnamed0__`](doxy-tag_CMAP_s-struct-__unnamed0__-__unnamed0__.md#struct__unnamed0____unnamed0__-3) | For CMAP_TYPE_SCAN: Mapping data. |
-| [`[struct].__unnamed1__.__unnamed0__`](doxy-C3D_ProcTex-struct-__unnamed1__-__unnamed0__.md#struct__unnamed1____unnamed0__-1) |  |
-| [`[struct].__unnamed2__.__unnamed0__`](doxy-C3D_ProcTex-struct-__unnamed2__-__unnamed0__.md#struct__unnamed2____unnamed0__-1) |  |
-| [`[struct].__unnamed3__.__unnamed0__`](doxy-C3D_ProcTex-struct-__unnamed3__-__unnamed0__.md#struct__unnamed3____unnamed0__) |  |
-| [`[struct].__unnamed4__.__unnamed0__`](doxy-C3D_ProcTex-struct-__unnamed4__-__unnamed0__.md#struct__unnamed4____unnamed0__) |  |
-| [`[struct].__unnamed5__.__unnamed0__`](doxy-C3D_ProcTex-struct-__unnamed5__-__unnamed0__.md#struct__unnamed5____unnamed0__) |  |
+| [`[struct].__unnamed1__.__unnamed0__`](C3D/doxy-C3D_ProcTex-struct-__unnamed1__-__unnamed0__.md#struct__unnamed1____unnamed0__-1) |  |
+| [`[struct].__unnamed2__.__unnamed0__`](C3D/doxy-C3D_ProcTex-struct-__unnamed2__-__unnamed0__.md#struct__unnamed2____unnamed0__-1) |  |
+| [`[struct].__unnamed3__.__unnamed0__`](C3D/doxy-C3D_ProcTex-struct-__unnamed3__-__unnamed0__.md#struct__unnamed3____unnamed0__) |  |
+| [`[struct].__unnamed4__.__unnamed0__`](C3D/doxy-C3D_ProcTex-struct-__unnamed4__-__unnamed0__.md#struct__unnamed4____unnamed0__) |  |
+| [`[struct].__unnamed5__.__unnamed0__`](C3D/doxy-C3D_ProcTex-struct-__unnamed5__-__unnamed0__.md#struct__unnamed5____unnamed0__) |  |
 | [`[struct].__unnamed0__.__unnamed0__.scanEntries`](doxy-tag_CMAP_s-struct-__unnamed0__-__unnamed0__-scanEntries.md#struct__unnamed0____unnamed0__scanentries) | Mapping pairs. |
-| [`[struct]CTR_PACKED.__unnamed0__.__unnamed0__`](doxy-FpuRegisters-struct-CTR_PACKED-__unnamed0__-__unnamed0__.md#structctr_packed__unnamed0____unnamed0__) |  |
+| [`[struct]CTR_PACKED.__unnamed0__.__unnamed0__`](CTR_PACKED/doxy-FpuRegisters-struct-CTR_PACKED-__unnamed0__-__unnamed0__.md#structctr_packed__unnamed0____unnamed0__) |  |
 
 ## Macros
 
@@ -9540,7 +9540,7 @@ MCU register IDs.
 | `MCUREG_WLAN_LED_STATE` | Controls the WiFi LED. |
 | `MCUREG_CAMERA_LED_STATE` | Controls the camera LED (on models that have one). |
 | `MCUREG_3D_LED_STATE` | Controls the 3D LED (on models that have one). |
-| `MCUREG_NOTIFICATION_LED_STATE` | [MCU_InfoLedPattern](doxy-MCU_InfoLedPattern.md#mcu_infoledpattern) |
+| `MCUREG_NOTIFICATION_LED_STATE` | [MCU_InfoLedPattern](MCU/doxy-MCU_InfoLedPattern.md#mcu_infoledpattern) |
 | `MCUREG_NOTIFICATION_LED_CYCLE_STATE` | Bit 0 is set if the info (notification) LED has started a new cycle of its pattern. |
 | `MCUREG_RTC_TIME_SECOND` | RTC second. |
 | `MCUREG_RTC_TIME_MINUTE` | RTC minute. |
@@ -9571,7 +9571,7 @@ MCU register IDs.
 | `MCUREG_PEDOMETER_STEPS_MIDDLEBYTE` | Pedometer step count (middle byte). |
 | `MCUREG_PEDOMETER_STEPS_HIGHBYTE` | Pedometer step count (high byte). |
 | `MCUREG_PEDOMETER_CNT` | [MCU_PedometerControl](#mcu_pedometercontrol) |
-| `MCUREG_PEDOMETER_STEP_DATA` | [MCU_PedometerStepData](doxy-MCU_PedometerStepData.md#mcu_pedometerstepdata) |
+| `MCUREG_PEDOMETER_STEP_DATA` | [MCU_PedometerStepData](MCU/doxy-MCU_PedometerStepData.md#mcu_pedometerstepdata) |
 | `MCUREG_PEDOMETER_WRAP_MINUTE` | The minute within each RTC hour at which the step history should roll into the next hour. |
 | `MCUREG_PEDOMETER_WRAP_SECOND` | The second within each RTC hour at which the step history should roll into the next hour. |
 | `MCUREG_VOLUME_CALIBRATION_MIN` | Lower bound of sound volume. |
@@ -9815,7 +9815,7 @@ GX command queue structure.
 using AM_TitleEntry = AM_TitleInfo
 ```
 
-Type: [`AM_TitleInfo`](doxy-AM_TitleInfo.md#am_titleinfo)
+Type: [`AM_TitleInfo`](AM/doxy-AM_TitleInfo.md#am_titleinfo)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/am.h:19
 
@@ -9831,7 +9831,7 @@ Contains basic information about a title.
 using AM_DemoLaunchInfo = AM_TicketLimitInfo
 ```
 
-Type: [`AM_TicketLimitInfo`](doxy-AM_TicketLimitInfo.md#am_ticketlimitinfo)
+Type: [`AM_TicketLimitInfo`](AM/doxy-AM_TicketLimitInfo.md#am_ticketlimitinfo)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/am.h:45
 
@@ -9847,7 +9847,7 @@ Demo limit information.
 using AM_PendingTitleEntry = AM_PendingTitleInfo
 ```
 
-Type: [`AM_PendingTitleInfo`](doxy-AM_PendingTitleInfo.md#am_pendingtitleinfo)
+Type: [`AM_PendingTitleInfo`](AM/doxy-AM_PendingTitleInfo.md#am_pendingtitleinfo)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/am.h:79
 
@@ -9875,7 +9875,7 @@ Information about an exported DSiWare title.
 using FS_ExtSaveDataInfo = struct CTR_PACKED
 ```
 
-Type: struct [`CTR_PACKED`](doxy-CTR_PACKED.md#ctr_packed)
+Type: struct [`CTR_PACKED`](CTR_PACKED/doxy-CTR_PACKED.md#ctr_packed)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/fs.h:212
 
@@ -10354,7 +10354,7 @@ Defined in C:/devkitPro/libctru/include/3ds/services/fspxi.h:12
 using C3D_Light = struct C3D_Light_t
 ```
 
-Type: struct [`C3D_Light_t`](doxy-C3D_Light_t.md#c3d_light_t)
+Type: struct [`C3D_Light_t`](C3D/doxy-C3D_Light_t.md#c3d_light_t)
 
 Defined in C:/devkitPro/libctru/include/c3d/light.h:23
 
@@ -10368,7 +10368,7 @@ Defined in C:/devkitPro/libctru/include/c3d/light.h:23
 using C3D_LightEnv = struct C3D_LightEnv_t
 ```
 
-Type: struct [`C3D_LightEnv_t`](doxy-C3D_LightEnv_t.md#c3d_lightenv_t)
+Type: struct [`C3D_LightEnv_t`](C3D/doxy-C3D_LightEnv_t.md#c3d_lightenv_t)
 
 Defined in C:/devkitPro/libctru/include/c3d/light.h:24
 
@@ -11310,7 +11310,7 @@ Defined in C:/devkitPro/libctru/include/c2d/spritesheet.h:9
 using C3D_RenderTarget = struct C3D_RenderTarget_tag
 ```
 
-Type: struct [`C3D_RenderTarget_tag`](doxy-C3D_RenderTarget_tag.md#c3d_rendertarget_tag)
+Type: struct [`C3D_RenderTarget_tag`](C3D/doxy-C3D_RenderTarget_tag.md#c3d_rendertarget_tag)
 
 Defined in C:/devkitPro/libctru/include/c3d/renderqueue.h:4
 
@@ -12696,7 +12696,7 @@ Gets a list of details about installed titles.
 | `mediatype` | [`FS_MediaType`](#fs_mediatype) | Media type to get titles from. |
 | `titleCount` | [`u32`](#u32) | Number of titles to list. |
 | `titleIds` | [`u64`](#u64) * | List of title IDs to retrieve details for. |
-| `titleInfo` | [`AM_TitleInfo`](doxy-AM_TitleInfo.md#am_titleinfo) * | Buffer to write [AM_TitleInfo](doxy-AM_TitleInfo.md#am_titleinfo)'s to. |
+| `titleInfo` | [`AM_TitleInfo`](AM/doxy-AM_TitleInfo.md#am_titleinfo) * | Buffer to write [AM_TitleInfo](AM/doxy-AM_TitleInfo.md#am_titleinfo)'s to. |
 
 ---
 
@@ -12909,7 +12909,7 @@ Gets information about pending titles on this system.
 | `titleCount` | [`u32`](#u32) | Number of pending titles to read. |
 | `mediatype` | [`FS_MediaType`](#fs_mediatype) | Media type of pending titles to get information on. |
 | `titleIds` | [`u64`](#u64) * | IDs of the titles to get information about. |
-| `titleInfo` | [`AM_PendingTitleInfo`](doxy-AM_PendingTitleInfo.md#am_pendingtitleinfo) * | Buffer to output the retrieved pending title infos to. |
+| `titleInfo` | [`AM_PendingTitleInfo`](AM/doxy-AM_PendingTitleInfo.md#am_pendingtitleinfo) * | Buffer to output the retrieved pending title infos to. |
 
 ---
 
@@ -12996,7 +12996,7 @@ Gets import contexts for a title's active content imports.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `outContexts` | [`AM_ImportContentContext`](doxy-AM_ImportContentContext.md#am_importcontentcontext) * | Pointer to output the content import contexts to. |
+| `outContexts` | [`AM_ImportContentContext`](AM/doxy-AM_ImportContentContext.md#am_importcontentcontext) * | Pointer to output the content import contexts to. |
 | `contentIndices` | [`u16`](#u16) * | The content indices of the contents to get import contexts for. |
 | `count` | [`u32`](#u32) | The maximum number of import contexts to retrieve. |
 | `titleId` | [`u64`](#u64) | The title ID of the corresponding title. |
@@ -13287,7 +13287,7 @@ Retrieves information about the NAND TWL partition.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `info` | [`AM_TWLPartitionInfo`](doxy-AM_TWLPartitionInfo.md#am_twlpartitioninfo) * | Pointer to output the TWL partition info to. |
+| `info` | [`AM_TWLPartitionInfo`](AM/doxy-AM_TWLPartitionInfo.md#am_twlpartitioninfo) * | Pointer to output the TWL partition info to. |
 
 ---
 
@@ -13308,7 +13308,7 @@ Retrieves ticket information for user-installed (not system titles or DLP child 
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `outNum` | [`u32`](#u32) * | Pointer to output the number of retrieved ticket infos to. |
-| `outInfos` | [`AM_TicketInfo`](doxy-AM_TicketInfo.md#am_ticketinfo) * | Pointer to output the ticket infos to. |
+| `outInfos` | [`AM_TicketInfo`](AM/doxy-AM_TicketInfo.md#am_ticketinfo) * | Pointer to output the ticket infos to. |
 | `count` | [`u32`](#u32) | The maximum number of ticket infos to get. |
 
 ---
@@ -13417,7 +13417,7 @@ Obtains information about the limits section in tickets for the given list of ti
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `outInfos` | [`AM_TicketLimitInfo`](doxy-AM_TicketLimitInfo.md#am_ticketlimitinfo) * | Pointer to output the ticket limit information to. |
+| `outInfos` | [`AM_TicketLimitInfo`](AM/doxy-AM_TicketLimitInfo.md#am_ticketlimitinfo) * | Pointer to output the ticket limit information to. |
 | `titleIds` | [`u64`](#u64) * | Pointer to the title IDs to obtain ticket limit information for. |
 | `count` | [`u32`](#u32) | Maximum number of ticket limit infos to obtain. |
 
@@ -13555,7 +13555,7 @@ Retrieves title information for a title, checking both the New3DS bit variant an
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `outInfos` | [`AM_TitleInfo`](doxy-AM_TitleInfo.md#am_titleinfo) * | Pointer to output the title information to. |
+| `outInfos` | [`AM_TitleInfo`](AM/doxy-AM_TitleInfo.md#am_titleinfo) * | Pointer to output the title information to. |
 | `titleIds` | [`u64`](#u64) * | Pointer to the title IDs to retrieve title information for. |
 | `count` | [`u32`](#u32) | Number of given title IDs. |
 | `mediaType` | [`FS_MediaType`](#fs_mediatype) | Media type of the given titles. |
@@ -13738,14 +13738,14 @@ Result AM_GetCiaFileInfo(FS_MediaType mediatype, AM_TitleInfo * titleEntry, Hand
 
 Defined in C:/devkitPro/libctru/include/3ds/services/am.h:565
 
-Gets an [AM_TitleInfo](doxy-AM_TitleInfo.md#am_titleinfo) instance for a CIA file.
+Gets an [AM_TitleInfo](AM/doxy-AM_TitleInfo.md#am_titleinfo) instance for a CIA file.
 
 #### Parameters
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `mediatype` | [`FS_MediaType`](#fs_mediatype) | Media type that this CIA would be installed to. |
-| `titleEntry` | [`AM_TitleInfo`](doxy-AM_TitleInfo.md#am_titleinfo) * | Pointer to write the [AM_TitleInfo](doxy-AM_TitleInfo.md#am_titleinfo) instance to. |
+| `titleEntry` | [`AM_TitleInfo`](AM/doxy-AM_TitleInfo.md#am_titleinfo) * | Pointer to write the [AM_TitleInfo](AM/doxy-AM_TitleInfo.md#am_titleinfo) instance to. |
 | `fileHandle` | [`Handle`](#handle) | [Handle](#handle) of the CIA file. |
 
 ---
@@ -14036,7 +14036,7 @@ Returns internal title location info for a specific title.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `outInfo` | [`AM_InternalTitleLocationInfo`](doxy-AM_InternalTitleLocationInfo.md#am_internaltitlelocationinfo) * | Pointer to output the info to. |
+| `outInfo` | [`AM_InternalTitleLocationInfo`](AM/doxy-AM_InternalTitleLocationInfo.md#am_internaltitlelocationinfo) * | Pointer to output the info to. |
 | `titleId` | [`u64`](#u64) | The title ID of the title to retrieve the info for. |
 | `mediaType` | [`FS_MediaType`](#fs_mediatype) | The media type of the corresponding title. |
 
@@ -14515,7 +14515,7 @@ Retrieves import content contexts for the active content imports of the current 
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `outContexts` | [`AM_ImportContentContext`](doxy-AM_ImportContentContext.md#am_importcontentcontext) * | Pointer to output the import content contexts to. |
+| `outContexts` | [`AM_ImportContentContext`](AM/doxy-AM_ImportContentContext.md#am_importcontentcontext) * | Pointer to output the import content contexts to. |
 | `indices` | [`u16`](#u16) * | Pointer to the content indices to retrieve import content contexts for. |
 | `count` | [`u32`](#u32) | Number of content indices or maximum number of import content contexts to retrieve. |
 
@@ -14745,7 +14745,7 @@ Retrieves information about a title's installed tickets (for any titles).
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `outNum` | [`u32`](#u32) * | Pointer to output the number of retrieved ticket infos to. |
-| `outInfos` | [`AM_TicketInfo`](doxy-AM_TicketInfo.md#am_ticketinfo) * | Pointer to output the ticket infos to. |
+| `outInfos` | [`AM_TicketInfo`](AM/doxy-AM_TicketInfo.md#am_ticketinfo) * | Pointer to output the ticket infos to. |
 | `offset` | [`u32`](#u32) | Offset of the ticket infos to start from within the entire list. |
 | `count` | [`u32`](#u32) | Maximum number of ticket infos to retrieve. |
 | `titleId` | [`u64`](#u64) | Title ID of the corresponding title. |
@@ -14812,7 +14812,7 @@ Finds content infos of the current content installation's TMD using the given co
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `outInfos` | [`AM_ContentInfo`](doxy-AM_ContentInfo.md#am_contentinfo) * | Pointer to output the content infos to. |
+| `outInfos` | [`AM_ContentInfo`](AM/doxy-AM_ContentInfo.md#am_contentinfo) * | Pointer to output the content infos to. |
 | `contentIndices` | [`u16`](#u16) * | Pointer to the content indices to look for. |
 | `count` | [`u32`](#u32) | Number of content indices. |
 
@@ -14835,7 +14835,7 @@ Retrieves content infos from the current content installation's TMD.
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `outNum` | [`u32`](#u32) * | Pointer to output the number of retrieved content infos to. |
-| `outInfos` | [`AM_ContentInfo`](doxy-AM_ContentInfo.md#am_contentinfo) * | Pointer to output the content infos to. |
+| `outInfos` | [`AM_ContentInfo`](AM/doxy-AM_ContentInfo.md#am_contentinfo) * | Pointer to output the content infos to. |
 | `offset` | [`u32`](#u32) | Offset to start from in the entire content info list. |
 | `count` | [`u32`](#u32) | Maximum number of content infos to retrieve. |
 
@@ -14979,7 +14979,7 @@ Finds content infos from the TMD of an installed DLC title.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `outInfos` | [`AM_ContentInfo`](doxy-AM_ContentInfo.md#am_contentinfo) * | Pointer to output the found content infos to. |
+| `outInfos` | [`AM_ContentInfo`](AM/doxy-AM_ContentInfo.md#am_contentinfo) * | Pointer to output the found content infos to. |
 | `contentIndices` | [`u16`](#u16) * | Pointer to the content indices to find content infos for. |
 | `count` | [`u32`](#u32) | Maximum number of content infos to retrieve. |
 | `titleId` | [`u64`](#u64) | Title ID of the DLC title. |
@@ -15008,7 +15008,7 @@ Gets content infos from the TMD of the specified DLC title.
 | `titleID` | [`u64`](#u64) | Title ID to retrieve the content infos for. |
 | `contentInfoCount` | [`u32`](#u32) | Number of content infos to retrieve. |
 | `offset` | [`u32`](#u32) | Offset from the first content index the count starts at. |
-| `contentInfos` | [`AM_ContentInfo`](doxy-AM_ContentInfo.md#am_contentinfo) * | Pointer to output the content infos read to. |
+| `contentInfos` | [`AM_ContentInfo`](AM/doxy-AM_ContentInfo.md#am_contentinfo) * | Pointer to output the content infos read to. |
 
 ---
 
@@ -15051,7 +15051,7 @@ Retrieves title information about installed DLC titles.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `outInfos` | [`AM_TitleInfo`](doxy-AM_TitleInfo.md#am_titleinfo) * | Pointer to output the read title infos to. |
+| `outInfos` | [`AM_TitleInfo`](AM/doxy-AM_TitleInfo.md#am_titleinfo) * | Pointer to output the read title infos to. |
 | `titleIds` | [`u64`](#u64) * | Pointer to the input title IDs of the DLC titles to retrieve title infos for. |
 | `count` | [`u32`](#u32) | Number of input DLC title IDs, or the maximum number of title infos to retrieve. |
 | `mediaType` | [`FS_MediaType`](#fs_mediatype) | Media type of the given DLC titles. |
@@ -15096,7 +15096,7 @@ Returns information about installed DLC or license tickets.
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `outNum` | [`u32`](#u32) * | Pointer to output the number of retrieved ticket infos to. |
-| `outInfos` | [`AM_TicketInfo`](doxy-AM_TicketInfo.md#am_ticketinfo) * | Pointer to output the retrieved ticket infos to. |
+| `outInfos` | [`AM_TicketInfo`](AM/doxy-AM_TicketInfo.md#am_ticketinfo) * | Pointer to output the retrieved ticket infos to. |
 | `offset` | [`u32`](#u32) | Offset to start from in the entire ticket infos list. |
 | `count` | [`u32`](#u32) | Maximum number of ticket infos to retrieve. |
 | `titleId` | [`u64`](#u64) | The input DLC or license ticket title ID. |
@@ -15211,7 +15211,7 @@ Retrieves information about the installed contents for a DLC title.
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `outNum` | [`u32`](#u32) * | Pointer to output the number of retrieved content infos to. |
-| `outInfos` | [`AM_ContentInfo`](doxy-AM_ContentInfo.md#am_contentinfo) * | Pointer to output the content infos to. |
+| `outInfos` | [`AM_ContentInfo`](AM/doxy-AM_ContentInfo.md#am_contentinfo) * | Pointer to output the content infos to. |
 | `offset` | [`u32`](#u32) | Offset to start from in the entire content info list. |
 | `count` | [`u32`](#u32) | Maximum number of content infos to retrieve. |
 | `titleId` | [`u64`](#u64) | The title ID of the DLC title. |
@@ -15235,7 +15235,7 @@ Returns information about installed patch (update) titles.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `outInfos` | [`AM_TitleInfo`](doxy-AM_TitleInfo.md#am_titleinfo) * | Pointer to output the title infos to. |
+| `outInfos` | [`AM_TitleInfo`](AM/doxy-AM_TitleInfo.md#am_titleinfo) * | Pointer to output the title infos to. |
 | `titleIds` | [`u64`](#u64) * | The title IDs of the patch titles to retrieve title infos for. |
 | `count` | [`u32`](#u32) | The number of given title IDs. |
 | `mediaType` | [`FS_MediaType`](#fs_mediatype) | The media type of the given titles. |
@@ -15354,10 +15354,10 @@ FS_Path fsMakePath(FS_PathType type, const void * path)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/fs.h:283
 
-Creates an [FS_Path](doxy-FS_Path.md#fs_path) instance.
+Creates an [FS_Path](FS/doxy-FS_Path.md#fs_path) instance.
 
 #### Returns
-The created [FS_Path](doxy-FS_Path.md#fs_path) instance.
+The created [FS_Path](FS/doxy-FS_Path.md#fs_path) instance.
 
 #### Parameters
 
@@ -15447,7 +15447,7 @@ Opens a file.
 |-----------|------|-------------|
 | `out` | [`Handle`](#handle) * | Pointer to output the file handle to. |
 | `archive` | [`FS_Archive`](#fs_archive) | Archive containing the file. |
-| `path` | [`FS_Path`](doxy-FS_Path.md#fs_path) | Path of the file. |
+| `path` | [`FS_Path`](FS/doxy-FS_Path.md#fs_path) | Path of the file. |
 | `openFlags` | [`u32`](#u32) | Flags to open the file with. |
 | `attributes` | [`u32`](#u32) | Attributes of the file. |
 
@@ -15471,8 +15471,8 @@ Opens a file directly, bypassing the requirement of an opened archive handle.
 |-----------|------|-------------|
 | `out` | [`Handle`](#handle) * | Pointer to output the file handle to. |
 | `archiveId` | [`FS_ArchiveID`](#fs_archiveid) | ID of the archive containing the file. |
-| `archivePath` | [`FS_Path`](doxy-FS_Path.md#fs_path) | Path of the archive containing the file. |
-| `filePath` | [`FS_Path`](doxy-FS_Path.md#fs_path) | Path of the file. |
+| `archivePath` | [`FS_Path`](FS/doxy-FS_Path.md#fs_path) | Path of the archive containing the file. |
+| `filePath` | [`FS_Path`](FS/doxy-FS_Path.md#fs_path) | Path of the file. |
 | `openFlags` | [`u32`](#u32) | Flags to open the file with. |
 | `attributes` | [`u32`](#u32) | Attributes of the file. |
 
@@ -15495,7 +15495,7 @@ Deletes a file.
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `archive` | [`FS_Archive`](#fs_archive) | Archive containing the file. |
-| `path` | [`FS_Path`](doxy-FS_Path.md#fs_path) | Path of the file. |
+| `path` | [`FS_Path`](FS/doxy-FS_Path.md#fs_path) | Path of the file. |
 
 ---
 
@@ -15516,9 +15516,9 @@ Renames a file.
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `srcArchive` | [`FS_Archive`](#fs_archive) | Archive containing the source file. |
-| `srcPath` | [`FS_Path`](doxy-FS_Path.md#fs_path) | Path of the source file. |
+| `srcPath` | [`FS_Path`](FS/doxy-FS_Path.md#fs_path) | Path of the source file. |
 | `dstArchive` | [`FS_Archive`](#fs_archive) | Archive containing the destination file. |
-| `dstPath` | [`FS_Path`](doxy-FS_Path.md#fs_path) | Path of the destination file. |
+| `dstPath` | [`FS_Path`](FS/doxy-FS_Path.md#fs_path) | Path of the destination file. |
 
 ---
 
@@ -15539,7 +15539,7 @@ Deletes a directory, failing if it is not empty.
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `archive` | [`FS_Archive`](#fs_archive) | Archive containing the directory. |
-| `path` | [`FS_Path`](doxy-FS_Path.md#fs_path) | Path of the directory. |
+| `path` | [`FS_Path`](FS/doxy-FS_Path.md#fs_path) | Path of the directory. |
 
 ---
 
@@ -15560,7 +15560,7 @@ Deletes a directory, also deleting its contents.
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `archive` | [`FS_Archive`](#fs_archive) | Archive containing the directory. |
-| `path` | [`FS_Path`](doxy-FS_Path.md#fs_path) | Path of the directory. |
+| `path` | [`FS_Path`](FS/doxy-FS_Path.md#fs_path) | Path of the directory. |
 
 ---
 
@@ -15581,7 +15581,7 @@ Creates a file.
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `archive` | [`FS_Archive`](#fs_archive) | Archive to create the file in. |
-| `path` | [`FS_Path`](doxy-FS_Path.md#fs_path) | Path of the file. |
+| `path` | [`FS_Path`](FS/doxy-FS_Path.md#fs_path) | Path of the file. |
 | `attributes` | [`u32`](#u32) | Attributes of the file. |
 | `fileSize` | [`u64`](#u64) | Size of the file. |
 
@@ -15604,7 +15604,7 @@ Creates a directory.
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `archive` | [`FS_Archive`](#fs_archive) | Archive to create the directory in. |
-| `path` | [`FS_Path`](doxy-FS_Path.md#fs_path) | Path of the directory. |
+| `path` | [`FS_Path`](FS/doxy-FS_Path.md#fs_path) | Path of the directory. |
 | `attributes` | [`u32`](#u32) | Attributes of the directory. |
 
 ---
@@ -15626,9 +15626,9 @@ Renames a directory.
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `srcArchive` | [`FS_Archive`](#fs_archive) | Archive containing the source directory. |
-| `srcPath` | [`FS_Path`](doxy-FS_Path.md#fs_path) | Path of the source directory. |
+| `srcPath` | [`FS_Path`](FS/doxy-FS_Path.md#fs_path) | Path of the source directory. |
 | `dstArchive` | [`FS_Archive`](#fs_archive) | Archive containing the destination directory. |
-| `dstPath` | [`FS_Path`](doxy-FS_Path.md#fs_path) | Path of the destination directory. |
+| `dstPath` | [`FS_Path`](FS/doxy-FS_Path.md#fs_path) | Path of the destination directory. |
 
 ---
 
@@ -15650,7 +15650,7 @@ Opens a directory.
 |-----------|------|-------------|
 | `out` | [`Handle`](#handle) * | Pointer to output the directory handle to. |
 | `archive` | [`FS_Archive`](#fs_archive) | Archive containing the directory. |
-| `path` | [`FS_Path`](doxy-FS_Path.md#fs_path) | Path of the directory. |
+| `path` | [`FS_Path`](FS/doxy-FS_Path.md#fs_path) | Path of the directory. |
 
 ---
 
@@ -15672,7 +15672,7 @@ Opens an archive.
 |-----------|------|-------------|
 | `archive` | [`FS_Archive`](#fs_archive) * | Pointer to output the opened archive to. |
 | `id` | [`FS_ArchiveID`](#fs_archiveid) | ID of the archive. |
-| `path` | [`FS_Path`](doxy-FS_Path.md#fs_path) | Path of the archive. |
+| `path` | [`FS_Path`](FS/doxy-FS_Path.md#fs_path) | Path of the archive. |
 
 ---
 
@@ -15778,7 +15778,7 @@ Gets the SDMC archive resource information.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `archiveResource` | [`FS_ArchiveResource`](doxy-FS_ArchiveResource.md#fs_archiveresource) * | Pointer to output the archive resource information to. |
+| `archiveResource` | [`FS_ArchiveResource`](FS/doxy-FS_ArchiveResource.md#fs_archiveresource) * | Pointer to output the archive resource information to. |
 
 ---
 
@@ -15798,7 +15798,7 @@ Gets the NAND archive resource information.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `archiveResource` | [`FS_ArchiveResource`](doxy-FS_ArchiveResource.md#fs_archiveresource) * | Pointer to output the archive resource information to. |
+| `archiveResource` | [`FS_ArchiveResource`](FS/doxy-FS_ArchiveResource.md#fs_archiveresource) * | Pointer to output the archive resource information to. |
 
 ---
 
@@ -15920,7 +15920,7 @@ Gets the SDMC speed info.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `speedInfo` | [`FS_SdMmcSpeedInfo`](doxy-FS_SdMmcSpeedInfo.md#fs_sdmmcspeedinfo) * | Pointer to output the speed info to. |
+| `speedInfo` | [`FS_SdMmcSpeedInfo`](FS/doxy-FS_SdMmcSpeedInfo.md#fs_sdmmcspeedinfo) * | Pointer to output the speed info to. |
 
 ---
 
@@ -15940,7 +15940,7 @@ Gets the NAND speed info.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `speedInfo` | [`FS_SdMmcSpeedInfo`](doxy-FS_SdMmcSpeedInfo.md#fs_sdmmcspeedinfo) * | Pointer to output the speed info to. |
+| `speedInfo` | [`FS_SdMmcSpeedInfo`](FS/doxy-FS_SdMmcSpeedInfo.md#fs_sdmmcspeedinfo) * | Pointer to output the speed info to. |
 
 ---
 
@@ -16304,7 +16304,7 @@ Gets a process's product info.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `info` | [`FS_ProductInfo`](doxy-FS_ProductInfo.md#fs_productinfo) * | Pointer to output the product info to. |
+| `info` | [`FS_ProductInfo`](FS/doxy-FS_ProductInfo.md#fs_productinfo) * | Pointer to output the product info to. |
 | `processId` | [`u32`](#u32) | ID of the process. |
 
 ---
@@ -16325,7 +16325,7 @@ Gets a process's program launch info.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `info` | [`FS_ProgramInfo`](doxy-FS_ProgramInfo.md#fs_programinfo) * | Pointer to output the program launch info to. |
+| `info` | [`FS_ProgramInfo`](FS/doxy-FS_ProgramInfo.md#fs_programinfo) * | Pointer to output the program launch info to. |
 | `processId` | [`u32`](#u32) | ID of the process. |
 
 ---
@@ -16595,7 +16595,7 @@ Retrieves archive format info.
 | `files` | [`u32`](#u32) * | Pointer to output the number of files to. |
 | `duplicateData` | `bool *` | Pointer to output whether to duplicate data to. |
 | `archiveId` | [`FS_ArchiveID`](#fs_archiveid) | ID of the archive. |
-| `path` | [`FS_Path`](doxy-FS_Path.md#fs_path) | Path of the archive. |
+| `path` | [`FS_Path`](FS/doxy-FS_Path.md#fs_path) | Path of the archive. |
 
 ---
 
@@ -16659,7 +16659,7 @@ Gets an archive's resource information.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `archiveResource` | [`FS_ArchiveResource`](doxy-FS_ArchiveResource.md#fs_archiveresource) * | Pointer to output the archive resource information to. |
+| `archiveResource` | [`FS_ArchiveResource`](FS/doxy-FS_ArchiveResource.md#fs_archiveresource) * | Pointer to output the archive resource information to. |
 | `mediaType` | [`FS_SystemMediaType`](#fs_systemmediatype) | System media type to check. |
 
 ---
@@ -16680,7 +16680,7 @@ Exports the integrity verification seed.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `seed` | [`FS_IntegrityVerificationSeed`](doxy-FS_IntegrityVerificationSeed.md#fs_integrityverificationseed) * | Pointer to output the seed to. |
+| `seed` | [`FS_IntegrityVerificationSeed`](FS/doxy-FS_IntegrityVerificationSeed.md#fs_integrityverificationseed) * | Pointer to output the seed to. |
 
 ---
 
@@ -16700,7 +16700,7 @@ Imports an integrity verification seed.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `seed` | [`FS_IntegrityVerificationSeed`](doxy-FS_IntegrityVerificationSeed.md#fs_integrityverificationseed) * | Seed to import. |
+| `seed` | [`FS_IntegrityVerificationSeed`](FS/doxy-FS_IntegrityVerificationSeed.md#fs_integrityverificationseed) * | Seed to import. |
 
 ---
 
@@ -16721,7 +16721,7 @@ Formats save data.
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `archiveId` | [`FS_ArchiveID`](#fs_archiveid) | ID of the save data archive. |
-| `path` | [`FS_Path`](doxy-FS_Path.md#fs_path) | Path of the save data. |
+| `path` | [`FS_Path`](FS/doxy-FS_Path.md#fs_path) | Path of the save data. |
 | `blocks` | [`u32`](#u32) | Size of the save data in blocks. (512 bytes) |
 | `directories` | [`u32`](#u32) | Number of directories. |
 | `files` | [`u32`](#u32) | Number of files. |
@@ -16950,7 +16950,7 @@ Creates system save data.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `info` | [`FS_SystemSaveDataInfo`](doxy-FS_SystemSaveDataInfo.md#fs_systemsavedatainfo) | Info of the save data. |
+| `info` | [`FS_SystemSaveDataInfo`](FS/doxy-FS_SystemSaveDataInfo.md#fs_systemsavedatainfo) | Info of the save data. |
 | `totalSize` | [`u32`](#u32) | Total size of the save data. |
 | `blockSize` | [`u32`](#u32) | Block size of the save data. (usually 0x1000) |
 | `directories` | [`u32`](#u32) | Number of directories. |
@@ -16977,7 +16977,7 @@ Deletes system save data.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `info` | [`FS_SystemSaveDataInfo`](doxy-FS_SystemSaveDataInfo.md#fs_systemsavedatainfo) | Info of the save data. |
+| `info` | [`FS_SystemSaveDataInfo`](FS/doxy-FS_SystemSaveDataInfo.md#fs_systemsavedatainfo) | Info of the save data. |
 
 ---
 
@@ -16997,7 +16997,7 @@ Initiates a device move as the source device.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `context` | [`FS_DeviceMoveContext`](doxy-FS_DeviceMoveContext.md#fs_devicemovecontext) * | Pointer to output the context to. |
+| `context` | [`FS_DeviceMoveContext`](FS/doxy-FS_DeviceMoveContext.md#fs_devicemovecontext) * | Pointer to output the context to. |
 
 ---
 
@@ -17017,7 +17017,7 @@ Initiates a device move as the destination device.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `context` | [`FS_DeviceMoveContext`](doxy-FS_DeviceMoveContext.md#fs_devicemovecontext) | Context to use. |
+| `context` | [`FS_DeviceMoveContext`](FS/doxy-FS_DeviceMoveContext.md#fs_devicemovecontext) | Context to use. |
 | `clear` | `bool` | Whether to clear the device's data first. |
 
 ---
@@ -26152,7 +26152,7 @@ Initializes MVDSTD.
 | `input_type` | [`MVDSTD_InputFormat`](#mvdstd_inputformat) | Type of input to process. |
 | `output_type` | [`MVDSTD_OutputFormat`](#mvdstd_outputformat) | Type of output to produce. |
 | `size` | [`u32`](#u32) | Size of the work buffer, MVD_DEFAULT_WORKBUF_SIZE can be used for this. Only used when type == MVDMODE_VIDEOPROCESSING. |
-| `initstruct` | [`MVDSTD_InitStruct`](doxy-MVDSTD_InitStruct.md#mvdstd_initstruct) * | Optional [MVDSTD_InitStruct](doxy-MVDSTD_InitStruct.md#mvdstd_initstruct), this should be NULL normally. |
+| `initstruct` | [`MVDSTD_InitStruct`](MVDSTD/doxy-MVDSTD_InitStruct.md#mvdstd_initstruct) * | Optional [MVDSTD_InitStruct](MVDSTD/doxy-MVDSTD_InitStruct.md#mvdstd_initstruct), this should be NULL normally. |
 
 ---
 
@@ -26186,7 +26186,7 @@ Calculate working buffer size for H.264 decoding.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `config` | const [`MVDSTD_CalculateWorkBufSizeConfig`](doxy-MVDSTD_CalculateWorkBufSizeConfig.md#mvdstd_calculateworkbufsizeconfig) * | Calculation config, config->level.level must NOT exceed MVD_H264_LEVEL_5_2. See here for more explanations : [https://www.3dbrew.org/wiki/MVDSTD:CalculateWorkBufSize](https://www.3dbrew.org/wiki/MVDSTD:CalculateWorkBufSize). |
+| `config` | const [`MVDSTD_CalculateWorkBufSizeConfig`](MVDSTD/doxy-MVDSTD_CalculateWorkBufSizeConfig.md#mvdstd_calculateworkbufsizeconfig) * | Calculation config, config->level.level must NOT exceed MVD_H264_LEVEL_5_2. See here for more explanations : [https://www.3dbrew.org/wiki/MVDSTD:CalculateWorkBufSize](https://www.3dbrew.org/wiki/MVDSTD:CalculateWorkBufSize). |
 | `size_out` | [`u32`](#u32) * | Calculated buffer size in bytes. |
 
 ---
@@ -26207,7 +26207,7 @@ Generates a default MVDSTD configuration.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `config` | [`MVDSTD_Config`](doxy-MVDSTD_Config.md#mvdstd_config) * | Pointer to output the generated config to. |
+| `config` | [`MVDSTD_Config`](MVDSTD/doxy-MVDSTD_Config.md#mvdstd_config) * | Pointer to output the generated config to. |
 | `input_width` | [`u32`](#u32) | Input width. |
 | `input_height` | [`u32`](#u32) | Input height. |
 | `output_width` | [`u32`](#u32) | Output width. |
@@ -26234,7 +26234,7 @@ Run color-format-conversion.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `config` | [`MVDSTD_Config`](doxy-MVDSTD_Config.md#mvdstd_config) * | Pointer to the configuration to use. |
+| `config` | [`MVDSTD_Config`](MVDSTD/doxy-MVDSTD_Config.md#mvdstd_config) * | Pointer to the configuration to use. |
 
 ---
 
@@ -26257,7 +26257,7 @@ Processes a video frame(specifically a NAL-unit).
 | `inbuf_vaddr` | `void *` | Input NAL-unit starting with the 3-byte "00 00 01" prefix. Must be located in linearmem. |
 | `size` | `size_t` | Size of the input buffer. |
 | `flag` | [`u32`](#u32) | See here regarding this input flag: [https://www.3dbrew.org/wiki/MVDSTD:ProcessNALUnit](https://www.3dbrew.org/wiki/MVDSTD:ProcessNALUnit) |
-| `out` | [`MVDSTD_ProcessNALUnitOut`](doxy-MVDSTD_ProcessNALUnitOut.md#mvdstd_processnalunitout) * | Optional output [MVDSTD_ProcessNALUnitOut](doxy-MVDSTD_ProcessNALUnitOut.md#mvdstd_processnalunitout) structure. |
+| `out` | [`MVDSTD_ProcessNALUnitOut`](MVDSTD/doxy-MVDSTD_ProcessNALUnitOut.md#mvdstd_processnalunitout) * | Optional output [MVDSTD_ProcessNALUnitOut](MVDSTD/doxy-MVDSTD_ProcessNALUnitOut.md#mvdstd_processnalunitout) structure. |
 
 ---
 
@@ -26277,7 +26277,7 @@ Renders the video frame.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `config` | [`MVDSTD_Config`](doxy-MVDSTD_Config.md#mvdstd_config) * | Optional pointer to the configuration to use. When NULL, [MVDSTD_SetConfig()](#mvdstd_setconfig) should have been used previously for this video. |
+| `config` | [`MVDSTD_Config`](MVDSTD/doxy-MVDSTD_Config.md#mvdstd_config) * | Optional pointer to the configuration to use. When NULL, [MVDSTD_SetConfig()](#mvdstd_setconfig) should have been used previously for this video. |
 | `wait` | `bool` | When true, wait for rendering to finish. When false, you can manually call this function repeatedly until it stops returning MVD_STATUS_BUSY. |
 
 ---
@@ -26298,7 +26298,7 @@ Sets the current configuration of MVDSTD.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `config` | [`MVDSTD_Config`](doxy-MVDSTD_Config.md#mvdstd_config) * | Pointer to the configuration to set. |
+| `config` | [`MVDSTD_Config`](MVDSTD/doxy-MVDSTD_Config.md#mvdstd_config) * | Pointer to the configuration to set. |
 
 ---
 
@@ -26318,7 +26318,7 @@ New3DS Internet Browser doesn't use this. Once done, rendered frames will be wri
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `entrylist` | [`MVDSTD_OutputBuffersEntryList`](doxy-MVDSTD_OutputBuffersEntryList.md#mvdstd_outputbuffersentrylist) * | Input entrylist. |
+| `entrylist` | [`MVDSTD_OutputBuffersEntryList`](MVDSTD/doxy-MVDSTD_OutputBuffersEntryList.md#mvdstd_outputbuffersentrylist) * | Input entrylist. |
 | `bufsize` | [`u32`](#u32) | Size of each buffer from the entrylist. |
 
 ---
@@ -26835,7 +26835,7 @@ Returns the current TagInfo.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `out` | [`NFC_TagInfo`](doxy-NFC_TagInfo.md#nfc_taginfo) * | Pointer to write the output TagInfo. |
+| `out` | [`NFC_TagInfo`](NFC/doxy-NFC_TagInfo.md#nfc_taginfo) * | Pointer to write the output TagInfo. |
 
 ---
 
@@ -26920,7 +26920,7 @@ Writes the appdata, after [nfcOpenAppData()](#nfcopenappdata) was used successfu
 |-----------|------|-------------|
 | `buf` | `const void *` | Input buffer. |
 | `size` | `size_t` | Buffer size. |
-| `taginfo` | [`NFC_TagInfo`](doxy-NFC_TagInfo.md#nfc_taginfo) * | TagInfo from [nfcGetTagInfo()](#nfcgettaginfo). |
+| `taginfo` | [`NFC_TagInfo`](NFC/doxy-NFC_TagInfo.md#nfc_taginfo) * | TagInfo from [nfcGetTagInfo()](#nfcgettaginfo). |
 
 ---
 
@@ -26940,7 +26940,7 @@ Returns the current AmiiboSettings.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `out` | [`NFC_AmiiboSettings`](doxy-NFC_AmiiboSettings.md#nfc_amiibosettings) * | Pointer to write the output AmiiboSettings. |
+| `out` | [`NFC_AmiiboSettings`](NFC/doxy-NFC_AmiiboSettings.md#nfc_amiibosettings) * | Pointer to write the output AmiiboSettings. |
 
 ---
 
@@ -26960,7 +26960,7 @@ Returns the current AmiiboConfig.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `out` | [`NFC_AmiiboConfig`](doxy-NFC_AmiiboConfig.md#nfc_amiiboconfig) * | Pointer to write the output AmiiboConfig. |
+| `out` | [`NFC_AmiiboConfig`](NFC/doxy-NFC_AmiiboConfig.md#nfc_amiiboconfig) * | Pointer to write the output AmiiboConfig. |
 
 ---
 
@@ -28339,7 +28339,7 @@ Generates a NodeInfo struct with data loaded from system-config.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `nodeinfo` | [`udsNodeInfo`](doxy-udsNodeInfo.md#udsnodeinfo) * | Output NodeInfo struct. |
+| `nodeinfo` | [`udsNodeInfo`](uds/doxy-udsNodeInfo.md#udsnodeinfo) * | Output NodeInfo struct. |
 | `username` | `const char *` | If set, this is the UTF-8 string to convert for use in the struct. Max len is 10 characters without NUL-terminator. |
 
 ---
@@ -28360,7 +28360,7 @@ Loads the UTF-16 username stored in the input NodeInfo struct, converted to UTF-
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `nodeinfo` | const [`udsNodeInfo`](doxy-udsNodeInfo.md#udsnodeinfo) * | Input NodeInfo struct. |
+| `nodeinfo` | const [`udsNodeInfo`](uds/doxy-udsNodeInfo.md#udsnodeinfo) * | Input NodeInfo struct. |
 | `username` | `char *` | This is the output UTF-8 string. Max len is 10 characters without NUL-terminator. |
 
 ---
@@ -28381,7 +28381,7 @@ Checks whether a NodeInfo struct was initialized by NWM-module(not any output fr
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `nodeinfo` | const [`udsNodeInfo`](doxy-udsNodeInfo.md#udsnodeinfo) * | Input NodeInfo struct. |
+| `nodeinfo` | const [`udsNodeInfo`](uds/doxy-udsNodeInfo.md#udsnodeinfo) * | Input NodeInfo struct. |
 
 ---
 
@@ -28401,7 +28401,7 @@ Generates a default NetworkStruct for creating networks.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `network` | [`udsNetworkStruct`](doxy-udsNetworkStruct.md#udsnetworkstruct) * | The output struct. |
+| `network` | [`udsNetworkStruct`](uds/doxy-udsNetworkStruct.md#udsnetworkstruct) * | The output struct. |
 | `wlancommID` | [`u32`](#u32) | Unique local-WLAN communications ID for each application. |
 | `id8` | [`u8`](#u8) | Additional ID that can be used by the application for different types of networks. |
 | `max_nodes` | [`u8`](#u8) | Maximum number of nodes(devices) that can be connected to the network, including the host. |
@@ -28425,7 +28425,7 @@ Scans for networks via beacon-scanning.
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `outbuf` | `void *` | Buffer which will be used by the beacon-scanning command and for the data parsing afterwards. Normally there's no need to use the contents of this buffer once this function returns. |
-| `maxsize` | `size_t` | Max size of the buffer. @Param networks Ptr where the allocated [udsNetworkScanInfo](doxy-udsNetworkScanInfo.md#udsnetworkscaninfo) array buffer is written. The allocsize is sizeof(udsNetworkScanInfo)*total_networks. @Param total_networks Total number of networks stored under the networks buffer. |
+| `maxsize` | `size_t` | Max size of the buffer. @Param networks Ptr where the allocated [udsNetworkScanInfo](uds/doxy-udsNetworkScanInfo.md#udsnetworkscaninfo) array buffer is written. The allocsize is sizeof(udsNetworkScanInfo)*total_networks. @Param total_networks Total number of networks stored under the networks buffer. |
 | `wlancommID` | [`u32`](#u32) | Unique local-WLAN communications ID for each application. |
 | `id8` | [`u8`](#u8) | Additional ID that can be used by the application for different types of networks. |
 | `host_macaddress` | const [`u8`](#u8) * | When set, this code will only return network info from the specified host MAC address. @connected When not connected to a network this *must* be false. When connected to a network this *must* be true. |
@@ -28513,7 +28513,7 @@ Create a bind.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `bindcontext` | [`udsBindContext`](doxy-udsBindContext.md#udsbindcontext) * | The output bind context. |
+| `bindcontext` | [`udsBindContext`](uds/doxy-udsBindContext.md#udsbindcontext) * | The output bind context. |
 | `NetworkNodeID` | [`u16`](#u16) | This is the NetworkNodeID which this bind can receive data from. |
 | `spectator` | `bool` | False for a regular bind, true for a spectator. |
 | `data_channel` | [`u8`](#u8) | This is an arbitrary value to use for data-frame filtering. This bind will only receive data frames which contain a matching data_channel value, which was specified by [udsSendTo()](#udssendto). The data_channel must be non-zero. |
@@ -28537,7 +28537,7 @@ Remove a bind.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `bindcontext` | [`udsBindContext`](doxy-udsBindContext.md#udsbindcontext) * | The bind context. |
+| `bindcontext` | [`udsBindContext`](uds/doxy-udsBindContext.md#udsbindcontext) * | The bind context. |
 
 ---
 
@@ -28560,7 +28560,7 @@ Always true. However if wait=false, this will return false if the event wasn't s
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `bindcontext` | const [`udsBindContext`](doxy-udsBindContext.md#udsbindcontext) * | The bind context. |
+| `bindcontext` | const [`udsBindContext`](uds/doxy-udsBindContext.md#udsbindcontext) * | The bind context. |
 | `nextEvent` | `bool` | Whether to discard the current event and wait for the next event. |
 | `wait` | `bool` | When true this will not return until the event is signaled. When false this checks if the event was signaled without waiting for it. |
 
@@ -28582,7 +28582,7 @@ Receives data over the network. This data is loaded from the recv_buffer setup b
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `bindcontext` | const [`udsBindContext`](doxy-udsBindContext.md#udsbindcontext) * | Bind context. |
+| `bindcontext` | const [`udsBindContext`](uds/doxy-udsBindContext.md#udsbindcontext) * | Bind context. |
 | `buf` | `void *` | Output receive buffer. |
 | `size` | `size_t` | Size of the buffer. |
 | `actual_size` | `size_t *` | If set, the actual size written into the output buffer is stored here. This is zero when no data was received. |
@@ -28650,10 +28650,10 @@ Starts hosting a new network.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `network` | const [`udsNetworkStruct`](doxy-udsNetworkStruct.md#udsnetworkstruct) * | The NetworkStruct, you can use [udsGenerateDefaultNetworkStruct()](#udsgeneratedefaultnetworkstruct) for generating this. |
+| `network` | const [`udsNetworkStruct`](uds/doxy-udsNetworkStruct.md#udsnetworkstruct) * | The NetworkStruct, you can use [udsGenerateDefaultNetworkStruct()](#udsgeneratedefaultnetworkstruct) for generating this. |
 | `passphrase` | `const void *` | Raw input passphrase buffer. |
 | `passphrase_size` | `size_t` | Size of the passphrase buffer. |
-| `context` | [`udsBindContext`](doxy-udsBindContext.md#udsbindcontext) * | Optional output bind context which will be created for this host, with NetworkNodeID=UDS_BROADCAST_NETWORKNODEID. |
+| `context` | [`udsBindContext`](uds/doxy-udsBindContext.md#udsbindcontext) * | Optional output bind context which will be created for this host, with NetworkNodeID=UDS_BROADCAST_NETWORKNODEID. |
 | `data_channel` | [`u8`](#u8) | This is the data_channel value which will be passed to [udsBind()](#udsbind) internally. |
 | `recv_buffer_size` | [`u32`](#u32) | This is the recv_buffer_size value which will be passed to [udsBind()](#udsbind) internally. |
 
@@ -28675,10 +28675,10 @@ Connect to a network.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `network` | const [`udsNetworkStruct`](doxy-udsNetworkStruct.md#udsnetworkstruct) * | The NetworkStruct, you can use [udsScanBeacons()](#udsscanbeacons) for this. |
+| `network` | const [`udsNetworkStruct`](uds/doxy-udsNetworkStruct.md#udsnetworkstruct) * | The NetworkStruct, you can use [udsScanBeacons()](#udsscanbeacons) for this. |
 | `passphrase` | `const void *` | Raw input passphrase buffer. |
 | `passphrase_size` | `size_t` | Size of the passphrase buffer. |
-| `context` | [`udsBindContext`](doxy-udsBindContext.md#udsbindcontext) * | Optional output bind context which will be created for this host. |
+| `context` | [`udsBindContext`](uds/doxy-udsBindContext.md#udsbindcontext) * | Optional output bind context which will be created for this host. |
 | `recv_NetworkNodeID` | [`u16`](#u16) | This is the NetworkNodeID passed to [udsBind()](#udsbind) internally. |
 | `connection_type` | `udsConnectionType` | Type of connection, see the udsConnectionType enum values. |
 | `data_channel` | [`u8`](#u8) | This is the data_channel value which will be passed to [udsBind()](#udsbind) internally. |
@@ -28821,7 +28821,7 @@ This loads the current ConnectionStatus struct.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `output` | [`udsConnectionStatus`](doxy-udsConnectionStatus.md#udsconnectionstatus) * | Output ConnectionStatus struct. |
+| `output` | [`udsConnectionStatus`](uds/doxy-udsConnectionStatus.md#udsconnectionstatus) * | Output ConnectionStatus struct. |
 
 ---
 
@@ -28866,7 +28866,7 @@ This loads a NodeInfo struct for the specified NetworkNodeID. The broadcast alia
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `NetworkNodeID` | [`u16`](#u16) | Target NetworkNodeID. |
-| `output` | [`udsNodeInfo`](doxy-udsNodeInfo.md#udsnodeinfo) * | Output NodeInfo struct. |
+| `output` | [`udsNodeInfo`](uds/doxy-udsNodeInfo.md#udsnodeinfo) * | Output NodeInfo struct. |
 
 ---
 
@@ -35085,7 +35085,7 @@ Opens a file.
 |-----------|------|-------------|
 | `out` | `FSPXI_File *` | Pointer to output the file handle to. |
 | `archive` | `FSPXI_Archive` | Archive containing the file. |
-| `path` | [`FS_Path`](doxy-FS_Path.md#fs_path) | Path of the file. |
+| `path` | [`FS_Path`](FS/doxy-FS_Path.md#fs_path) | Path of the file. |
 | `flags` | [`u32`](#u32) | Flags to open the file with. |
 | `attributes` | [`u32`](#u32) | Attributes of the file. |
 
@@ -35108,7 +35108,7 @@ Deletes a file.
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `archive` | `FSPXI_Archive` | Archive containing the file. |
-| `path` | [`FS_Path`](doxy-FS_Path.md#fs_path) | Path of the file. |
+| `path` | [`FS_Path`](FS/doxy-FS_Path.md#fs_path) | Path of the file. |
 
 ---
 
@@ -35129,9 +35129,9 @@ Renames a file.
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `srcArchive` | `FSPXI_Archive` | Archive containing the source file. |
-| `srcPath` | [`FS_Path`](doxy-FS_Path.md#fs_path) | Path of the source file. |
+| `srcPath` | [`FS_Path`](FS/doxy-FS_Path.md#fs_path) | Path of the source file. |
 | `dstArchive` | `FSPXI_Archive` | Archive containing the destination file. |
-| `dstPath` | [`FS_Path`](doxy-FS_Path.md#fs_path) | Path of the destination file. |
+| `dstPath` | [`FS_Path`](FS/doxy-FS_Path.md#fs_path) | Path of the destination file. |
 
 ---
 
@@ -35152,7 +35152,7 @@ Deletes a directory.
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `archive` | `FSPXI_Archive` | Archive containing the directory. |
-| `path` | [`FS_Path`](doxy-FS_Path.md#fs_path) | Path of the directory. |
+| `path` | [`FS_Path`](FS/doxy-FS_Path.md#fs_path) | Path of the directory. |
 
 ---
 
@@ -35173,7 +35173,7 @@ Creates a file.
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `archive` | `FSPXI_Archive` | Archive to create the file in. |
-| `path` | [`FS_Path`](doxy-FS_Path.md#fs_path) | Path of the file. |
+| `path` | [`FS_Path`](FS/doxy-FS_Path.md#fs_path) | Path of the file. |
 | `attributes` | [`u32`](#u32) | Attributes of the file. |
 
 ---
@@ -35195,7 +35195,7 @@ Creates a directory.
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `archive` | `FSPXI_Archive` | Archive to create the directory in. |
-| `path` | [`FS_Path`](doxy-FS_Path.md#fs_path) | Path of the directory. |
+| `path` | [`FS_Path`](FS/doxy-FS_Path.md#fs_path) | Path of the directory. |
 | `attributes` | [`u32`](#u32) | Attributes of the directory. |
 
 ---
@@ -35217,9 +35217,9 @@ Renames a directory.
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `srcArchive` | `FSPXI_Archive` | Archive containing the source directory. |
-| `srcPath` | [`FS_Path`](doxy-FS_Path.md#fs_path) | Path of the source directory. |
+| `srcPath` | [`FS_Path`](FS/doxy-FS_Path.md#fs_path) | Path of the source directory. |
 | `dstArchive` | `FSPXI_Archive` | Archive containing the destination directory. |
-| `dstPath` | [`FS_Path`](doxy-FS_Path.md#fs_path) | Path of the destination directory. |
+| `dstPath` | [`FS_Path`](FS/doxy-FS_Path.md#fs_path) | Path of the destination directory. |
 
 ---
 
@@ -35241,7 +35241,7 @@ Opens a directory.
 |-----------|------|-------------|
 | `out` | `FSPXI_Directory *` | Pointer to output the directory handle to. |
 | `archive` | `FSPXI_Archive` | Archive containing the directory. |
-| `path` | [`FS_Path`](doxy-FS_Path.md#fs_path) | Path of the directory. |
+| `path` | [`FS_Path`](FS/doxy-FS_Path.md#fs_path) | Path of the directory. |
 
 ---
 
@@ -35461,7 +35461,7 @@ Opens an archive.
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `archive` | `FSPXI_Archive *` | Pointer to output the opened archive to. |
-| `path` | [`FS_Path`](doxy-FS_Path.md#fs_path) | Path of the archive. |
+| `path` | [`FS_Path`](FS/doxy-FS_Path.md#fs_path) | Path of the archive. |
 
 ---
 
@@ -35483,7 +35483,7 @@ Checks if the archive contains a file at path.
 |-----------|------|-------------|
 | `archive` | `FSPXI_Archive` | Archive to check. |
 | `out` | `bool *` | Pointer to output existence to. |
-| `path` | [`FS_Path`](doxy-FS_Path.md#fs_path) | Path to check for file |
+| `path` | [`FS_Path`](FS/doxy-FS_Path.md#fs_path) | Path to check for file |
 
 ---
 
@@ -35505,7 +35505,7 @@ Checks if the archive contains a directory at path.
 |-----------|------|-------------|
 | `archive` | `FSPXI_Archive` | Archive to check. |
 | `out` | `bool *` | Pointer to output existence to. |
-| `path` | [`FS_Path`](doxy-FS_Path.md#fs_path) | Path to check for directory |
+| `path` | [`FS_Path`](FS/doxy-FS_Path.md#fs_path) | Path to check for directory |
 
 ---
 
@@ -35612,7 +35612,7 @@ Gets the SDMC archive resource information.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `out` | [`FS_ArchiveResource`](doxy-FS_ArchiveResource.md#fs_archiveresource) * | Pointer to output the archive resource information to. |
+| `out` | [`FS_ArchiveResource`](FS/doxy-FS_ArchiveResource.md#fs_archiveresource) * | Pointer to output the archive resource information to. |
 
 ---
 
@@ -35632,7 +35632,7 @@ Gets the NAND archive resource information.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `out` | [`FS_ArchiveResource`](doxy-FS_ArchiveResource.md#fs_archiveresource) * | Pointer to output the archive resource information to. |
+| `out` | [`FS_ArchiveResource`](FS/doxy-FS_ArchiveResource.md#fs_archiveresource) * | Pointer to output the archive resource information to. |
 
 ---
 
@@ -35754,7 +35754,7 @@ Gets the SDMC speed info.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `out` | [`FS_SdMmcSpeedInfo`](doxy-FS_SdMmcSpeedInfo.md#fs_sdmmcspeedinfo) * | Buffer to output the speed info to. |
+| `out` | [`FS_SdMmcSpeedInfo`](FS/doxy-FS_SdMmcSpeedInfo.md#fs_sdmmcspeedinfo) * | Buffer to output the speed info to. |
 
 ---
 
@@ -35774,7 +35774,7 @@ Gets the NAND speed info.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `out` | [`FS_SdMmcSpeedInfo`](doxy-FS_SdMmcSpeedInfo.md#fs_sdmmcspeedinfo) * | Buffer to output the speed info to. |
+| `out` | [`FS_SdMmcSpeedInfo`](FS/doxy-FS_SdMmcSpeedInfo.md#fs_sdmmcspeedinfo) * | Buffer to output the speed info to. |
 
 ---
 
@@ -36143,7 +36143,7 @@ Gets an NCCH's product info.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `info` | [`FS_ProductInfo`](doxy-FS_ProductInfo.md#fs_productinfo) * | Pointer to output the product info to. |
+| `info` | [`FS_ProductInfo`](FS/doxy-FS_ProductInfo.md#fs_productinfo) * | Pointer to output the product info to. |
 | `archive` | `FSPXI_Archive` | Open NCCH content archive |
 
 ---
@@ -36454,7 +36454,7 @@ Gets an archive's resource information.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `archiveResource` | [`FS_ArchiveResource`](doxy-FS_ArchiveResource.md#fs_archiveresource) * | Pointer to output the archive resource information to. |
+| `archiveResource` | [`FS_ArchiveResource`](FS/doxy-FS_ArchiveResource.md#fs_archiveresource) * | Pointer to output the archive resource information to. |
 | `mediaType` | [`FS_SystemMediaType`](#fs_systemmediatype) | System media type to check. |
 
 ---
@@ -36475,7 +36475,7 @@ Exports the integrity verification seed.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `seed` | [`FS_IntegrityVerificationSeed`](doxy-FS_IntegrityVerificationSeed.md#fs_integrityverificationseed) * | Pointer to output the seed to. |
+| `seed` | [`FS_IntegrityVerificationSeed`](FS/doxy-FS_IntegrityVerificationSeed.md#fs_integrityverificationseed) * | Pointer to output the seed to. |
 
 ---
 
@@ -36495,7 +36495,7 @@ Imports an integrity verification seed.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `seed` | const [`FS_IntegrityVerificationSeed`](doxy-FS_IntegrityVerificationSeed.md#fs_integrityverificationseed) * | Seed to import. |
+| `seed` | const [`FS_IntegrityVerificationSeed`](FS/doxy-FS_IntegrityVerificationSeed.md#fs_integrityverificationseed) * | Seed to import. |
 
 ---
 
@@ -36623,7 +36623,7 @@ Initiates a device move as the source device.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `context` | [`FS_DeviceMoveContext`](doxy-FS_DeviceMoveContext.md#fs_devicemovecontext) * | Pointer to output the context to. |
+| `context` | [`FS_DeviceMoveContext`](FS/doxy-FS_DeviceMoveContext.md#fs_devicemovecontext) * | Pointer to output the context to. |
 
 ---
 
@@ -36643,7 +36643,7 @@ Initiates a device move as the destination device.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `context` | [`FS_DeviceMoveContext`](doxy-FS_DeviceMoveContext.md#fs_devicemovecontext) | Context to use. |
+| `context` | [`FS_DeviceMoveContext`](FS/doxy-FS_DeviceMoveContext.md#fs_devicemovecontext) | Context to use. |
 | `clear` | `bool` | Whether to clear the device's data first. |
 
 ---
@@ -36889,8 +36889,8 @@ Registers a program's storage information.
 |-----------|------|-------------|
 | `pid` | [`u32`](#u32) | The Process ID of the program. |
 | `programHandle` | [`u64`](#u64) | The program handle. |
-| `programInfo` | const [`FS_ProgramInfo`](doxy-FS_ProgramInfo.md#fs_programinfo) * | Information about the program. |
-| `storageInfo` | const [`ExHeader_Arm11StorageInfo`](doxy-ExHeader_Arm11StorageInfo.md#exheader_arm11storageinfo) * | Storage information to register. |
+| `programInfo` | const [`FS_ProgramInfo`](FS/doxy-FS_ProgramInfo.md#fs_programinfo) * | Information about the program. |
+| `storageInfo` | const [`ExHeader_Arm11StorageInfo`](ExHeader/doxy-ExHeader_Arm11StorageInfo.md#exheader_arm11storageinfo) * | Storage information to register. |
 
 ---
 
@@ -36951,7 +36951,7 @@ Loads a program.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `programInfo` | const [`FS_ProgramInfo`](doxy-FS_ProgramInfo.md#fs_programinfo) * | Information about the program to load. |
+| `programInfo` | const [`FS_ProgramInfo`](FS/doxy-FS_ProgramInfo.md#fs_programinfo) * | Information about the program to load. |
 
 ---
 
@@ -37951,7 +37951,7 @@ Launches a title.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `programInfo` | const [`FS_ProgramInfo`](doxy-FS_ProgramInfo.md#fs_programinfo) * | Program information of the title. |
+| `programInfo` | const [`FS_ProgramInfo`](FS/doxy-FS_ProgramInfo.md#fs_programinfo) * | Program information of the title. |
 | `launchFlags` | [`u32`](#u32) | Flags to launch the title with. |
 
 ---
@@ -37972,8 +37972,8 @@ Launches a title, applying patches.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `programInfo` | const [`FS_ProgramInfo`](doxy-FS_ProgramInfo.md#fs_programinfo) * | Program information of the title. |
-| `programInfoUpdate` | const [`FS_ProgramInfo`](doxy-FS_ProgramInfo.md#fs_programinfo) * | Program information of the update title. |
+| `programInfo` | const [`FS_ProgramInfo`](FS/doxy-FS_ProgramInfo.md#fs_programinfo) * | Program information of the title. |
+| `programInfoUpdate` | const [`FS_ProgramInfo`](FS/doxy-FS_ProgramInfo.md#fs_programinfo) * | Program information of the update title. |
 | `launchFlags` | [`u32`](#u32) | Flags to launch the title with. |
 
 ---
@@ -37988,15 +37988,15 @@ Result PMAPP_GetTitleExheaderFlags(ExHeader_Arm11CoreInfo * outCoreInfo, ExHeade
 
 Defined in C:/devkitPro/libctru/include/3ds/services/pmapp.h:55
 
-Gets a title's [ExHeader](doxy-ExHeader.md#exheader) Arm11CoreInfo and SystemInfo flags.
+Gets a title's [ExHeader](ExHeader/doxy-ExHeader.md#exheader) Arm11CoreInfo and SystemInfo flags.
 
 #### Parameters
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `outCoreInfo` | [`ExHeader_Arm11CoreInfo`](doxy-ExHeader_Arm11CoreInfo.md#exheader_arm11coreinfo) * | Pointer to write the [ExHeader](doxy-ExHeader.md#exheader) Arm11CoreInfo to. |
-| `outSiFlags` | [`ExHeader_SystemInfoFlags`](doxy-ExHeader_SystemInfoFlags.md#exheader_systeminfoflags) * | Pointer to write the [ExHeader](doxy-ExHeader.md#exheader) SystemInfo flags to. |
-| `programInfo` | const [`FS_ProgramInfo`](doxy-FS_ProgramInfo.md#fs_programinfo) * | Program information of the title. |
+| `outCoreInfo` | [`ExHeader_Arm11CoreInfo`](ExHeader/doxy-ExHeader_Arm11CoreInfo.md#exheader_arm11coreinfo) * | Pointer to write the [ExHeader](ExHeader/doxy-ExHeader.md#exheader) Arm11CoreInfo to. |
+| `outSiFlags` | [`ExHeader_SystemInfoFlags`](ExHeader/doxy-ExHeader_SystemInfoFlags.md#exheader_systeminfoflags) * | Pointer to write the [ExHeader](ExHeader/doxy-ExHeader.md#exheader) SystemInfo flags to. |
+| `programInfo` | const [`FS_ProgramInfo`](FS/doxy-FS_ProgramInfo.md#fs_programinfo) * | Program information of the title. |
 
 ---
 
@@ -38266,7 +38266,7 @@ Enqueues an application for debug after setting cpuTime to 0, and returns a debu
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `programInfo` | const [`FS_ProgramInfo`](doxy-FS_ProgramInfo.md#fs_programinfo) * | Program information of the title. |
+| `programInfo` | const [`FS_ProgramInfo`](FS/doxy-FS_ProgramInfo.md#fs_programinfo) * | Program information of the title. |
 | `launchFlags` | [`u32`](#u32) | Flags to launch the title with. |
 
 ---
@@ -38287,7 +38287,7 @@ Launches an application for debug after setting cpuTime to 0.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `programInfo` | const [`FS_ProgramInfo`](doxy-FS_ProgramInfo.md#fs_programinfo) * | Program information of the title. |
+| `programInfo` | const [`FS_ProgramInfo`](FS/doxy-FS_ProgramInfo.md#fs_programinfo) * | Program information of the title. |
 | `launchFlags` | [`u32`](#u32) | Flags to launch the title with. |
 
 ---
@@ -38387,8 +38387,8 @@ Loads a program and registers it to Process9.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `programInfo` | const [`FS_ProgramInfo`](doxy-FS_ProgramInfo.md#fs_programinfo) * | Information about the program to load. |
-| `updateInfo` | const [`FS_ProgramInfo`](doxy-FS_ProgramInfo.md#fs_programinfo) * | Information about the program update to load. |
+| `programInfo` | const [`FS_ProgramInfo`](FS/doxy-FS_ProgramInfo.md#fs_programinfo) * | Information about the program to load. |
+| `updateInfo` | const [`FS_ProgramInfo`](FS/doxy-FS_ProgramInfo.md#fs_programinfo) * | Information about the program update to load. |
 
 ---
 
@@ -39900,7 +39900,7 @@ Retrieves display capture info.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `captureinfo` | [`GSPGPU_CaptureInfo`](doxy-GSPGPU_CaptureInfo.md#gspgpu_captureinfo) * | Pointer to output capture info to. |
+| `captureinfo` | [`GSPGPU_CaptureInfo`](GSPGPU/doxy-GSPGPU_CaptureInfo.md#gspgpu_captureinfo) * | Pointer to output capture info to. |
 
 ---
 
@@ -39983,7 +39983,7 @@ Updates a screen's framebuffer state.
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `screenid` | [`u32`](#u32) | ID of the screen to update. |
-| `framebufinfo` | const [`GSPGPU_FramebufferInfo`](doxy-GSPGPU_FramebufferInfo.md#gspgpu_framebufferinfo) * | Framebuffer information to update with. |
+| `framebufinfo` | const [`GSPGPU_FramebufferInfo`](GSPGPU/doxy-GSPGPU_FramebufferInfo.md#gspgpu_framebufferinfo) * | Framebuffer information to update with. |
 
 ---
 
@@ -40232,7 +40232,7 @@ The official sysmodule doesn't properly handle data synchronization for the perf
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `outPerfLog` | [`GSPGPU_PerfLog`](doxy-GSPGPU_PerfLog.md#gspgpu_perflog) * | Pointer to output the performance log to. |
+| `outPerfLog` | [`GSPGPU_PerfLog`](GSPGPU/doxy-GSPGPU_PerfLog.md#gspgpu_perflog) * | Pointer to output the performance log to. |
 
 ---
 
@@ -40512,7 +40512,7 @@ Registers a program (along with its update).
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `programHandle` | [`u64`](#u64) * | Pointer to output the program handle to. |
-| `programInfo` | const [`FS_ProgramInfo`](doxy-FS_ProgramInfo.md#fs_programinfo) * | The program update info. |
+| `programInfo` | const [`FS_ProgramInfo`](FS/doxy-FS_ProgramInfo.md#fs_programinfo) * | The program update info. |
 
 ---
 
@@ -40546,13 +40546,13 @@ Result LOADER_GetProgramInfo(ExHeader_Info * exheaderInfo, u64 programHandle)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/loader.h:43
 
-Retrives a program's main NCCH extended header info (SCI + ACI, see [ExHeader_Info](doxy-ExHeader_Info.md#exheader_info)).
+Retrives a program's main NCCH extended header info (SCI + ACI, see [ExHeader_Info](ExHeader/doxy-ExHeader_Info.md#exheader_info)).
 
 #### Parameters
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `exheaderInfo` | [`ExHeader_Info`](doxy-ExHeader_Info.md#exheader_info) * | Pointer to output the main NCCH extended header info. |
+| `exheaderInfo` | [`ExHeader_Info`](ExHeader/doxy-ExHeader_Info.md#exheader_info) * | Pointer to output the main NCCH extended header info. |
 | `programHandle` | [`u64`](#u64) | The handle of the program to unregister |
 
 ---
@@ -41190,7 +41190,7 @@ Reads the current position data from the accelerometer.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `out_data` | [`MCU_AccelerometerData`](doxy-MCU_AccelerometerData.md#mcu_accelerometerdata) * | Pointer to output the accelerometer data to. |
+| `out_data` | [`MCU_AccelerometerData`](MCU/doxy-MCU_AccelerometerData.md#mcu_accelerometerdata) * | Pointer to output the accelerometer data to. |
 
 ---
 
@@ -41614,7 +41614,7 @@ Sets the info (notification) LED pattern.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `pattern` | const [`MCU_InfoLedPattern`](doxy-MCU_InfoLedPattern.md#mcu_infoledpattern) * | Pattern for the info LED. |
+| `pattern` | const [`MCU_InfoLedPattern`](MCU/doxy-MCU_InfoLedPattern.md#mcu_infoledpattern) * | Pattern for the info LED. |
 
 ---
 
@@ -41714,7 +41714,7 @@ Reads the current RTC time.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `out_time` | [`MCU_RtcTime`](doxy-MCU_RtcTime.md#mcu_rtctime) * | Pointer to output the RTC time to. |
+| `out_time` | [`MCU_RtcTime`](MCU/doxy-MCU_RtcTime.md#mcu_rtctime) * | Pointer to output the RTC time to. |
 
 ---
 
@@ -42012,7 +42012,7 @@ Gets the RTC time.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `out_time` | [`MCU_RtcTime`](doxy-MCU_RtcTime.md#mcu_rtctime) * | Pointer to output the RTC time to. |
+| `out_time` | [`MCU_RtcTime`](MCU/doxy-MCU_RtcTime.md#mcu_rtctime) * | Pointer to output the RTC time to. |
 
 ---
 
@@ -42237,7 +42237,7 @@ Sets the RTC time.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `time` | const [`MCU_RtcTime`](doxy-MCU_RtcTime.md#mcu_rtctime) * | The RTC time to set. |
+| `time` | const [`MCU_RtcTime`](MCU/doxy-MCU_RtcTime.md#mcu_rtctime) * | The RTC time to set. |
 
 ---
 
@@ -42257,7 +42257,7 @@ Gets the RTC time.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `out_time` | [`MCU_RtcTime`](doxy-MCU_RtcTime.md#mcu_rtctime) * | Pointer to output the RTC time to. |
+| `out_time` | [`MCU_RtcTime`](MCU/doxy-MCU_RtcTime.md#mcu_rtctime) * | Pointer to output the RTC time to. |
 | `out_tick` | [`s64`](#s64) * | Pointer to output the system ticks at the time of reading the RTC to. |
 
 ---
@@ -42605,7 +42605,7 @@ Sets the RTC alarm time.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `time` | const [`MCU_RtcAlarmTime`](doxy-MCU_RtcAlarmTime.md#mcu_rtcalarmtime) * | The RTC alarm time to set. |
+| `time` | const [`MCU_RtcAlarmTime`](MCU/doxy-MCU_RtcAlarmTime.md#mcu_rtcalarmtime) * | The RTC alarm time to set. |
 
 ---
 
@@ -42625,7 +42625,7 @@ Gets the RTC alarm time.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `out_time` | [`MCU_RtcAlarmTime`](doxy-MCU_RtcAlarmTime.md#mcu_rtcalarmtime) * | Pointer to output the RTC alarm time to. |
+| `out_time` | [`MCU_RtcAlarmTime`](MCU/doxy-MCU_RtcAlarmTime.md#mcu_rtcalarmtime) * | Pointer to output the RTC alarm time to. |
 
 ---
 
@@ -42905,7 +42905,7 @@ Reads step data recorded by the pedometer.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `out_data` | [`MCU_PedometerStepData`](doxy-MCU_PedometerStepData.md#mcu_pedometerstepdata) * | Pointer to output the step data to. |
+| `out_data` | [`MCU_PedometerStepData`](MCU/doxy-MCU_PedometerStepData.md#mcu_pedometerstepdata) * | Pointer to output the step data to. |
 
 ---
 
@@ -43306,7 +43306,7 @@ Writes to part of the battery-backed RAM storage area of the MCU.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `offset` | [`u8`](#u8) | Offset to write to. The offset is relative to the PTM area (0x8) (see [MCU_PlayTimeStorageArea](doxy-MCU_PlayTimeStorageArea.md#mcu_playtimestoragearea)). Writing to an offset less than 0x8 is not allowed. |
+| `offset` | [`u8`](#u8) | Offset to write to. The offset is relative to the PTM area (0x8) (see [MCU_PlayTimeStorageArea](MCU/doxy-MCU_PlayTimeStorageArea.md#mcu_playtimestoragearea)). Writing to an offset less than 0x8 is not allowed. |
 | `size` | [`u8`](#u8) | Amount of bytes to write, starting at the given offset. Writing past offset 0xC8 (relative offset 0xC0) is not allowed. |
 
 ---
@@ -43327,7 +43327,7 @@ Reads from part of the battery-backed RAM storage area of the MCU.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `offset` | [`u8`](#u8) | Offset to read from. The offset is relative to the PTM area (0x8) (see [MCU_PlayTimeStorageArea](doxy-MCU_PlayTimeStorageArea.md#mcu_playtimestoragearea)). Reading from an offset less than 0x8 is not allowed. |
+| `offset` | [`u8`](#u8) | Offset to read from. The offset is relative to the PTM area (0x8) (see [MCU_PlayTimeStorageArea](MCU/doxy-MCU_PlayTimeStorageArea.md#mcu_playtimestoragearea)). Reading from an offset less than 0x8 is not allowed. |
 | `size` | [`u8`](#u8) | Amount of bytes to read, starting at the given offset. Reading past 0xC8 (relative offset 0xC0) is not allowed. |
 
 ---
@@ -43348,7 +43348,7 @@ Sets the info (notification) LED pattern.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `pattern` | const [`MCU_InfoLedPattern`](doxy-MCU_InfoLedPattern.md#mcu_infoledpattern) * | Pattern for the info LED. |
+| `pattern` | const [`MCU_InfoLedPattern`](MCU/doxy-MCU_InfoLedPattern.md#mcu_infoledpattern) * | Pattern for the info LED. |
 
 ---
 
@@ -43368,7 +43368,7 @@ Sets the info (notification) LED animation, without changing the pattern.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `animation` | const [`MCU_InfoLedAnimation`](doxy-MCU_InfoLedAnimation.md#mcu_infoledanimation) * | The new animation to use. |
+| `animation` | const [`MCU_InfoLedAnimation`](MCU/doxy-MCU_InfoLedAnimation.md#mcu_infoledanimation) * | The new animation to use. |
 
 ---
 
@@ -43806,7 +43806,7 @@ Sets LCD settings for legacy titles.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `settings` | [`MCU_LcdSettings`](doxy-MCU_LcdSettings.md#mcu_lcdsettings) | The settings data to set. |
+| `settings` | [`MCU_LcdSettings`](MCU/doxy-MCU_LcdSettings.md#mcu_lcdsettings) | The settings data to set. |
 
 ---
 
@@ -45271,8 +45271,8 @@ Tex3DS texture
 |-----------|------|-------------|
 | `input` | `const void *` | Input data |
 | `insize` | `size_t` | Size of the input data |
-| `tex` | [`C3D_Tex`](doxy-C3D_Tex.md#c3d_tex) * | citro3d texture |
-| `texcube` | [`C3D_TexCube`](doxy-C3D_TexCube.md#c3d_texcube) * | citro3d texcube |
+| `tex` | [`C3D_Tex`](C3D/doxy-C3D_Tex.md#c3d_tex) * | citro3d texture |
+| `texcube` | [`C3D_TexCube`](C3D/doxy-C3D_TexCube.md#c3d_texcube) * | citro3d texcube |
 | `vram` | `bool` | Whether to store textures in VRAM |
 
 ---
@@ -45298,8 +45298,8 @@ Tex3DS texture
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `tex` | [`C3D_Tex`](doxy-C3D_Tex.md#c3d_tex) * | citro3d texture |
-| `texcube` | [`C3D_TexCube`](doxy-C3D_TexCube.md#c3d_texcube) * | citro3d texcube |
+| `tex` | [`C3D_Tex`](C3D/doxy-C3D_Tex.md#c3d_tex) * | citro3d texture |
+| `texcube` | [`C3D_TexCube`](C3D/doxy-C3D_TexCube.md#c3d_texcube) * | citro3d texcube |
 | `vram` | `bool` | Whether to store textures in VRAM |
 | `callback` | [`decompressCallback`](#decompresscallback) | Data callback |
 | `userdata` | `void *` | User data passed to callback |
@@ -45328,8 +45328,8 @@ Tex3DS texture
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `fd` | `int` | Open file descriptor |
-| `tex` | [`C3D_Tex`](doxy-C3D_Tex.md#c3d_tex) * | citro3d texture |
-| `texcube` | [`C3D_TexCube`](doxy-C3D_TexCube.md#c3d_texcube) * | citro3d texcube |
+| `tex` | [`C3D_Tex`](C3D/doxy-C3D_Tex.md#c3d_tex) * | citro3d texture |
+| `texcube` | [`C3D_TexCube`](C3D/doxy-C3D_TexCube.md#c3d_texcube) * | citro3d texcube |
 | `vram` | `bool` | Whether to store textures in VRAM |
 
 ---
@@ -45356,8 +45356,8 @@ Tex3DS texture
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `fp` | `FILE *` | Open file stream |
-| `tex` | [`C3D_Tex`](doxy-C3D_Tex.md#c3d_tex) * | citro3d texture |
-| `texcube` | [`C3D_TexCube`](doxy-C3D_TexCube.md#c3d_texcube) * | citro3d texcube |
+| `tex` | [`C3D_Tex`](C3D/doxy-C3D_Tex.md#c3d_tex) * | citro3d texture |
+| `texcube` | [`C3D_TexCube`](C3D/doxy-C3D_TexCube.md#c3d_texcube) * | citro3d texcube |
 | `vram` | `bool` | Whether to store textures in VRAM |
 
 ---

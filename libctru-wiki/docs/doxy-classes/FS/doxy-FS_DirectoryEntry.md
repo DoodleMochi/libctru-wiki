@@ -18,13 +18,13 @@ Directory entry.
 
 | Return | Name | Description |
 |--------|------|-------------|
-| [`u16`](api.md#u16) | [`name`](#name-3)  | UTF-16 directory name. |
+| [`u16`](../api.md#u16) | [`name`](#name-3)  | UTF-16 directory name. |
 | `char` | [`shortName`](#shortname)  | File name. |
 | `char` | [`shortExt`](#shortext)  | File extension. |
-| [`u8`](api.md#u8) | [`valid`](#valid)  | Valid flag. (Always 1). |
-| [`u8`](api.md#u8) | [`reserved`](#reserved-5)  | Reserved. |
-| [`u32`](api.md#u32) | [`attributes`](#attributes-1)  | Attributes. |
-| [`u64`](api.md#u64) | [`fileSize`](#filesize-1)  | File size. |
+| [`u8`](../api.md#u8) | [`valid`](#valid)  | Valid flag. (Always 1). |
+| [`u8`](../api.md#u8) | [`reserved`](#reserved-5)  | Reserved. |
+| [`u32`](../api.md#u32) | [`attributes`](#attributes-1)  | Attributes. |
+| [`u64`](../api.md#u64) | [`fileSize`](#filesize-1)  | File size. |
 
 ---
 
@@ -78,7 +78,7 @@ File extension.
 u8 valid
 ```
 
-Type: [`u8`](api.md#u8)
+Type: [`u8`](../api.md#u8)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/fs.h:166
 
@@ -94,7 +94,7 @@ Valid flag. (Always 1).
 u8 reserved
 ```
 
-Type: [`u8`](api.md#u8)
+Type: [`u8`](../api.md#u8)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/fs.h:167
 
@@ -110,7 +110,7 @@ Reserved.
 u32 attributes
 ```
 
-Type: [`u32`](api.md#u32)
+Type: [`u32`](../api.md#u32)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/fs.h:168
 
@@ -126,7 +126,7 @@ Attributes.
 u64 fileSize
 ```
 
-Type: [`u64`](api.md#u64)
+Type: [`u64`](../api.md#u64)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/fs.h:169
 

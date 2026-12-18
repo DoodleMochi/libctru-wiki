@@ -12,11 +12,11 @@ Defined in C:/devkitPro/libctru/include/3ds/services/am.h:82
 
 | Return | Name | Description |
 |--------|------|-------------|
-| [`u32`](api.md#u32) | [`contentId`](#contentid-1)  | Content ID (from the TMD) of this content. |
-| [`u16`](api.md#u16) | [`contentIndex`](#contentindex)  | Content index (from the TMD) of this content. |
-| [`u8`](api.md#u8) | [`status`](#status-3)  | Installation status of this content. [AM_ContentInstallStatus](api.md#am_contentinstallstatus). |
-| [`u64`](api.md#u64) | [`size`](#size-13)  | Total size of this content. |
-| [`u64`](api.md#u64) | [`currentInstallOffset`](#currentinstalloffset)  | Current installation offset for this content. |
+| [`u32`](../api.md#u32) | [`contentId`](#contentid-1)  | Content ID (from the TMD) of this content. |
+| [`u16`](../api.md#u16) | [`contentIndex`](#contentindex)  | Content index (from the TMD) of this content. |
+| [`u8`](../api.md#u8) | [`status`](#status-3)  | Installation status of this content. [AM_ContentInstallStatus](../api.md#am_contentinstallstatus). |
+| [`u64`](../api.md#u64) | [`size`](#size-13)  | Total size of this content. |
+| [`u64`](../api.md#u64) | [`currentInstallOffset`](#currentinstalloffset)  | Current installation offset for this content. |
 
 ---
 
@@ -28,7 +28,7 @@ Defined in C:/devkitPro/libctru/include/3ds/services/am.h:82
 u32 contentId
 ```
 
-Type: [`u32`](api.md#u32)
+Type: [`u32`](../api.md#u32)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/am.h:84
 
@@ -44,7 +44,7 @@ Content ID (from the TMD) of this content.
 u16 contentIndex
 ```
 
-Type: [`u16`](api.md#u16)
+Type: [`u16`](../api.md#u16)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/am.h:85
 
@@ -60,11 +60,11 @@ Content index (from the TMD) of this content.
 u8 status
 ```
 
-Type: [`u8`](api.md#u8)
+Type: [`u8`](../api.md#u8)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/am.h:86
 
-Installation status of this content. [AM_ContentInstallStatus](api.md#am_contentinstallstatus).
+Installation status of this content. [AM_ContentInstallStatus](../api.md#am_contentinstallstatus).
 
 ---
 
@@ -76,7 +76,7 @@ Installation status of this content. [AM_ContentInstallStatus](api.md#am_content
 u64 size
 ```
 
-Type: [`u64`](api.md#u64)
+Type: [`u64`](../api.md#u64)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/am.h:87
 
@@ -92,7 +92,7 @@ Total size of this content.
 u64 currentInstallOffset
 ```
 
-Type: [`u64`](api.md#u64)
+Type: [`u64`](../api.md#u64)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/am.h:88
 

@@ -12,8 +12,8 @@ Defined in C:/devkitPro/libctru/include/c3d/proctex.h:31
 
 | Return | Name | Description |
 |--------|------|-------------|
-| [`u16`](api.md#u16) | [`uNoiseAmpl`](#unoiseampl)  |  |
-| [`u16`](api.md#u16) | [`uNoisePhase`](#unoisephase)  |  |
+| [`u16`](../api.md#u16) | [`uNoiseAmpl`](#unoiseampl)  |  |
+| [`u16`](../api.md#u16) | [`uNoisePhase`](#unoisephase)  |  |
 
 ---
 
@@ -25,7 +25,7 @@ Defined in C:/devkitPro/libctru/include/c3d/proctex.h:31
 u16 uNoiseAmpl
 ```
 
-Type: [`u16`](api.md#u16)
+Type: [`u16`](../api.md#u16)
 
 Defined in C:/devkitPro/libctru/include/c3d/proctex.h:33
 
@@ -39,7 +39,7 @@ Defined in C:/devkitPro/libctru/include/c3d/proctex.h:33
 u16 uNoisePhase
 ```
 
-Type: [`u16`](api.md#u16)
+Type: [`u16`](../api.md#u16)
 
 Defined in C:/devkitPro/libctru/include/c3d/proctex.h:34
 

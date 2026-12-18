@@ -12,9 +12,9 @@ Defined in C:/devkitPro/libctru/include/c3d/light.h:26
 
 | Return | Name | Description |
 |--------|------|-------------|
-| [`u32`](api.md#u32) | [`abs`](#abs)  |  |
-| [`u32`](api.md#u32) | [`select`](#select)  |  |
-| [`u32`](api.md#u32) | [`scale`](#scale-8)  |  |
+| [`u32`](../api.md#u32) | [`abs`](#abs)  |  |
+| [`u32`](../api.md#u32) | [`select`](#select)  |  |
+| [`u32`](../api.md#u32) | [`scale`](#scale-8)  |  |
 
 ---
 
@@ -26,7 +26,7 @@ Defined in C:/devkitPro/libctru/include/c3d/light.h:26
 u32 abs
 ```
 
-Type: [`u32`](api.md#u32)
+Type: [`u32`](../api.md#u32)
 
 Defined in C:/devkitPro/libctru/include/c3d/light.h:28
 
@@ -40,7 +40,7 @@ Defined in C:/devkitPro/libctru/include/c3d/light.h:28
 u32 select
 ```
 
-Type: [`u32`](api.md#u32)
+Type: [`u32`](../api.md#u32)
 
 Defined in C:/devkitPro/libctru/include/c3d/light.h:28
 
@@ -54,7 +54,7 @@ Defined in C:/devkitPro/libctru/include/c3d/light.h:28
 u32 scale
 ```
 
-Type: [`u32`](api.md#u32)
+Type: [`u32`](../api.md#u32)
 
 Defined in C:/devkitPro/libctru/include/c3d/light.h:28
 

@@ -12,7 +12,7 @@ Defined in C:/devkitPro/libctru/include/3ds/services/mvd.h:109
 
 | Return | Name | Description |
 |--------|------|-------------|
-| [`u32`](api.md#u32) | [`total_entries`](#total_entries-1)  |  |
+| [`u32`](../api.md#u32) | [`total_entries`](#total_entries-1)  |  |
 | [`MVDSTD_OutputBuffersEntry`](doxy-MVDSTD_OutputBuffersEntry.md#mvdstd_outputbuffersentry) | [`entries`](#entries-3)  |  |
 
 ---
@@ -25,7 +25,7 @@ Defined in C:/devkitPro/libctru/include/3ds/services/mvd.h:109
 u32 total_entries
 ```
 
-Type: [`u32`](api.md#u32)
+Type: [`u32`](../api.md#u32)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/mvd.h:110
 

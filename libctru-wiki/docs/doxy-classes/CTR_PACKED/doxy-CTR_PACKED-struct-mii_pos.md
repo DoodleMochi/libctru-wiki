@@ -14,8 +14,8 @@ Mii position in Mii selector or Mii maker.
 
 | Return | Name | Description |
 |--------|------|-------------|
-| [`u8`](api.md#u8) | [`page_index`](#page_index)  | Page index of Mii. |
-| [`u8`](api.md#u8) | [`slot_index`](#slot_index)  | Slot offset of Mii on its Page. |
+| [`u8`](../api.md#u8) | [`page_index`](#page_index)  | Page index of Mii. |
+| [`u8`](../api.md#u8) | [`slot_index`](#slot_index)  | Slot offset of Mii on its Page. |
 
 ---
 
@@ -27,7 +27,7 @@ Mii position in Mii selector or Mii maker.
 u8 page_index
 ```
 
-Type: [`u8`](api.md#u8)
+Type: [`u8`](../api.md#u8)
 
 Defined in C:/devkitPro/libctru/include/3ds/mii.h:33
 
@@ -43,7 +43,7 @@ Page index of Mii.
 u8 slot_index
 ```
 
-Type: [`u8`](api.md#u8)
+Type: [`u8`](../api.md#u8)
 
 Defined in C:/devkitPro/libctru/include/3ds/mii.h:34
 

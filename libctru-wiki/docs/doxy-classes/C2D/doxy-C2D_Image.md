@@ -12,8 +12,8 @@ Defined in C:/devkitPro/libctru/include/c2d/base.h:60
 
 | Return | Name | Description |
 |--------|------|-------------|
-| [`C3D_Tex`](doxy-C3D_Tex.md#c3d_tex) * | [`tex`](#tex)  |  |
-| const [`Tex3DS_SubTexture`](doxy-Tex3DS_SubTexture.md#tex3ds_subtexture) * | [`subtex`](#subtex)  |  |
+| [`C3D_Tex`](../C3D/doxy-C3D_Tex.md#c3d_tex) * | [`tex`](#tex)  |  |
+| const [`Tex3DS_SubTexture`](../doxy-Tex3DS_SubTexture.md#tex3ds_subtexture) * | [`subtex`](#subtex)  |  |
 
 ---
 
@@ -25,7 +25,7 @@ Defined in C:/devkitPro/libctru/include/c2d/base.h:60
 C3D_Tex * tex
 ```
 
-Type: [`C3D_Tex`](doxy-C3D_Tex.md#c3d_tex) *
+Type: [`C3D_Tex`](../C3D/doxy-C3D_Tex.md#c3d_tex) *
 
 Defined in C:/devkitPro/libctru/include/c2d/base.h:62
 
@@ -39,7 +39,7 @@ Defined in C:/devkitPro/libctru/include/c2d/base.h:62
 const Tex3DS_SubTexture * subtex
 ```
 
-Type: const [`Tex3DS_SubTexture`](doxy-Tex3DS_SubTexture.md#tex3ds_subtexture) *
+Type: const [`Tex3DS_SubTexture`](../doxy-Tex3DS_SubTexture.md#tex3ds_subtexture) *
 
 Defined in C:/devkitPro/libctru/include/c2d/base.h:63
 

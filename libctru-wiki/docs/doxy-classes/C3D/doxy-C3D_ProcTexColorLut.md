@@ -12,8 +12,8 @@ Defined in C:/devkitPro/libctru/include/c3d/proctex.h:4
 
 | Return | Name | Description |
 |--------|------|-------------|
-| [`u32`](api.md#u32) | [`color`](#color-9)  |  |
-| [`u32`](api.md#u32) | [`diff`](#diff-1)  |  |
+| [`u32`](../api.md#u32) | [`color`](#color-9)  |  |
+| [`u32`](../api.md#u32) | [`diff`](#diff-1)  |  |
 
 ---
 

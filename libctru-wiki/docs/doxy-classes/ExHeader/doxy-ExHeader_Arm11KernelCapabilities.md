@@ -18,8 +18,8 @@ The ARM11 kernel capabilities of a title.
 
 | Return | Name | Description |
 |--------|------|-------------|
-| [`u32`](api.md#u32) | [`descriptors`](#descriptors-1)  | ARM11 kernel descriptors, see 3dbrew. |
-| [`u8`](api.md#u8) | [`reserved`](#reserved-15)  | Reserved. |
+| [`u32`](../api.md#u32) | [`descriptors`](#descriptors-1)  | ARM11 kernel descriptors, see 3dbrew. |
+| [`u8`](../api.md#u8) | [`reserved`](#reserved-15)  | Reserved. |
 
 ---
 

@@ -14,10 +14,10 @@ Nose details.
 
 | Return | Name | Description |
 |--------|------|-------------|
-| [`u16`](api.md#u16) | [`style`](#style-2)  |  |
-| [`u16`](api.md#u16) | [`scale`](#scale-2)  |  |
-| [`u16`](api.md#u16) | [`yposition`](#yposition-2)  |  |
-| [`u16`](api.md#u16) | [`_pad`](#_pad-6)  |  |
+| [`u16`](../api.md#u16) | [`style`](#style-2)  |  |
+| [`u16`](../api.md#u16) | [`scale`](#scale-2)  |  |
+| [`u16`](../api.md#u16) | [`yposition`](#yposition-2)  |  |
+| [`u16`](../api.md#u16) | [`_pad`](#_pad-6)  |  |
 
 ---
 
@@ -29,7 +29,7 @@ Nose details.
 u16 style
 ```
 
-Type: [`u16`](api.md#u16)
+Type: [`u16`](../api.md#u16)
 
 Defined in C:/devkitPro/libctru/include/3ds/mii.h:119
 
@@ -43,7 +43,7 @@ Defined in C:/devkitPro/libctru/include/3ds/mii.h:119
 u16 scale
 ```
 
-Type: [`u16`](api.md#u16)
+Type: [`u16`](../api.md#u16)
 
 Defined in C:/devkitPro/libctru/include/3ds/mii.h:120
 
@@ -57,7 +57,7 @@ Defined in C:/devkitPro/libctru/include/3ds/mii.h:120
 u16 yposition
 ```
 
-Type: [`u16`](api.md#u16)
+Type: [`u16`](../api.md#u16)
 
 Defined in C:/devkitPro/libctru/include/3ds/mii.h:121
 
@@ -71,7 +71,7 @@ Defined in C:/devkitPro/libctru/include/3ds/mii.h:121
 u16 _pad
 ```
 
-Type: [`u16`](api.md#u16)
+Type: [`u16`](../api.md#u16)
 
 Defined in C:/devkitPro/libctru/include/3ds/mii.h:122
 

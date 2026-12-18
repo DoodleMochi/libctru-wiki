@@ -22,8 +22,8 @@ Text object.
 | `size_t` | [`begin`](#begin)  | Reserved for internal use. |
 | `size_t` | [`end`](#end)  | Reserved for internal use. |
 | `float` | [`width`](#width)  | Width of the text in pixels, according to 1x scale metrics. |
-| [`u32`](api.md#u32) | [`lines`](#lines)  | Number of lines in the text. |
-| [`u32`](api.md#u32) | [`words`](#words)  | Number of words in the text. |
+| [`u32`](../api.md#u32) | [`lines`](#lines)  | Number of lines in the text. |
+| [`u32`](../api.md#u32) | [`words`](#words)  | Number of words in the text. |
 | `C2D_Font` | [`font`](#font)  | Font used to draw the text, or NULL for system font. |
 
 ---
@@ -92,7 +92,7 @@ Width of the text in pixels, according to 1x scale metrics.
 u32 lines
 ```
 
-Type: [`u32`](api.md#u32)
+Type: [`u32`](../api.md#u32)
 
 Defined in C:/devkitPro/libctru/include/c2d/text.h:23
 
@@ -108,7 +108,7 @@ Number of lines in the text.
 u32 words
 ```
 
-Type: [`u32`](api.md#u32)
+Type: [`u32`](../api.md#u32)
 
 Defined in C:/devkitPro/libctru/include/c2d/text.h:24
 

@@ -12,7 +12,7 @@ Defined in C:/devkitPro/libctru/include/c3d/texenv.h:7
 
 | Return | Name | Description |
 |--------|------|-------------|
-| [`u32`](api.md#u32) | [`opAll`](#opall)  |  |
+| [`u32`](../api.md#u32) | [`opAll`](#opall)  |  |
 | `struct C3D_TexEnv::@174252007347140176366352023372331244145110273074::@145075345153350146326133222065152140063330314245` | [`@143135257275331054162040066161062075110271126207`](#143135257275331054162040066161062075110271126207)  |  |
 
 ---
@@ -25,7 +25,7 @@ Defined in C:/devkitPro/libctru/include/c3d/texenv.h:7
 u32 opAll
 ```
 
-Type: [`u32`](api.md#u32)
+Type: [`u32`](../api.md#u32)
 
 Defined in C:/devkitPro/libctru/include/c3d/texenv.h:9
 

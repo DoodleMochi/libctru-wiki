@@ -12,8 +12,8 @@ Defined in C:/devkitPro/libctru/include/c3d/proctex.h:49
 
 | Return | Name | Description |
 |--------|------|-------------|
-| [`u16`](api.md#u16) | [`uNoiseFreq`](#unoisefreq)  |  |
-| [`u16`](api.md#u16) | [`vNoiseFreq`](#vnoisefreq)  |  |
+| [`u16`](../api.md#u16) | [`uNoiseFreq`](#unoisefreq)  |  |
+| [`u16`](../api.md#u16) | [`vNoiseFreq`](#vnoisefreq)  |  |
 
 ---
 
@@ -25,7 +25,7 @@ Defined in C:/devkitPro/libctru/include/c3d/proctex.h:49
 u16 uNoiseFreq
 ```
 
-Type: [`u16`](api.md#u16)
+Type: [`u16`](../api.md#u16)
 
 Defined in C:/devkitPro/libctru/include/c3d/proctex.h:51
 
@@ -39,7 +39,7 @@ Defined in C:/devkitPro/libctru/include/c3d/proctex.h:51
 u16 vNoiseFreq
 ```
 
-Type: [`u16`](api.md#u16)
+Type: [`u16`](../api.md#u16)
 
 Defined in C:/devkitPro/libctru/include/c3d/proctex.h:52
 

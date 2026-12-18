@@ -12,8 +12,8 @@ Defined in C:/devkitPro/libctru/include/c3d/proctex.h:69
 
 | Return | Name | Description |
 |--------|------|-------------|
-| [`u32`](api.md#u32) | [`offset`](#offset-1)  |  |
-| [`u32`](api.md#u32) | [`unknown2`](#unknown2)  |  |
+| [`u32`](../api.md#u32) | [`offset`](#offset-1)  |  |
+| [`u32`](../api.md#u32) | [`unknown2`](#unknown2)  |  |
 
 ---
 
@@ -25,7 +25,7 @@ Defined in C:/devkitPro/libctru/include/c3d/proctex.h:69
 u32 offset
 ```
 
-Type: [`u32`](api.md#u32)
+Type: [`u32`](../api.md#u32)
 
 Defined in C:/devkitPro/libctru/include/c3d/proctex.h:71
 
@@ -39,7 +39,7 @@ Defined in C:/devkitPro/libctru/include/c3d/proctex.h:71
 u32 unknown2
 ```
 
-Type: [`u32`](api.md#u32)
+Type: [`u32`](../api.md#u32)
 
 Defined in C:/devkitPro/libctru/include/c3d/proctex.h:72
 

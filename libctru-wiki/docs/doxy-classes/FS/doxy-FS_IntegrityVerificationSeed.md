@@ -18,8 +18,8 @@ Integrity verification seed.
 
 | Return | Name | Description |
 |--------|------|-------------|
-| [`u8`](api.md#u8) | [`aesCbcMac`](#aescbcmac)  | AES-CBC MAC over a SHA256 hash, which hashes the first 0x110-bytes of the cleartext SEED. |
-| [`u8`](api.md#u8) | [`movableSed`](#movablesed)  | The "nand/private/movable.sed", encrypted with AES-CTR using the above MAC for the counter. |
+| [`u8`](../api.md#u8) | [`aesCbcMac`](#aescbcmac)  | AES-CBC MAC over a SHA256 hash, which hashes the first 0x110-bytes of the cleartext SEED. |
+| [`u8`](../api.md#u8) | [`movableSed`](#movablesed)  | The "nand/private/movable.sed", encrypted with AES-CTR using the above MAC for the counter. |
 
 ---
 

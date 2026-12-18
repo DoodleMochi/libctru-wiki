@@ -12,13 +12,13 @@ Defined in C:/devkitPro/libctru/include/3ds/services/mcu_common.h:219
 
 | Return | Name | Description |
 |--------|------|-------------|
-| [`u8`](api.md#u8) | [`second`](#second)  | RTC second. |
-| [`u8`](api.md#u8) | [`minute`](#minute)  | RTC minute. |
-| [`u8`](api.md#u8) | [`hour`](#hour)  | RTC hour. |
-| [`u8`](api.md#u8) | [`weekday`](#weekday)  | RTC day of the week. |
-| [`u8`](api.md#u8) | [`monthday`](#monthday)  | RTC day of the month. |
-| [`u8`](api.md#u8) | [`month`](#month-1)  | RTC month. |
-| [`u8`](api.md#u8) | [`year`](#year-1)  | RTC year (since 2000). |
+| [`u8`](../api.md#u8) | [`second`](#second)  | RTC second. |
+| [`u8`](../api.md#u8) | [`minute`](#minute)  | RTC minute. |
+| [`u8`](../api.md#u8) | [`hour`](#hour)  | RTC hour. |
+| [`u8`](../api.md#u8) | [`weekday`](#weekday)  | RTC day of the week. |
+| [`u8`](../api.md#u8) | [`monthday`](#monthday)  | RTC day of the month. |
+| [`u8`](../api.md#u8) | [`month`](#month-1)  | RTC month. |
+| [`u8`](../api.md#u8) | [`year`](#year-1)  | RTC year (since 2000). |
 
 ---
 
@@ -30,7 +30,7 @@ Defined in C:/devkitPro/libctru/include/3ds/services/mcu_common.h:219
 u8 second
 ```
 
-Type: [`u8`](api.md#u8)
+Type: [`u8`](../api.md#u8)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/mcu_common.h:221
 
@@ -46,7 +46,7 @@ RTC second.
 u8 minute
 ```
 
-Type: [`u8`](api.md#u8)
+Type: [`u8`](../api.md#u8)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/mcu_common.h:222
 
@@ -62,7 +62,7 @@ RTC minute.
 u8 hour
 ```
 
-Type: [`u8`](api.md#u8)
+Type: [`u8`](../api.md#u8)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/mcu_common.h:223
 
@@ -78,7 +78,7 @@ RTC hour.
 u8 weekday
 ```
 
-Type: [`u8`](api.md#u8)
+Type: [`u8`](../api.md#u8)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/mcu_common.h:224
 
@@ -94,7 +94,7 @@ RTC day of the week.
 u8 monthday
 ```
 
-Type: [`u8`](api.md#u8)
+Type: [`u8`](../api.md#u8)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/mcu_common.h:225
 
@@ -110,7 +110,7 @@ RTC day of the month.
 u8 month
 ```
 
-Type: [`u8`](api.md#u8)
+Type: [`u8`](../api.md#u8)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/mcu_common.h:226
 
@@ -126,7 +126,7 @@ RTC month.
 u8 year
 ```
 
-Type: [`u8`](api.md#u8)
+Type: [`u8`](../api.md#u8)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/mcu_common.h:227
 

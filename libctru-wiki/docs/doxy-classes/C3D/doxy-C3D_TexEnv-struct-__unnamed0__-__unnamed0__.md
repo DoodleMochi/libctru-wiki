@@ -12,8 +12,8 @@ Defined in C:/devkitPro/libctru/include/c3d/texenv.h:10
 
 | Return | Name | Description |
 |--------|------|-------------|
-| [`u32`](api.md#u32) | [`opRgb`](#oprgb)  |  |
-| [`u32`](api.md#u32) | [`opAlpha`](#opalpha)  |  |
+| [`u32`](../api.md#u32) | [`opRgb`](#oprgb)  |  |
+| [`u32`](../api.md#u32) | [`opAlpha`](#opalpha)  |  |
 
 ---
 
@@ -25,7 +25,7 @@ Defined in C:/devkitPro/libctru/include/c3d/texenv.h:10
 u32 opRgb
 ```
 
-Type: [`u32`](api.md#u32)
+Type: [`u32`](../api.md#u32)
 
 Defined in C:/devkitPro/libctru/include/c3d/texenv.h:10
 
@@ -39,7 +39,7 @@ Defined in C:/devkitPro/libctru/include/c3d/texenv.h:10
 u32 opAlpha
 ```
 
-Type: [`u32`](api.md#u32)
+Type: [`u32`](../api.md#u32)
 
 Defined in C:/devkitPro/libctru/include/c3d/texenv.h:10
 

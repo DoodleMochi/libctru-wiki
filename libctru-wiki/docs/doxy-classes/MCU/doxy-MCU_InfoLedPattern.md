@@ -13,9 +13,9 @@ Defined in C:/devkitPro/libctru/include/3ds/services/mcu_common.h:205
 | Return | Name | Description |
 |--------|------|-------------|
 | [`MCU_InfoLedAnimation`](doxy-MCU_InfoLedAnimation.md#mcu_infoledanimation) | [`animation`](#animation)  | Animation. |
-| [`u8`](api.md#u8) | [`redPattern`](#redpattern)  | Pattern for red component. |
-| [`u8`](api.md#u8) | [`greenPattern`](#greenpattern)  | Pattern for green component. |
-| [`u8`](api.md#u8) | [`bluePattern`](#bluepattern)  | Pattern for blue component. |
+| [`u8`](../api.md#u8) | [`redPattern`](#redpattern)  | Pattern for red component. |
+| [`u8`](../api.md#u8) | [`greenPattern`](#greenpattern)  | Pattern for green component. |
+| [`u8`](../api.md#u8) | [`bluePattern`](#bluepattern)  | Pattern for blue component. |
 
 ---
 

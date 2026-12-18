@@ -22,8 +22,8 @@ Use the difference between two totalDurationUs when using a GPU library (e.g. ci
 
 | Return | Name | Description |
 |--------|------|-------------|
-| [`u32`](api.md#u32) | [`lastDurationUs`](#lastdurationus)  | Duration of the last corresponding PICA200 operation (time between op is started and IRQ is received). |
-| [`u32`](api.md#u32) | [`totalDurationUs`](#totaldurationus)  | Sum of lastDurationUs for the corresponding PICA200 operation. Can overflow. |
+| [`u32`](../api.md#u32) | [`lastDurationUs`](#lastdurationus)  | Duration of the last corresponding PICA200 operation (time between op is started and IRQ is received). |
+| [`u32`](../api.md#u32) | [`totalDurationUs`](#totaldurationus)  | Sum of lastDurationUs for the corresponding PICA200 operation. Can overflow. |
 
 ---
 
@@ -35,7 +35,7 @@ Use the difference between two totalDurationUs when using a GPU library (e.g. ci
 u32 lastDurationUs
 ```
 
-Type: [`u32`](api.md#u32)
+Type: [`u32`](../api.md#u32)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/gspgpu.h:78
 
@@ -51,7 +51,7 @@ Duration of the last corresponding PICA200 operation (time between op is started
 u32 totalDurationUs
 ```
 
-Type: [`u32`](api.md#u32)
+Type: [`u32`](../api.md#u32)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/gspgpu.h:79
 

@@ -22,7 +22,7 @@ Open directory struct
 | [`Handle`](api.md#handle) | [`fd`](#fd-1)  | "arch" |
 | `ssize_t` | [`index`](#index)  | CTRU handle |
 | `size_t` | [`size`](#size-4)  | Current entry index |
-| [`FS_DirectoryEntry`](doxy-FS_DirectoryEntry.md#fs_directoryentry) | [`entry_data`](#entry_data)  | Current batch size |
+| [`FS_DirectoryEntry`](FS/doxy-FS_DirectoryEntry.md#fs_directoryentry) | [`entry_data`](#entry_data)  | Current batch size |
 
 ---
 

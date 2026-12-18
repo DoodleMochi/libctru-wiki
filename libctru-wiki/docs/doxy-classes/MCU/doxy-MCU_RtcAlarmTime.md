@@ -12,11 +12,11 @@ Defined in C:/devkitPro/libctru/include/3ds/services/mcu_common.h:230
 
 | Return | Name | Description |
 |--------|------|-------------|
-| [`u8`](api.md#u8) | [`minute`](#minute-1)  | RTC alarm minute. |
-| [`u8`](api.md#u8) | [`hour`](#hour-1)  | RTC alarm hour. |
-| [`u8`](api.md#u8) | [`day`](#day-1)  | RTC alarm day. |
-| [`u8`](api.md#u8) | [`month`](#month-2)  | RTC alarm day of the month. |
-| [`u8`](api.md#u8) | [`year`](#year-2)  | RTC alarm year (since 2000). |
+| [`u8`](../api.md#u8) | [`minute`](#minute-1)  | RTC alarm minute. |
+| [`u8`](../api.md#u8) | [`hour`](#hour-1)  | RTC alarm hour. |
+| [`u8`](../api.md#u8) | [`day`](#day-1)  | RTC alarm day. |
+| [`u8`](../api.md#u8) | [`month`](#month-2)  | RTC alarm day of the month. |
+| [`u8`](../api.md#u8) | [`year`](#year-2)  | RTC alarm year (since 2000). |
 
 ---
 
@@ -28,7 +28,7 @@ Defined in C:/devkitPro/libctru/include/3ds/services/mcu_common.h:230
 u8 minute
 ```
 
-Type: [`u8`](api.md#u8)
+Type: [`u8`](../api.md#u8)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/mcu_common.h:232
 
@@ -44,7 +44,7 @@ RTC alarm minute.
 u8 hour
 ```
 
-Type: [`u8`](api.md#u8)
+Type: [`u8`](../api.md#u8)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/mcu_common.h:233
 
@@ -60,7 +60,7 @@ RTC alarm hour.
 u8 day
 ```
 
-Type: [`u8`](api.md#u8)
+Type: [`u8`](../api.md#u8)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/mcu_common.h:234
 
@@ -76,7 +76,7 @@ RTC alarm day.
 u8 month
 ```
 
-Type: [`u8`](api.md#u8)
+Type: [`u8`](../api.md#u8)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/mcu_common.h:235
 
@@ -92,7 +92,7 @@ RTC alarm day of the month.
 u8 year
 ```
 
-Type: [`u8`](api.md#u8)
+Type: [`u8`](../api.md#u8)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/mcu_common.h:236
 

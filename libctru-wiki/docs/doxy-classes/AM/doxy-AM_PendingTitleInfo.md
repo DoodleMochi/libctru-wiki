@@ -12,11 +12,11 @@ Defined in C:/devkitPro/libctru/include/3ds/services/am.h:69
 
 | Return | Name | Description |
 |--------|------|-------------|
-| [`u64`](api.md#u64) | [`titleId`](#titleid-5)  | The title's title ID. |
-| [`u16`](api.md#u16) | [`version`](#version-7)  | The title's title version. |
-| [`u8`](api.md#u8) | [`status`](#status-2)  | The title's installation status. [AM_TitleInstallStatus](api.md#am_titleinstallstatus). |
-| [`u32`](api.md#u32) | [`titleType`](#titletype-1)  | The title's title type from the TMD. |
-| [`u64`](api.md#u64) | [`titleSize`](#titlesize)  | The amount of storage space (in bytes) the title takes up. |
+| [`u64`](../api.md#u64) | [`titleId`](#titleid-5)  | The title's title ID. |
+| [`u16`](../api.md#u16) | [`version`](#version-7)  | The title's title version. |
+| [`u8`](../api.md#u8) | [`status`](#status-2)  | The title's installation status. [AM_TitleInstallStatus](../api.md#am_titleinstallstatus). |
+| [`u32`](../api.md#u32) | [`titleType`](#titletype-1)  | The title's title type from the TMD. |
+| [`u64`](../api.md#u64) | [`titleSize`](#titlesize)  | The amount of storage space (in bytes) the title takes up. |
 
 ---
 
@@ -28,7 +28,7 @@ Defined in C:/devkitPro/libctru/include/3ds/services/am.h:69
 u64 titleId
 ```
 
-Type: [`u64`](api.md#u64)
+Type: [`u64`](../api.md#u64)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/am.h:71
 
@@ -44,7 +44,7 @@ The title's title ID.
 u16 version
 ```
 
-Type: [`u16`](api.md#u16)
+Type: [`u16`](../api.md#u16)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/am.h:72
 
@@ -60,11 +60,11 @@ The title's title version.
 u8 status
 ```
 
-Type: [`u8`](api.md#u8)
+Type: [`u8`](../api.md#u8)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/am.h:73
 
-The title's installation status. [AM_TitleInstallStatus](api.md#am_titleinstallstatus).
+The title's installation status. [AM_TitleInstallStatus](../api.md#am_titleinstallstatus).
 
 ---
 
@@ -76,7 +76,7 @@ The title's installation status. [AM_TitleInstallStatus](api.md#am_titleinstalls
 u32 titleType
 ```
 
-Type: [`u32`](api.md#u32)
+Type: [`u32`](../api.md#u32)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/am.h:74
 
@@ -92,7 +92,7 @@ The title's title type from the TMD.
 u64 titleSize
 ```
 
-Type: [`u64`](api.md#u64)
+Type: [`u64`](../api.md#u64)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/am.h:75
 

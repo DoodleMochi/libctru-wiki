@@ -20,7 +20,7 @@ SDMC/NAND speed information.
 |--------|------|-------------|
 | `bool` | [`highSpeedModeEnabled`](#highspeedmodeenabled)  | Whether or not High Speed Mode is enabled. |
 | `bool` | [`usesHighestClockRate`](#useshighestclockrate)  | Whether or not a clock divider of 2 is being used. |
-| [`u16`](api.md#u16) | [`sdClkCtrl`](#sdclkctrl)  | The value of the SD_CLK_CTRL register. |
+| [`u16`](../api.md#u16) | [`sdClkCtrl`](#sdclkctrl)  | The value of the SD_CLK_CTRL register. |
 
 ---
 
@@ -60,7 +60,7 @@ Whether or not a clock divider of 2 is being used.
 u16 sdClkCtrl
 ```
 
-Type: [`u16`](api.md#u16)
+Type: [`u16`](../api.md#u16)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/fs.h:243
 

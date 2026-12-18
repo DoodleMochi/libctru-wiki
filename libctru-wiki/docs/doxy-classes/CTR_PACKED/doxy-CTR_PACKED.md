@@ -20,21 +20,21 @@ Ext save data information.
 
 | Return | Name | Description |
 |--------|------|-------------|
-| [`u8`](api.md#u8) | [`version`](#version-5)  | Always 3. |
+| [`u8`](../api.md#u8) | [`version`](#version-5)  | Always 3. |
 | `struct CTR_PACKED::@062056026034100005114301025271335104123360256004` | [`mii_options`](#mii_options)  |  |
 | `struct CTR_PACKED::@046164115275271373316027156007357115373302364317` | [`mii_pos`](#mii_pos)  |  |
 | `struct CTR_PACKED::@356034171161061020251141305164147231236353076343` | [`console_identity`](#console_identity)  |  |
-| [`u64`](api.md#u64) | [`system_id`](#system_id)  | Identifies the system that the Mii was created on (Determines pants). |
-| [`u32`](api.md#u32) | [`mii_id`](#mii_id)  | ID of Mii. |
-| [`u8`](api.md#u8) | [`mac`](#mac)  | Creator's system's full MAC address. |
-| [`u8`](api.md#u8) | [`pad`](#pad-9)  | Padding. |
+| [`u64`](../api.md#u64) | [`system_id`](#system_id)  | Identifies the system that the Mii was created on (Determines pants). |
+| [`u32`](../api.md#u32) | [`mii_id`](#mii_id)  | ID of Mii. |
+| [`u8`](../api.md#u8) | [`mac`](#mac)  | Creator's system's full MAC address. |
+| [`u8`](../api.md#u8) | [`pad`](#pad-9)  | Padding. |
 | `struct CTR_PACKED::@104002046042122345113143224006277250226003062047` | [`mii_details`](#mii_details)  |  |
-| [`u16`](api.md#u16) | [`mii_name`](#mii_name)  | Name of Mii (Encoded using UTF16). |
-| [`u8`](api.md#u8) | [`height`](#height-3)  | How tall the Mii is. |
-| [`u8`](api.md#u8) | [`width`](#width-6)  | How wide the Mii is. |
+| [`u16`](../api.md#u16) | [`mii_name`](#mii_name)  | Name of Mii (Encoded using UTF16). |
+| [`u8`](../api.md#u8) | [`height`](#height-3)  | How tall the Mii is. |
+| [`u8`](../api.md#u8) | [`width`](#width-6)  | How wide the Mii is. |
 | `struct CTR_PACKED::@160215351302117001071256007105006066066162146010` | [`face_style`](#face_style)  |  |
 | `struct CTR_PACKED::@031300366334031201256004101331356275377003103014` | [`face_details`](#face_details)  |  |
-| [`u8`](api.md#u8) | [`hair_style`](#hair_style)  |  |
+| [`u8`](../api.md#u8) | [`hair_style`](#hair_style)  |  |
 | `struct CTR_PACKED::@104121351243107062323331363326362365256303115365` | [`hair_details`](#hair_details)  |  |
 | `struct CTR_PACKED::@367100032261164252111363301330321303325015060201` | [`eye_details`](#eye_details)  |  |
 | `struct CTR_PACKED::@225230263152313174277150316365003173350234244111` | [`eyebrow_details`](#eyebrow_details)  |  |
@@ -44,12 +44,12 @@ Ext save data information.
 | `struct CTR_PACKED::@046347162301127130340174110360321016020223061226` | [`beard_details`](#beard_details)  |  |
 | `struct CTR_PACKED::@246035275225137311025351360375116024237054104224` | [`glasses_details`](#glasses_details)  |  |
 | `struct CTR_PACKED::@202040050344114262076323100223270152163260162264` | [`mole_details`](#mole_details)  |  |
-| [`u16`](api.md#u16) | [`author_name`](#author_name)  | Name of Mii's author (Encoded using UTF16). |
-| [`FS_MediaType`](api.md#fs_mediatype) | [`mediaType`](#mediatype-1)  | Media type. |
-| [`u8`](api.md#u8) | [`unknown`](#unknown-1)  | Unknown. |
-| [`u16`](api.md#u16) | [`reserved1`](#reserved1)  | Reserved. |
-| [`u64`](api.md#u64) | [`saveId`](#saveid)  | Save ID. |
-| [`u32`](api.md#u32) | [`reserved2`](#reserved2)  | Reserved. |
+| [`u16`](../api.md#u16) | [`author_name`](#author_name)  | Name of Mii's author (Encoded using UTF16). |
+| [`FS_MediaType`](../api.md#fs_mediatype) | [`mediaType`](#mediatype-1)  | Media type. |
+| [`u8`](../api.md#u8) | [`unknown`](#unknown-1)  | Unknown. |
+| [`u16`](../api.md#u16) | [`reserved1`](#reserved1)  | Reserved. |
+| [`u64`](../api.md#u64) | [`saveId`](#saveid)  | Save ID. |
+| [`u32`](../api.md#u32) | [`reserved2`](#reserved2)  | Reserved. |
 
 ---
 
@@ -61,7 +61,7 @@ Ext save data information.
 u8 version
 ```
 
-Type: [`u8`](api.md#u8)
+Type: [`u8`](../api.md#u8)
 
 Defined in C:/devkitPro/libctru/include/3ds/mii.h:18
 
@@ -113,7 +113,7 @@ Defined in C:/devkitPro/libctru/include/3ds/mii.h:43
 u64 system_id
 ```
 
-Type: [`u64`](api.md#u64)
+Type: [`u64`](../api.md#u64)
 
 Defined in C:/devkitPro/libctru/include/3ds/mii.h:45
 
@@ -129,7 +129,7 @@ Identifies the system that the Mii was created on (Determines pants).
 u32 mii_id
 ```
 
-Type: [`u32`](api.md#u32)
+Type: [`u32`](../api.md#u32)
 
 Defined in C:/devkitPro/libctru/include/3ds/mii.h:46
 
@@ -199,7 +199,7 @@ Name of Mii (Encoded using UTF16).
 u8 height
 ```
 
-Type: [`u8`](api.md#u8)
+Type: [`u8`](../api.md#u8)
 
 Defined in C:/devkitPro/libctru/include/3ds/mii.h:61
 
@@ -215,7 +215,7 @@ How tall the Mii is.
 u8 width
 ```
 
-Type: [`u8`](api.md#u8)
+Type: [`u8`](../api.md#u8)
 
 Defined in C:/devkitPro/libctru/include/3ds/mii.h:62
 
@@ -255,7 +255,7 @@ Defined in C:/devkitPro/libctru/include/3ds/mii.h:77
 u8 hair_style
 ```
 
-Type: [`u8`](api.md#u8)
+Type: [`u8`](../api.md#u8)
 
 Defined in C:/devkitPro/libctru/include/3ds/mii.h:79
 
@@ -391,7 +391,7 @@ Name of Mii's author (Encoded using UTF16).
 FS_MediaType mediaType
 ```
 
-Type: [`FS_MediaType`](api.md#fs_mediatype)
+Type: [`FS_MediaType`](../api.md#fs_mediatype)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/fs.h:207
 
@@ -407,7 +407,7 @@ Media type.
 u8 unknown
 ```
 
-Type: [`u8`](api.md#u8)
+Type: [`u8`](../api.md#u8)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/fs.h:208
 
@@ -423,7 +423,7 @@ Unknown.
 u16 reserved1
 ```
 
-Type: [`u16`](api.md#u16)
+Type: [`u16`](../api.md#u16)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/fs.h:209
 
@@ -439,7 +439,7 @@ Reserved.
 u64 saveId
 ```
 
-Type: [`u64`](api.md#u64)
+Type: [`u64`](../api.md#u64)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/fs.h:210
 
@@ -455,7 +455,7 @@ Save ID.
 u32 reserved2
 ```
 
-Type: [`u32`](api.md#u32)
+Type: [`u32`](../api.md#u32)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/fs.h:211
 

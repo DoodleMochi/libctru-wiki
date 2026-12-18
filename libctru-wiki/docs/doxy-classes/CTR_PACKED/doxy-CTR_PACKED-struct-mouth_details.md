@@ -14,10 +14,10 @@ Mouth details.
 
 | Return | Name | Description |
 |--------|------|-------------|
-| [`u16`](api.md#u16) | [`style`](#style-3)  |  |
-| [`u16`](api.md#u16) | [`color`](#color-6)  |  |
-| [`u16`](api.md#u16) | [`scale`](#scale-3)  |  |
-| [`u16`](api.md#u16) | [`yscale`](#yscale-2)  |  |
+| [`u16`](../api.md#u16) | [`style`](#style-3)  |  |
+| [`u16`](../api.md#u16) | [`color`](#color-6)  |  |
+| [`u16`](../api.md#u16) | [`scale`](#scale-3)  |  |
+| [`u16`](../api.md#u16) | [`yscale`](#yscale-2)  |  |
 
 ---
 
@@ -29,7 +29,7 @@ Mouth details.
 u16 style
 ```
 
-Type: [`u16`](api.md#u16)
+Type: [`u16`](../api.md#u16)
 
 Defined in C:/devkitPro/libctru/include/3ds/mii.h:128
 
@@ -43,7 +43,7 @@ Defined in C:/devkitPro/libctru/include/3ds/mii.h:128
 u16 color
 ```
 
-Type: [`u16`](api.md#u16)
+Type: [`u16`](../api.md#u16)
 
 Defined in C:/devkitPro/libctru/include/3ds/mii.h:129
 
@@ -57,7 +57,7 @@ Defined in C:/devkitPro/libctru/include/3ds/mii.h:129
 u16 scale
 ```
 
-Type: [`u16`](api.md#u16)
+Type: [`u16`](../api.md#u16)
 
 Defined in C:/devkitPro/libctru/include/3ds/mii.h:130
 
@@ -71,7 +71,7 @@ Defined in C:/devkitPro/libctru/include/3ds/mii.h:130
 u16 yscale
 ```
 
-Type: [`u16`](api.md#u16)
+Type: [`u16`](../api.md#u16)
 
 Defined in C:/devkitPro/libctru/include/3ds/mii.h:131
 

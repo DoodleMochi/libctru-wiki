@@ -12,7 +12,7 @@ Defined in C:/devkitPro/libctru/include/c3d/lightlut.h:5
 
 | Return | Name | Description |
 |--------|------|-------------|
-| [`u32`](api.md#u32) | [`data`](#data-5)  |  |
+| [`u32`](../api.md#u32) | [`data`](#data-5)  |  |
 
 ---
 

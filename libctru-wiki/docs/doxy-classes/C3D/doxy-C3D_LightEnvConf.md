@@ -12,11 +12,11 @@ Defined in C:/devkitPro/libctru/include/c3d/light.h:31
 
 | Return | Name | Description |
 |--------|------|-------------|
-| [`u32`](api.md#u32) | [`ambient`](#ambient-3)  |  |
-| [`u32`](api.md#u32) | [`numLights`](#numlights)  |  |
-| [`u32`](api.md#u32) | [`config`](#config-1)  |  |
+| [`u32`](../api.md#u32) | [`ambient`](#ambient-3)  |  |
+| [`u32`](../api.md#u32) | [`numLights`](#numlights)  |  |
+| [`u32`](../api.md#u32) | [`config`](#config-1)  |  |
 | [`C3D_LightLutInputConf`](doxy-C3D_LightLutInputConf.md#c3d_lightlutinputconf) | [`lutInput`](#lutinput)  |  |
-| [`u32`](api.md#u32) | [`permutation`](#permutation-1)  |  |
+| [`u32`](../api.md#u32) | [`permutation`](#permutation-1)  |  |
 
 ---
 
@@ -28,7 +28,7 @@ Defined in C:/devkitPro/libctru/include/c3d/light.h:31
 u32 ambient
 ```
 
-Type: [`u32`](api.md#u32)
+Type: [`u32`](../api.md#u32)
 
 Defined in C:/devkitPro/libctru/include/c3d/light.h:33
 
@@ -42,7 +42,7 @@ Defined in C:/devkitPro/libctru/include/c3d/light.h:33
 u32 numLights
 ```
 
-Type: [`u32`](api.md#u32)
+Type: [`u32`](../api.md#u32)
 
 Defined in C:/devkitPro/libctru/include/c3d/light.h:34
 
@@ -82,7 +82,7 @@ Defined in C:/devkitPro/libctru/include/c3d/light.h:36
 u32 permutation
 ```
 
-Type: [`u32`](api.md#u32)
+Type: [`u32`](../api.md#u32)
 
 Defined in C:/devkitPro/libctru/include/c3d/light.h:37
 

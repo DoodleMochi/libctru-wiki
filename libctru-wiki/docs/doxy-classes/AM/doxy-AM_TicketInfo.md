@@ -18,10 +18,10 @@ Contains information about a ticket.
 
 | Return | Name | Description |
 |--------|------|-------------|
-| [`u64`](api.md#u64) | [`titleId`](#titleid-2)  | Title ID of the corresponding title. |
-| [`u64`](api.md#u64) | [`ticketId`](#ticketid)  | Ticket ID. |
-| [`u16`](api.md#u16) | [`titleVersion`](#titleversion)  | Title version at the time the ticket was issued. |
-| [`u32`](api.md#u32) | [`size`](#size-6)  | Total size of the ticket. |
+| [`u64`](../api.md#u64) | [`titleId`](#titleid-2)  | Title ID of the corresponding title. |
+| [`u64`](../api.md#u64) | [`ticketId`](#ticketid)  | Ticket ID. |
+| [`u16`](../api.md#u16) | [`titleVersion`](#titleversion)  | Title version at the time the ticket was issued. |
+| [`u32`](../api.md#u32) | [`size`](#size-6)  | Total size of the ticket. |
 
 ---
 
@@ -33,7 +33,7 @@ Contains information about a ticket.
 u64 titleId
 ```
 
-Type: [`u64`](api.md#u64)
+Type: [`u64`](../api.md#u64)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/am.h:24
 
@@ -49,7 +49,7 @@ Title ID of the corresponding title.
 u64 ticketId
 ```
 
-Type: [`u64`](api.md#u64)
+Type: [`u64`](../api.md#u64)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/am.h:25
 
@@ -65,7 +65,7 @@ Ticket ID.
 u16 titleVersion
 ```
 
-Type: [`u16`](api.md#u16)
+Type: [`u16`](../api.md#u16)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/am.h:26
 
@@ -81,7 +81,7 @@ Title version at the time the ticket was issued.
 u32 size
 ```
 
-Type: [`u32`](api.md#u32)
+Type: [`u32`](../api.md#u32)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/am.h:27
 

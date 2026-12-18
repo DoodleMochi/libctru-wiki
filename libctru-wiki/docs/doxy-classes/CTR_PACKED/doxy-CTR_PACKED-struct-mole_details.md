@@ -15,10 +15,10 @@ Mole details.
 | Return | Name | Description |
 |--------|------|-------------|
 | `bool` | [`enable`](#enable)  |  |
-| [`u16`](api.md#u16) | [`scale`](#scale-6)  |  |
-| [`u16`](api.md#u16) | [`xpos`](#xpos)  |  |
-| [`u16`](api.md#u16) | [`ypos`](#ypos-2)  |  |
-| [`u16`](api.md#u16) | [`_pad`](#_pad-9)  |  |
+| [`u16`](../api.md#u16) | [`scale`](#scale-6)  |  |
+| [`u16`](../api.md#u16) | [`xpos`](#xpos)  |  |
+| [`u16`](../api.md#u16) | [`ypos`](#ypos-2)  |  |
+| [`u16`](../api.md#u16) | [`_pad`](#_pad-9)  |  |
 
 ---
 
@@ -42,7 +42,7 @@ Defined in C:/devkitPro/libctru/include/3ds/mii.h:164
 u16 scale
 ```
 
-Type: [`u16`](api.md#u16)
+Type: [`u16`](../api.md#u16)
 
 Defined in C:/devkitPro/libctru/include/3ds/mii.h:165
 
@@ -56,7 +56,7 @@ Defined in C:/devkitPro/libctru/include/3ds/mii.h:165
 u16 xpos
 ```
 
-Type: [`u16`](api.md#u16)
+Type: [`u16`](../api.md#u16)
 
 Defined in C:/devkitPro/libctru/include/3ds/mii.h:166
 
@@ -70,7 +70,7 @@ Defined in C:/devkitPro/libctru/include/3ds/mii.h:166
 u16 ypos
 ```
 
-Type: [`u16`](api.md#u16)
+Type: [`u16`](../api.md#u16)
 
 Defined in C:/devkitPro/libctru/include/3ds/mii.h:167
 
@@ -84,7 +84,7 @@ Defined in C:/devkitPro/libctru/include/3ds/mii.h:167
 u16 _pad
 ```
 
-Type: [`u16`](api.md#u16)
+Type: [`u16`](../api.md#u16)
 
 Defined in C:/devkitPro/libctru/include/3ds/mii.h:168
 

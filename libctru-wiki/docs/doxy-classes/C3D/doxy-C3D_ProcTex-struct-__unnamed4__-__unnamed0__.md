@@ -12,10 +12,10 @@ Defined in C:/devkitPro/libctru/include/c3d/proctex.h:58
 
 | Return | Name | Description |
 |--------|------|-------------|
-| [`u32`](api.md#u32) | [`minFilter`](#minfilter)  |  |
-| [`u32`](api.md#u32) | [`unknown1`](#unknown1)  |  |
-| [`u32`](api.md#u32) | [`width`](#width-3)  |  |
-| [`u32`](api.md#u32) | [`lodBiasHigh`](#lodbiashigh)  |  |
+| [`u32`](../api.md#u32) | [`minFilter`](#minfilter)  |  |
+| [`u32`](../api.md#u32) | [`unknown1`](#unknown1)  |  |
+| [`u32`](../api.md#u32) | [`width`](#width-3)  |  |
+| [`u32`](../api.md#u32) | [`lodBiasHigh`](#lodbiashigh)  |  |
 
 ---
 
@@ -27,7 +27,7 @@ Defined in C:/devkitPro/libctru/include/c3d/proctex.h:58
 u32 minFilter
 ```
 
-Type: [`u32`](api.md#u32)
+Type: [`u32`](../api.md#u32)
 
 Defined in C:/devkitPro/libctru/include/c3d/proctex.h:60
 
@@ -41,7 +41,7 @@ Defined in C:/devkitPro/libctru/include/c3d/proctex.h:60
 u32 unknown1
 ```
 
-Type: [`u32`](api.md#u32)
+Type: [`u32`](../api.md#u32)
 
 Defined in C:/devkitPro/libctru/include/c3d/proctex.h:61
 
@@ -55,7 +55,7 @@ Defined in C:/devkitPro/libctru/include/c3d/proctex.h:61
 u32 width
 ```
 
-Type: [`u32`](api.md#u32)
+Type: [`u32`](../api.md#u32)
 
 Defined in C:/devkitPro/libctru/include/c3d/proctex.h:62
 
@@ -69,7 +69,7 @@ Defined in C:/devkitPro/libctru/include/c3d/proctex.h:62
 u32 lodBiasHigh
 ```
 
-Type: [`u32`](api.md#u32)
+Type: [`u32`](../api.md#u32)
 
 Defined in C:/devkitPro/libctru/include/c3d/proctex.h:63
 

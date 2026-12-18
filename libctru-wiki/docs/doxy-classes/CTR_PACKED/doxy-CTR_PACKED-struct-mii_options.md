@@ -16,9 +16,9 @@ Mii options.
 |--------|------|-------------|
 | `bool` | [`allow_copying`](#allow_copying)  | True if copying is allowed. |
 | `bool` | [`is_private_name`](#is_private_name)  | Private name? |
-| [`u8`](api.md#u8) | [`region_lock`](#region_lock)  | Region lock (0=no lock, 1=JPN, 2=USA, 3=EUR). |
-| [`u8`](api.md#u8) | [`char_set`](#char_set)  | Character set (0=JPN+USA+EUR, 1=CHN, 2=KOR, 3=TWN). |
-| [`u8`](api.md#u8) | [`_pad`](#_pad)  |  |
+| [`u8`](../api.md#u8) | [`region_lock`](#region_lock)  | Region lock (0=no lock, 1=JPN, 2=USA, 3=EUR). |
+| [`u8`](../api.md#u8) | [`char_set`](#char_set)  | Character set (0=JPN+USA+EUR, 1=CHN, 2=KOR, 3=TWN). |
+| [`u8`](../api.md#u8) | [`_pad`](#_pad)  |  |
 
 ---
 
@@ -58,7 +58,7 @@ Private name?
 u8 region_lock
 ```
 
-Type: [`u8`](api.md#u8)
+Type: [`u8`](../api.md#u8)
 
 Defined in C:/devkitPro/libctru/include/3ds/mii.h:25
 
@@ -74,7 +74,7 @@ Region lock (0=no lock, 1=JPN, 2=USA, 3=EUR).
 u8 char_set
 ```
 
-Type: [`u8`](api.md#u8)
+Type: [`u8`](../api.md#u8)
 
 Defined in C:/devkitPro/libctru/include/3ds/mii.h:26
 
@@ -90,7 +90,7 @@ Character set (0=JPN+USA+EUR, 1=CHN, 2=KOR, 3=TWN).
 u8 _pad
 ```
 
-Type: [`u8`](api.md#u8)
+Type: [`u8`](../api.md#u8)
 
 Defined in C:/devkitPro/libctru/include/3ds/mii.h:27
 

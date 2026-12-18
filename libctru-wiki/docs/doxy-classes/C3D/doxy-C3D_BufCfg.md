@@ -12,8 +12,8 @@ Defined in C:/devkitPro/libctru/include/c3d/buffers.h:4
 
 | Return | Name | Description |
 |--------|------|-------------|
-| [`u32`](api.md#u32) | [`offset`](#offset)  |  |
-| [`u32`](api.md#u32) | [`flags`](#flags-3)  |  |
+| [`u32`](../api.md#u32) | [`offset`](#offset)  |  |
+| [`u32`](../api.md#u32) | [`flags`](#flags-3)  |  |
 
 ---
 
@@ -25,7 +25,7 @@ Defined in C:/devkitPro/libctru/include/c3d/buffers.h:4
 u32 offset
 ```
 
-Type: [`u32`](api.md#u32)
+Type: [`u32`](../api.md#u32)
 
 Defined in C:/devkitPro/libctru/include/c3d/buffers.h:6
 

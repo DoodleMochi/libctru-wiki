@@ -18,7 +18,7 @@ Output structure generated from host scanning output.
 
 | Return | Name | Description |
 |--------|------|-------------|
-| [`nwmBeaconDataReplyEntry`](doxy-nwmBeaconDataReplyEntry.md#nwmbeacondatareplyentry) | [`datareply_entry`](#datareply_entry)  |  |
+| [`nwmBeaconDataReplyEntry`](../doxy-nwmBeaconDataReplyEntry.md#nwmbeacondatareplyentry) | [`datareply_entry`](#datareply_entry)  |  |
 | [`udsNetworkStruct`](doxy-udsNetworkStruct.md#udsnetworkstruct) | [`network`](#network)  |  |
 | [`udsNodeInfo`](doxy-udsNodeInfo.md#udsnodeinfo) | [`nodes`](#nodes)  |  |
 
@@ -32,7 +32,7 @@ Output structure generated from host scanning output.
 nwmBeaconDataReplyEntry datareply_entry
 ```
 
-Type: [`nwmBeaconDataReplyEntry`](doxy-nwmBeaconDataReplyEntry.md#nwmbeacondatareplyentry)
+Type: [`nwmBeaconDataReplyEntry`](../doxy-nwmBeaconDataReplyEntry.md#nwmbeacondatareplyentry)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/uds.h:135
 

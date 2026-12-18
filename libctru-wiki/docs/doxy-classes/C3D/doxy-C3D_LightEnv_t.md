@@ -12,7 +12,7 @@ Defined in C:/devkitPro/libctru/include/c3d/light.h:52
 
 | Return | Name | Description |
 |--------|------|-------------|
-| [`u32`](api.md#u32) | [`flags`](#flags-8)  |  |
+| [`u32`](../api.md#u32) | [`flags`](#flags-8)  |  |
 | [`C3D_LightLut`](doxy-C3D_LightLut.md#c3d_lightlut) * | [`luts`](#luts)  |  |
 | `float` | [`ambient`](#ambient-2)  |  |
 | `C3D_Light *` | [`lights`](#lights)  |  |
@@ -29,7 +29,7 @@ Defined in C:/devkitPro/libctru/include/c3d/light.h:52
 u32 flags
 ```
 
-Type: [`u32`](api.md#u32)
+Type: [`u32`](../api.md#u32)
 
 Defined in C:/devkitPro/libctru/include/c3d/light.h:54
 

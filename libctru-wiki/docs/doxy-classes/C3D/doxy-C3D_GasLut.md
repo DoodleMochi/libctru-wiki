@@ -12,8 +12,8 @@ Defined in C:/devkitPro/libctru/include/c3d/fog.h:10
 
 | Return | Name | Description |
 |--------|------|-------------|
-| [`u32`](api.md#u32) | [`diff`](#diff)  |  |
-| [`u32`](api.md#u32) | [`color`](#color-1)  |  |
+| [`u32`](../api.md#u32) | [`diff`](#diff)  |  |
+| [`u32`](../api.md#u32) | [`color`](#color-1)  |  |
 
 ---
 

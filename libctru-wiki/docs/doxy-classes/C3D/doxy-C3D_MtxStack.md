@@ -14,9 +14,9 @@ Defined in C:/devkitPro/libctru/include/c3d/mtxstack.h:6
 |--------|------|-------------|
 | [`C3D_Mtx`](doxy-C3D_Mtx.md#c3d_mtx) | [`m`](#m-1)  |  |
 | `int` | [`pos`](#pos)  |  |
-| [`u8`](api.md#u8) | [`unifType`](#uniftype)  |  |
-| [`u8`](api.md#u8) | [`unifPos`](#unifpos)  |  |
-| [`u8`](api.md#u8) | [`unifLen`](#uniflen)  |  |
+| [`u8`](../api.md#u8) | [`unifType`](#uniftype)  |  |
+| [`u8`](../api.md#u8) | [`unifPos`](#unifpos)  |  |
+| [`u8`](../api.md#u8) | [`unifLen`](#uniflen)  |  |
 | `bool` | [`isDirty`](#isdirty)  |  |
 
 ---
@@ -53,7 +53,7 @@ Defined in C:/devkitPro/libctru/include/c3d/mtxstack.h:9
 u8 unifType
 ```
 
-Type: [`u8`](api.md#u8)
+Type: [`u8`](../api.md#u8)
 
 Defined in C:/devkitPro/libctru/include/c3d/mtxstack.h:10
 
@@ -67,7 +67,7 @@ Defined in C:/devkitPro/libctru/include/c3d/mtxstack.h:10
 u8 unifPos
 ```
 
-Type: [`u8`](api.md#u8)
+Type: [`u8`](../api.md#u8)
 
 Defined in C:/devkitPro/libctru/include/c3d/mtxstack.h:10
 
@@ -81,7 +81,7 @@ Defined in C:/devkitPro/libctru/include/c3d/mtxstack.h:10
 u8 unifLen
 ```
 
-Type: [`u8`](api.md#u8)
+Type: [`u8`](../api.md#u8)
 
 Defined in C:/devkitPro/libctru/include/c3d/mtxstack.h:10
 

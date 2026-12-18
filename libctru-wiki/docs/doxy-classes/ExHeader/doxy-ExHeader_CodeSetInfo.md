@@ -21,11 +21,11 @@ The name of a title and infomation about its section.
 | `char` | [`name`](#name-4)  | Title name. |
 | [`ExHeader_SystemInfoFlags`](doxy-ExHeader_SystemInfoFlags.md#exheader_systeminfoflags) | [`flags`](#flags-11)  | System info flags, see [ExHeader_SystemInfoFlags](doxy-ExHeader_SystemInfoFlags.md#exheader_systeminfoflags). |
 | [`ExHeader_CodeSectionInfo`](doxy-ExHeader_CodeSectionInfo.md#exheader_codesectioninfo) | [`text`](#text-1)  | .text section info, see [ExHeader_CodeSectionInfo](doxy-ExHeader_CodeSectionInfo.md#exheader_codesectioninfo) |
-| [`u32`](api.md#u32) | [`stack_size`](#stack_size-1)  | Stack size. |
+| [`u32`](../api.md#u32) | [`stack_size`](#stack_size-1)  | Stack size. |
 | [`ExHeader_CodeSectionInfo`](doxy-ExHeader_CodeSectionInfo.md#exheader_codesectioninfo) | [`rodata`](#rodata)  | .rodata section info, see [ExHeader_CodeSectionInfo](doxy-ExHeader_CodeSectionInfo.md#exheader_codesectioninfo) |
-| [`u32`](api.md#u32) | [`reserved`](#reserved-9)  | Reserved. |
+| [`u32`](../api.md#u32) | [`reserved`](#reserved-9)  | Reserved. |
 | [`ExHeader_CodeSectionInfo`](doxy-ExHeader_CodeSectionInfo.md#exheader_codesectioninfo) | [`data`](#data-12)  | .data section info, see [ExHeader_CodeSectionInfo](doxy-ExHeader_CodeSectionInfo.md#exheader_codesectioninfo) |
-| [`u32`](api.md#u32) | [`bss_size`](#bss_size)  | .bss section size |
+| [`u32`](../api.md#u32) | [`bss_size`](#bss_size)  | .bss section size |
 
 ---
 
@@ -83,7 +83,7 @@ Defined in C:/devkitPro/libctru/include/3ds/exheader.h:94
 u32 stack_size
 ```
 
-Type: [`u32`](api.md#u32)
+Type: [`u32`](../api.md#u32)
 
 Defined in C:/devkitPro/libctru/include/3ds/exheader.h:95
 
@@ -115,7 +115,7 @@ Defined in C:/devkitPro/libctru/include/3ds/exheader.h:96
 u32 reserved
 ```
 
-Type: [`u32`](api.md#u32)
+Type: [`u32`](../api.md#u32)
 
 Defined in C:/devkitPro/libctru/include/3ds/exheader.h:97
 
@@ -147,7 +147,7 @@ Defined in C:/devkitPro/libctru/include/3ds/exheader.h:98
 u32 bss_size
 ```
 
-Type: [`u32`](api.md#u32)
+Type: [`u32`](../api.md#u32)
 
 Defined in C:/devkitPro/libctru/include/3ds/exheader.h:99
 

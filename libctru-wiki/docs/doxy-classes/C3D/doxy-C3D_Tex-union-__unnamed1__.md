@@ -12,7 +12,7 @@ Defined in C:/devkitPro/libctru/include/c3d/texture.h:20
 
 | Return | Name | Description |
 |--------|------|-------------|
-| [`u32`](api.md#u32) | [`dim`](#dim)  |  |
+| [`u32`](../api.md#u32) | [`dim`](#dim)  |  |
 | `struct C3D_Tex::@042055163224356273166317010026023360034366256066::@074256024172071215150163037244303050023164205145` | [`@132351031055047077052065106360366201067304242225`](#132351031055047077052065106360366201067304242225)  |  |
 
 ---
@@ -25,7 +25,7 @@ Defined in C:/devkitPro/libctru/include/c3d/texture.h:20
 u32 dim
 ```
 
-Type: [`u32`](api.md#u32)
+Type: [`u32`](../api.md#u32)
 
 Defined in C:/devkitPro/libctru/include/c3d/texture.h:22
 

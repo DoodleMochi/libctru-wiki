@@ -48,7 +48,7 @@ Defined in C:/devkitPro/libctru/include/c3d/renderqueue.h:55
 | Return | Name | Description |
 |--------|------|-------------|
 | `int` | [`__i`](#__i)  |  |
-| [`GPU_DEPTHBUF`](api.md#gpu_depthbuf) | [`__e`](#__e)  |  |
+| [`GPU_DEPTHBUF`](../api.md#gpu_depthbuf) | [`__e`](#__e)  |  |
 
 ---
 
@@ -72,7 +72,7 @@ Defined in C:/devkitPro/libctru/include/c3d/renderqueue.h:51
 GPU_DEPTHBUF __e
 ```
 
-Type: [`GPU_DEPTHBUF`](api.md#gpu_depthbuf)
+Type: [`GPU_DEPTHBUF`](../api.md#gpu_depthbuf)
 
 Defined in C:/devkitPro/libctru/include/c3d/renderqueue.h:52
 

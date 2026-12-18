@@ -12,15 +12,15 @@ struct NFC_AppDataWriteStruct
 
 Defined in C:/devkitPro/libctru/include/3ds/services/nfc.h:91
 
-Used by [nfcWriteAppData()](api.md#nfcwriteappdata) internally, see also: [https://3dbrew.org/wiki/NFC:WriteAppData](https://3dbrew.org/wiki/NFC:WriteAppData).
+Used by [nfcWriteAppData()](../api.md#nfcwriteappdata) internally, see also: [https://3dbrew.org/wiki/NFC:WriteAppData](https://3dbrew.org/wiki/NFC:WriteAppData).
 
 ## Public Attributes
 
 | Return | Name | Description |
 |--------|------|-------------|
-| [`u8`](api.md#u8) | [`id`](#id-4)  |  |
-| [`u8`](api.md#u8) | [`id_size`](#id_size)  |  |
-| [`u8`](api.md#u8) | [`unused_xb`](#unused_xb)  |  |
+| [`u8`](../api.md#u8) | [`id`](#id-4)  |  |
+| [`u8`](../api.md#u8) | [`id_size`](#id_size)  |  |
+| [`u8`](../api.md#u8) | [`unused_xb`](#unused_xb)  |  |
 
 ---
 
@@ -44,7 +44,7 @@ Defined in C:/devkitPro/libctru/include/3ds/services/nfc.h:92
 u8 id_size
 ```
 
-Type: [`u8`](api.md#u8)
+Type: [`u8`](../api.md#u8)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/nfc.h:93
 

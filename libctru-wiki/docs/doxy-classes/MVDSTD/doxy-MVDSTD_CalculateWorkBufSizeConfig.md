@@ -18,20 +18,20 @@ H.264 buffer calculation configuration. See here for detailed explanations : [ht
 
 | Return | Name | Description |
 |--------|------|-------------|
-| [`u8`](api.md#u8) | [`unused_0x00`](#unused_0x00)  |  |
+| [`u8`](../api.md#u8) | [`unused_0x00`](#unused_0x00)  |  |
 | [`MVDSTD_WithLevel`](doxy-MVDSTD_WithLevel.md#mvdstd_withlevel) | [`level`](#level-1)  |  |
 | [`MVDSTD_WithNumOfRefFrames`](doxy-MVDSTD_WithNumOfRefFrames.md#mvdstd_withnumofrefframes) | [`ref_frames_a`](#ref_frames_a)  |  |
 | [`MVDSTD_WithNumOfRefFrames`](doxy-MVDSTD_WithNumOfRefFrames.md#mvdstd_withnumofrefframes) | [`ref_frames_b`](#ref_frames_b)  |  |
-| [`u8`](api.md#u8) | [`unused_0x09`](#unused_0x09)  |  |
-| [`u32`](api.md#u32) | [`unk_0x0c`](#unk_0x0c)  |  |
-| [`u32`](api.md#u32) | [`unk_0x10`](#unk_0x10)  |  |
-| [`u32`](api.md#u32) | [`unk_0x14`](#unk_0x14)  |  |
-| [`u32`](api.md#u32) | [`unk_0x18`](#unk_0x18)  |  |
-| [`u32`](api.md#u32) | [`unk_0x1c`](#unk_0x1c-1)  |  |
-| [`u32`](api.md#u32) | [`unk_0x20`](#unk_0x20)  |  |
-| [`u32`](api.md#u32) | [`unk_0x24`](#unk_0x24-1)  |  |
-| [`u32`](api.md#u32) | [`width`](#width-9)  |  |
-| [`u32`](api.md#u32) | [`height`](#height-6)  |  |
+| [`u8`](../api.md#u8) | [`unused_0x09`](#unused_0x09)  |  |
+| [`u32`](../api.md#u32) | [`unk_0x0c`](#unk_0x0c)  |  |
+| [`u32`](../api.md#u32) | [`unk_0x10`](#unk_0x10)  |  |
+| [`u32`](../api.md#u32) | [`unk_0x14`](#unk_0x14)  |  |
+| [`u32`](../api.md#u32) | [`unk_0x18`](#unk_0x18)  |  |
+| [`u32`](../api.md#u32) | [`unk_0x1c`](#unk_0x1c-1)  |  |
+| [`u32`](../api.md#u32) | [`unk_0x20`](#unk_0x20)  |  |
+| [`u32`](../api.md#u32) | [`unk_0x24`](#unk_0x24-1)  |  |
+| [`u32`](../api.md#u32) | [`width`](#width-9)  |  |
+| [`u32`](../api.md#u32) | [`height`](#height-6)  |  |
 
 ---
 
@@ -43,7 +43,7 @@ H.264 buffer calculation configuration. See here for detailed explanations : [ht
 u8 unused_0x00
 ```
 
-Type: [`u8`](api.md#u8)
+Type: [`u8`](../api.md#u8)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/mvd.h:139
 
@@ -111,7 +111,7 @@ Defined in C:/devkitPro/libctru/include/3ds/services/mvd.h:143
 u32 unk_0x0c
 ```
 
-Type: [`u32`](api.md#u32)
+Type: [`u32`](../api.md#u32)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/mvd.h:144
 
@@ -125,7 +125,7 @@ Defined in C:/devkitPro/libctru/include/3ds/services/mvd.h:144
 u32 unk_0x10
 ```
 
-Type: [`u32`](api.md#u32)
+Type: [`u32`](../api.md#u32)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/mvd.h:145
 
@@ -139,7 +139,7 @@ Defined in C:/devkitPro/libctru/include/3ds/services/mvd.h:145
 u32 unk_0x14
 ```
 
-Type: [`u32`](api.md#u32)
+Type: [`u32`](../api.md#u32)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/mvd.h:146
 
@@ -153,7 +153,7 @@ Defined in C:/devkitPro/libctru/include/3ds/services/mvd.h:146
 u32 unk_0x18
 ```
 
-Type: [`u32`](api.md#u32)
+Type: [`u32`](../api.md#u32)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/mvd.h:147
 
@@ -167,7 +167,7 @@ Defined in C:/devkitPro/libctru/include/3ds/services/mvd.h:147
 u32 unk_0x1c
 ```
 
-Type: [`u32`](api.md#u32)
+Type: [`u32`](../api.md#u32)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/mvd.h:148
 
@@ -181,7 +181,7 @@ Defined in C:/devkitPro/libctru/include/3ds/services/mvd.h:148
 u32 unk_0x20
 ```
 
-Type: [`u32`](api.md#u32)
+Type: [`u32`](../api.md#u32)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/mvd.h:149
 
@@ -195,7 +195,7 @@ Defined in C:/devkitPro/libctru/include/3ds/services/mvd.h:149
 u32 unk_0x24
 ```
 
-Type: [`u32`](api.md#u32)
+Type: [`u32`](../api.md#u32)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/mvd.h:150
 
@@ -209,7 +209,7 @@ Defined in C:/devkitPro/libctru/include/3ds/services/mvd.h:150
 u32 width
 ```
 
-Type: [`u32`](api.md#u32)
+Type: [`u32`](../api.md#u32)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/mvd.h:151
 
@@ -223,7 +223,7 @@ Defined in C:/devkitPro/libctru/include/3ds/services/mvd.h:151
 u32 height
 ```
 
-Type: [`u32`](api.md#u32)
+Type: [`u32`](../api.md#u32)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/mvd.h:152
 

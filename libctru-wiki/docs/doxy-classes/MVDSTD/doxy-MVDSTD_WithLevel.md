@@ -12,10 +12,10 @@ Defined in C:/devkitPro/libctru/include/3ds/services/mvd.h:122
 
 | Return | Name | Description |
 |--------|------|-------------|
-| [`u8`](api.md#u8) | [`enable`](#enable-1)  |  |
-| [`u8`](api.md#u8) | [`flag`](#flag-1)  |  |
-| [`u8`](api.md#u8) | [`double_size`](#double_size)  |  |
-| [`u8`](api.md#u8) | [`level`](#level)  |  |
+| [`u8`](../api.md#u8) | [`enable`](#enable-1)  |  |
+| [`u8`](../api.md#u8) | [`flag`](#flag-1)  |  |
+| [`u8`](../api.md#u8) | [`double_size`](#double_size)  |  |
+| [`u8`](../api.md#u8) | [`level`](#level)  |  |
 
 ---
 
@@ -27,7 +27,7 @@ Defined in C:/devkitPro/libctru/include/3ds/services/mvd.h:122
 u8 enable
 ```
 
-Type: [`u8`](api.md#u8)
+Type: [`u8`](../api.md#u8)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/mvd.h:124
 
@@ -41,7 +41,7 @@ Defined in C:/devkitPro/libctru/include/3ds/services/mvd.h:124
 u8 flag
 ```
 
-Type: [`u8`](api.md#u8)
+Type: [`u8`](../api.md#u8)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/mvd.h:125
 
@@ -55,7 +55,7 @@ Defined in C:/devkitPro/libctru/include/3ds/services/mvd.h:125
 u8 double_size
 ```
 
-Type: [`u8`](api.md#u8)
+Type: [`u8`](../api.md#u8)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/mvd.h:126
 
@@ -69,7 +69,7 @@ Defined in C:/devkitPro/libctru/include/3ds/services/mvd.h:126
 u8 level
 ```
 
-Type: [`u8`](api.md#u8)
+Type: [`u8`](../api.md#u8)
 
 Defined in C:/devkitPro/libctru/include/3ds/services/mvd.h:127
 
